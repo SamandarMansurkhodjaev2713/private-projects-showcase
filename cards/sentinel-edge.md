@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** это не только web: здесь есть C++/firmware, протокол, realtime поток, edge logic, dashboard и публичный репозиторий с чистой структурой.
 
-**Что доказывает работодателю:** широту инженерного мышления: от low-level sensor logic до frontend dashboard, документации, CI/live demo и аккуратной архитектуры.
+**Профессиональный результат:** широту инженерного мышления: от low-level sensor logic до frontend dashboard, документации, CI/live demo и аккуратной архитектуры.
 
 **Что можно показать:** [публичный репозиторий](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system), [dashboard demo](https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/), карточку и документацию.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** this is more than web: C++/firmware, protocol design, realtime stream, edge logic, dashboard and a public repository with clean structure.
 
-**Employer signal:** broad engineering thinking: from low-level sensor logic to frontend dashboard, documentation, CI/live demo and clear architecture.
+**Professional outcome:** broad engineering thinking: from low-level sensor logic to frontend dashboard, documentation, CI/live demo and clear architecture.
 
 **Safe proof:** [public repository](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system), [dashboard demo](https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/), project card and documentation.
 

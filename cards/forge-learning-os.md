@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** founder-style продукт, сильная domain model, связь обучения с портфолио и коммерческими офферами, product-first мышление, архитектура под расширение и внятная логика ценности.
 
-**Что доказывает работодателю:** способность проектировать продукт с нуля: идея, UX, доменная модель, backend, frontend, валидация, route structure и market-facing результат.
+**Профессиональный результат:** способность проектировать продукт с нуля: идея, UX, доменная модель, backend, frontend, валидация, route structure и market-facing результат.
 
 **Что можно показать:** private case study, архитектурную карту, product walkthrough и план безопасной demo-версии.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** founder-style product, strong domain model, connection between learning, portfolio and commercial offers, product-first thinking and an architecture designed for expansion.
 
-**Employer signal:** ability to design a product from zero: idea, UX, domain model, backend, frontend, validation, route structure and market-facing output.
+**Professional outcome:** ability to design a product from zero: idea, UX, domain model, backend, frontend, validation, route structure and market-facing output.
 
 **Safe proof:** private case study, architecture map, product walkthrough and plan for a safe demo version.
 

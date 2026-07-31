@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** desktop architecture, Rust domain modeling, offline-first privacy, аккуратные границы между слоями и работа с доменом, где точность важнее скорости “накидать UI”.
 
-**Что доказывает работодателю:** способность проектировать приложения для чувствительных доменов: стабильность, воспроизводимость, локальное хранение, typed boundaries и clean architecture.
+**Профессиональный результат:** способность проектировать приложения для чувствительных доменов: стабильность, воспроизводимость, локальное хранение, typed boundaries и clean architecture.
 
 **Что можно показать:** code-safe case study, архитектуру, обезличенный walkthrough и screenshots без персональных данных.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** desktop architecture, Rust domain modeling, offline-first privacy, clean layer boundaries and work in a domain where accuracy matters more than quickly assembling a UI.
 
-**Employer signal:** ability to design applications for sensitive domains: stability, reproducibility, local storage, typed boundaries and clean architecture.
+**Professional outcome:** ability to design applications for sensitive domains: stability, reproducibility, local storage, typed boundaries and clean architecture.
 
 **Safe proof:** code-safe case study, architecture, anonymized walkthrough and screenshots without personal data.
 

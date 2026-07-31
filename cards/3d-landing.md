@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** visual engineering, интерактивность, live demo, WebGL, product presentation polish и способность делать интерфейсы, которые запоминаются.
 
-**Что доказывает работодателю:** не только backend/system skills, но и сильный frontend taste: motion, композиция, responsiveness, performance и презентация.
+**Профессиональный результат:** не только backend/system skills, но и сильный frontend taste: motion, композиция, responsiveness, performance и презентация.
 
 **Что можно показать:** [live demo](https://samandarmansurkhodjaev2713.github.io/3d-landing/), [public repo](https://github.com/SamandarMansurkhodjaev2713/3d-landing), карточку и screenshot/video.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** visual engineering, interactivity, live demo, WebGL, product presentation polish and the ability to create interfaces that are memorable.
 
-**Employer signal:** not only backend/system skills, but strong frontend taste: motion, composition, responsiveness, performance and presentation.
+**Professional outcome:** not only backend/system skills, but strong frontend taste: motion, composition, responsiveness, performance and presentation.
 
 **Safe proof:** [live demo](https://samandarmansurkhodjaev2713.github.io/3d-landing/), [public repo](https://github.com/SamandarMansurkhodjaev2713/3d-landing), project card and screenshot/video.
 

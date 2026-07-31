@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** не просто CRUD-приложение, а платформа с реальными enterprise concerns: permissions, realtime, файлы, audit, storage, уведомления, self-hosted deployment и операционная надежность.
 
-**Что доказывает работодателю:** сильный system design, backend depth, понимание enterprise-ограничений и способность строить продукт уровня внутренней платформы.
+**Профессиональный результат:** сильный system design, backend depth, понимание enterprise-ограничений и способность строить продукт уровня внутренней платформы.
 
 **Что можно показать:** code-safe архитектуру, карточку, диаграмму модулей и приватный walkthrough без исходного кода.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** not a simple CRUD app, but a platform with real enterprise concerns: permissions, realtime, files, audit, storage, notifications, self-hosted deployment and operational reliability.
 
-**Employer signal:** strong system design, backend depth, enterprise constraints and the ability to build internal-platform-grade products.
+**Professional outcome:** strong system design, backend depth, enterprise constraints and the ability to build internal-platform-grade products.
 
 **Safe proof:** code-safe architecture, project card, module diagram and private walkthrough without source code.
 

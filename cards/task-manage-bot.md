@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** сочетание public Rust proof, CI, clean bot architecture и private AI automation показывает как reliability, так и способность делать реальные workflow-инструменты.
 
-**Что доказывает работодателю:** умение строить операционную автоматизацию: async jobs, reminders, state, retries, Telegram UX и backend discipline.
+**Профессиональный результат:** умение строить операционную автоматизацию: async jobs, reminders, state, retries, Telegram UX и backend discipline.
 
 **Что можно показать:** [публичный репозиторий](https://github.com/SamandarMansurkhodjaev2713/Task-manager), GitHub Actions CI, карточку и private case study.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** the combination of public Rust proof, CI, clean bot architecture and private AI automation shows reliability plus the ability to build real workflow tools.
 
-**Employer signal:** ability to build operational automation: async jobs, reminders, state, retries, Telegram UX and backend discipline.
+**Professional outcome:** ability to build operational automation: async jobs, reminders, state, retries, Telegram UX and backend discipline.
 
 **Safe proof:** [public repository](https://github.com/SamandarMansurkhodjaev2713/Task-manager), GitHub Actions CI, project card and private case study.
 

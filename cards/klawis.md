@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** live product, чувствительный домен, roadmap развития, работа с источниками, продуктовая упаковка, UX для сложного сценария, сочетание AI engineering и legal-tech мышления.
 
-**Что доказывает работодателю:** умение строить AI-продукты не на уровне демо, а как реальную систему: с архитектурой, источниками, ограничениями домена, product thinking и понятным пользовательским сценарием.
+**Профессиональный результат:** умение строить AI-продукты не на уровне демо, а как реальную систему: с архитектурой, источниками, ограничениями домена, product thinking и понятным пользовательским сценарием.
 
 **Что можно показать:** [live product](https://klawis.uz), архитектурную карточку и безопасное описание без приватной логики.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** live product, sensitive domain, active roadmap, source-backed answers, product packaging, complex UX and a blend of AI engineering with legal-tech thinking.
 
-**Employer signal:** shows the ability to build AI products as real systems, not prompt demos: architecture, sources, domain constraints, product thinking and a clear user journey.
+**Professional outcome:** shows the ability to build AI products as real systems, not prompt demos: architecture, sources, domain constraints, product thinking and a clear user journey.
 
 **Safe proof:** [live product](https://klawis.uz), architecture card and code-safe product description.
 

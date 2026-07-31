@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** я здесь не только разработчик, но и founder: отвечаю за идею, UX, позиционирование, архитектуру, запуск, домен, визуальную подачу и развитие продукта.
 
-**Что доказывает работодателю:** способность мыслить шире задачи “сверстать экран”: понимать пользователя, удержание, privacy, product-market сигнал, дизайн, техническую реализацию и запуск.
+**Профессиональный результат:** способность мыслить шире задачи “сверстать экран”: понимать пользователя, удержание, privacy, product-market сигнал, дизайн, техническую реализацию и запуск.
 
 **Что можно показать:** [SoftlyLove.uz](https://softlylove.uz), карточку, roadmap, безопасные скриншоты и product walkthrough.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** I am not only the developer here, but the founder: product idea, UX, positioning, architecture, launch, domain, visual direction and roadmap are all part of my ownership.
 
-**Employer signal:** shows the ability to think beyond “build a screen”: user psychology, retention, privacy, product-market signal, design, technical implementation and launch.
+**Professional outcome:** shows the ability to think beyond “build a screen”: user psychology, retention, privacy, product-market signal, design, technical implementation and launch.
 
 **Safe proof:** [SoftlyLove.uz](https://softlylove.uz), project card, roadmap, safe screenshots and product walkthrough.
 

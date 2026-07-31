@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** проект показывает работу за пределами обычного web: client-agent behavior, Windows deployment, sensitive telemetry, retries, admin workflow и private/security-first мышление.
 
-**Что доказывает работодателю:** умение строить системные продукты с desktop-частью, backend-пайплайном, безопасной передачей данных и административным интерфейсом.
+**Профессиональный результат:** умение строить системные продукты с desktop-частью, backend-пайплайном, безопасной передачей данных и административным интерфейсом.
 
 **Что можно показать:** архитектуру, карточку, safe demo сценарий, обезличенные screenshots и описание без клиентских данных.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** the project shows work beyond typical web apps: client-agent behavior, Windows deployment, sensitive telemetry, retries, admin workflow and privacy/security-first thinking.
 
-**Employer signal:** ability to build system products with a desktop component, backend pipeline, protected data flow and administrative UI.
+**Professional outcome:** ability to build system products with a desktop component, backend pipeline, protected data flow and administrative UI.
 
 **Safe proof:** architecture, project card, safe demo scenario, anonymized screenshots and description without customer data.
 

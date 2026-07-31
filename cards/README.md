@@ -6,34 +6,35 @@
 
 | Проект | Статус | Сильный сигнал |
 |---|---|---|
-| [CarSuperApp](carsuperapp.md) | Active foundation | Multi-tenant PWA, RLS, idempotency, recovery, CI и проверяемая архитектура |
-| [Klawis](klawis.md) | Live private product | Legal AI, RAG, sources, evaluation и roadmap |
-| [AI Classroom](ai-classroom.md) | Private foundation | Evidence events, local-first AI, human review и golden reports |
-| [Platform Core](platform-core.md) | Active scaffolding | Gateway + channels + eval platform на Go/NestJS/Python |
-| [Forge / Learning OS](forge-learning-os.md) | Active private product | Project-first learning, evidence engine и founder thinking |
-| [Softly / CoupleOS](coupleos.md) | Live private product | Consumer product, emotional UX, privacy и retention loops |
+| [CarSuperApp](carsuperapp.md) | Активная продуктовая основа | Multi-tenant PWA, RLS, idempotency, recovery, CI и проверяемая архитектура |
+| [Klawis](klawis.md) | Приватный live-продукт | Legal AI, RAG, sources, evaluation и roadmap |
+| [AI Classroom](ai-classroom.md) | Приватная продуктовая основа | Evidence events, local-first AI, human review и golden reports |
+| [Platform Core](platform-core.md) | Активный архитектурный каркас | Gateway + channels + eval platform на Go/NestJS/Python |
+| [Forge / Learning OS](forge-learning-os.md) | Активный приватный продукт | Project-first learning, evidence engine и founder thinking |
+| [Softly / CoupleOS](coupleos.md) | Приватный live-продукт | Consumer product, emotional UX, privacy и retention loops |
 
 ## Корпоративные системы и автоматизация
 
 | Проект | Статус | Сильный сигнал |
 |---|---|---|
-| [TTYL Platform](ttyl-platform.md) | Private commercial | On-prem collaboration, RBAC, storage, realtime и audit |
-| [Доступное Право](dostupnoe-pravo.md) | Public + live demo | Legal CRM, RLS, concurrency control и 192 теста |
-| [BelfProctor](belfproctor.md) | Private commercial | Windows agent, policy engine, telemetry и backend ownership |
-| [VFS Killer Main](vfs-killer-main.md) | Private commercial | Browser automation, diagnostics и resilient workers |
-| [Marketbot](marketbot.md) | Private commercial | Event-driven commerce automation, queues и notifications |
-| [Task-manager](task-manage-bot.md) | Public + private variant | Rust/Python Telegram automation, RBAC и async jobs |
+| [TTYL Platform](ttyl-platform.md) | Приватный коммерческий проект | On-prem collaboration, RBAC, storage, realtime и audit |
+| [Доступное Право](dostupnoe-pravo.md) | Публичный проект + live-демо | Legal CRM, RLS, concurrency control и 192 теста |
+| [BelfProctor](belfproctor.md) | Приватный коммерческий проект | Windows agent, policy engine, telemetry и backend ownership |
+| [VFS Killer Main](vfs-killer-main.md) | Приватный коммерческий проект | Browser automation, diagnostics и resilient workers |
+| [Marketbot](marketbot.md) | Приватный коммерческий проект | Event-driven commerce automation, queues и notifications |
+| [Task-manager](task-manage-bot.md) | Публичный проект + приватная версия | Rust/Python Telegram automation, RBAC и async jobs |
 
 ## Mobile, desktop, embedded и визуализация
 
 | Проект | Статус | Сильный сигнал |
 |---|---|---|
-| [CardioGuard](cardioguard.md) | Public academic prototype | React Native + Kotlin, domain logic и 206 тестов |
-| [med-exe](med-exe.md) | Private desktop | Tauri/Rust, offline calculations и reproducibility |
-| [Sentinel Edge](sentinel-edge.md) | Public + demo | C++ firmware, serial protocol, Node bridge и React dashboard |
-| [BioFlux Observer](bioflux-observer.md) | Public prototype | Industrial telemetry UX, alarms и data-quality modeling |
-| [IZATULO / BEL ALMA](izatulo-bel-alma.md) | Public commercial frontend | RU/UZ/EN, SEO, conversion flow и Playwright E2E |
-| [3D Landing](3d-landing.md) | Public + demo | Three.js, adaptive performance и cinematic interaction |
+| [CardioGuard](cardioguard.md) | Публичный учебный прототип | React Native + Kotlin, domain logic и 206 тестов |
+| [ChAT-app](chat-app.md) | Публичный учебный проект | React Native messenger, offline outbox, security rules и 234 автоматизированные проверки |
+| [med-exe](med-exe.md) | Приватный desktop-прототип | Tauri/Rust, offline calculations и reproducibility |
+| [Sentinel Edge](sentinel-edge.md) | Публичный проект + демо | C++ firmware, serial protocol, Node bridge и React dashboard |
+| [BioFlux Observer](bioflux-observer.md) | Публичный прототип | Industrial telemetry UX, alarms и data-quality modeling |
+| [IZATULO / BEL ALMA](izatulo-bel-alma.md) | Публичный коммерческий frontend | RU/UZ/EN, SEO, conversion flow и Playwright E2E |
+| [3D Landing](3d-landing.md) | Публичный проект + демо | Three.js, adaptive performance и cinematic interaction |
 
 ## Как устроена сильная карточка
 

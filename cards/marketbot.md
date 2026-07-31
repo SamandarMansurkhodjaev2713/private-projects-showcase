@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** microservice-style thinking, event-driven backend, Telegram delivery, affiliate workflow, admin visibility и продуктовая логика вокруг коммерческого результата.
 
-**Что доказывает работодателю:** умение строить backend automation для бизнеса: события, очереди, сервисные контракты, delivery, retries, админка и монетизационная логика.
+**Профессиональный результат:** умение строить backend automation для бизнеса: события, очереди, сервисные контракты, delivery, retries, админка и монетизационная логика.
 
 **Что можно показать:** case study, архитектуру сервисов, безопасные screenshots и demo flow без коммерческих данных.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** microservice-style thinking, event-driven backend, Telegram delivery, affiliate workflow, admin visibility and product logic around commercial outcomes.
 
-**Employer signal:** ability to build business backend automation: events, queues, service contracts, delivery, retries, admin tooling and monetization logic.
+**Professional outcome:** ability to build business backend automation: events, queues, service contracts, delivery, retries, admin tooling and monetization logic.
 
 **Safe proof:** case study, service architecture, safe screenshots and demo flow without commercial data.
 

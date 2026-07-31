@@ -31,7 +31,7 @@
 
 **Уникальность и сильные стороны:** проект демонстрирует практическую автоматизацию в реальном мире: нестабильные внешние системы, диагностика, Telegram control, container runtime и умение проектировать не только happy path.
 
-**Что доказывает работодателю:** способность решать сложные automation-задачи, где важны reliability, debugging, observability, security boundaries и productized operator experience.
+**Профессиональный результат:** способность решать сложные automation-задачи, где важны reliability, debugging, observability, security boundaries и productized operator experience.
 
 **Что можно показать:** code-safe architecture, demo script, обезличенный workflow, screenshots diagnostics и описание без приватных данных.
 
@@ -65,7 +65,7 @@
 
 **Unique strengths:** the project demonstrates practical real-world automation: unstable external systems, diagnostics, Telegram control, container runtime and thinking beyond the happy path.
 
-**Employer signal:** ability to solve hard automation problems where reliability, debugging, observability, security boundaries and productized operator experience matter.
+**Professional outcome:** ability to solve hard automation problems where reliability, debugging, observability, security boundaries and productized operator experience matter.
 
 **Safe proof:** code-safe architecture, demo script, anonymized workflow, diagnostic screenshots and description without private data.
 

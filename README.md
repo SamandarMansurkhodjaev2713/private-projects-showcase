@@ -1,80 +1,89 @@
-# Проекты Самандара Мансурходжаева
+# Атлас проектов Самандара Мансурходжаева
 
 **Продуктовая разработка · прикладной AI · автоматизация · инженерия качества**
 
-Здесь собраны публичные репозитории и безопасные case studies приватных продуктов. Для каждого проекта указаны реальный статус, моя роль, продуктовая задача, архитектура, инженерные решения, QA-подход и доступные доказательства. Приватный код, данные клиентов, секреты и внутренняя бизнес-логика не публикуются.
+Это не склад ссылок. Здесь собраны живые публичные продукты и безопасные карточки приватных систем: проблема, зона ответственности, архитектура, причины решений, QA-подход и честный статус. Исходный код клиентов, секреты и персональные данные не публикуются.
 
-[Полная галерея](cards/README.md) · [Сравнить проекты](project-cards.md) · [QA-портфолио](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Демо и доказательства](proof.md)
+[Все карточки](cards/README.md) · [Полный реестр](PROJECT_REGISTER.md) · [QA-портфолио](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Демо и доказательства](proof.md)
 
-## С чего начать
+## Главные точки входа
 
-| Проект | Статус | Почему стоит открыть |
-|---|---|---|
-| [Доступное Право](cards/dostupnoe-pravo.md) | Публичный проект + live-демо | Legal CRM, Clean Architecture, RLS, конкурентные обновления, 192 теста |
-| [Klawis](cards/klawis.md) | Приватный продукт + live-доступ | Legal AI, RAG, citations, evals и UX чувствительного домена |
-| [Softly / CoupleOS](cards/coupleos.md) | Приватный продукт + live-доступ | Founder-led consumer product, privacy, PWA и эмоциональный UX |
-| [ChAT-app](cards/chat-app.md) | Публичный учебный проект | React Native messenger, offline outbox, security rules и 234 автоматизированные проверки |
-| [CarSuperApp](cards/carsuperapp.md) | Активная продуктовая основа | Multi-tenant architecture, PostgreSQL RLS, recovery, CI и risk-based QA |
-| [TTYL Platform](cards/ttyl-platform.md) | Приватный коммерческий проект | On-prem collaboration, RBAC, realtime, storage и enterprise testing |
-| [AI Classroom](cards/ai-classroom.md) | Приватная продуктовая основа | Evidence-first AI, local privacy, human review и reproducible validation |
-| [Platform Core](cards/platform-core.md) | Активный архитектурный каркас | Go AI gateway, NestJS omnichannel hub и Python eval harness |
-| [Sentinel Edge](cards/sentinel-edge.md) | Публичный проект + демо | Полный путь от C++ firmware и serial protocol до React dashboard |
+### [Klawis](cards/klawis.md) — Legal AI с источниками, правилами и ответственным UX
 
-## Публичные продукты и демо
+Живой продукт для навигации по правовым вопросам Узбекистана. Здесь важны не только RAG и chat: маршрутизация, цитирование, детерминированная подсудность, проверка вывода и понятные границы юридической информации.
 
-- [Доступное Право](https://dostupnoe-pravo-alpha.vercel.app) — CRM для юридической практики.
-- [Klawis](https://klawis.uz) — legal AI продукт.
-- [Softly](https://softlylove.uz) — mobile-first продукт для пар.
-- [Sentinel Edge dashboard](https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/) — realtime embedded dashboard.
-- [CardioGuard](https://samandarmansurkhodjaev2713.github.io/cardioguard/) — cross-platform health-tech прототип.
-- [ChAT-app](https://github.com/SamandarMansurkhodjaev2713/ChAT-app) — React Native-мессенджер с offline-first синхронизацией и проверяемой security-моделью.
-- [IZATULO / BEL ALMA](https://samandarmansurkhodjaev2713.github.io/izatullo-komir-/) — мультиязычный B2B-каталог и заявка.
-- [3D Landing](https://samandarmansurkhodjaev2713.github.io/3d-landing/) — Three.js/WebGL проект.
+[Открыть klawis.uz](https://klawis.uz)
 
-## Полный каталог
+### [Доступное Право](cards/dostupnoe-pravo.md) — публичная Legal CRM
 
-**Продукты и AI:** [CarSuperApp](cards/carsuperapp.md) · [Klawis](cards/klawis.md) · [AI Classroom](cards/ai-classroom.md) · [Platform Core](cards/platform-core.md) · [Forge / Learning OS](cards/forge-learning-os.md) · [Softly / CoupleOS](cards/coupleos.md)
+Клиенты, дела, статусы, история, следующий шаг и интеграции. Архитектура, RLS, конкурентные обновления, CI и **192 проверки** доступны для изучения в публичном репозитории.
 
-**Business systems и automation:** [TTYL Platform](cards/ttyl-platform.md) · [Доступное Право](cards/dostupnoe-pravo.md) · [BelfProctor](cards/belfproctor.md) · [VFS Killer](cards/vfs-killer-main.md) · [Marketbot](cards/marketbot.md) · [Task-manager](cards/task-manage-bot.md)
+[Открыть демо](https://dostupnoe-pravo-alpha.vercel.app) · [Открыть код](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo)
 
-**Mobile, desktop и health-tech:** [ChAT-app](cards/chat-app.md) · [CardioGuard](cards/cardioguard.md) · [med-exe](cards/med-exe.md)
+### [TTYL Platform](cards/ttyl-platform.md) — on-prem collaboration system
 
-**Embedded, data и frontend:** [Sentinel Edge](cards/sentinel-edge.md) · [BioFlux Observer](cards/bioflux-observer.md) · [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md) · [3D Landing](cards/3d-landing.md)
+Приватная корпоративная система: проекты, чаты, файлы, поиск, роли, аудит и realtime. Публичная карточка раскрывает инженерную глубину без раскрытия клиентского кода.
 
-## Что объединяет проекты
+### [GrowthOps AI](cards/growthops-ai.md) — прикладная автоматизация для SMB
 
-1. **Продуктовая логика:** сначала пользователь, бизнес-ограничения и критерии успеха, затем технология.
-2. **Архитектурная ясность:** слои, сервисные границы, данные, интеграции, отказоустойчивость и эксплуатация описаны явно.
-3. **Качество по риску:** тестируется не всё одинаково, а то, где дефект дороже всего — права, деньги, данные, AI-выводы, интеграции и ключевые сценарии.
-4. **Честный статус:** live, prototype, active foundation и scaffolding не смешиваются.
-5. **Безопасная публичность:** private source не выдаётся за open source; вместо него показываются решения и проверяемые артефакты.
+Каталог операционных AI-продуктов, построенный на принципе: детерминированные правила для денег и необратимых действий, AI — только как контролируемый помощник, человек — в рискованных точках.
+
+### [QA-портфолио](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) — качество, которое можно проверить
+
+Тест-дизайн, API, SQL, UI/E2E, автоматизация и QA-кейсы по реальным продуктовым рискам, а не учебные «логин-пароль» примеры.
+
+## Полная работа по направлениям
+
+<details open>
+<summary><b>Продукты, AI и system design</b></summary>
+
+- [CarSuperApp](cards/carsuperapp.md) — multi-tenant PWA для автосервисов: изоляция, recovery, CI и risk-based QA.
+- [Klawis](cards/klawis.md) и [Klawis PAA](cards/klawis-paa.md) — публичная продуктовая витрина и приватная реализация legal AI-навигации.
+- [Softly / CoupleOS](cards/coupleos.md) — founder-led продукт для пар, privacy-first UX и PWA.
+- [AI Classroom](cards/ai-classroom.md) — evidence-first аналитика аудитории с human review.
+- [Forge / Learning OS](cards/forge-learning-os.md) — project-first learning platform и evidence engine.
+- [Дело](cards/delo.md) — небольшая live CRM-демонстрация с изолированным workspace и канбаном.
+- [Platform Core](cards/platform-core.md) — общий контур AI gateway, омниканального hub и evaluation.
+- [BOMOND Engineering Pack](cards/bomond-engineering-pack.md) — управляемый контур требований, решений, аудитов и QA для доставки AI-продукта.
+</details>
+
+<details>
+<summary><b>Автоматизация, агенты и backend</b></summary>
+
+- [TTYL Platform](cards/ttyl-platform.md), [BelfProctor](cards/belfproctor.md), [Marketbot](cards/marketbot.md), [VFS Killer](cards/vfs-killer-main.md).
+- [Task Manage Bot](cards/task-manage-bot.md) и публичный [Task-manager](https://github.com/SamandarMansurkhodjaev2713/Task-manager) — task/workflow automation.
+- [Vacation Agent](cards/vacation-agent.md) — отпуска, документы, импорт Excel, роли и подтверждения.
+- [Birthday Agent](cards/birthday-agent.md) — корпоративные поздравления, неизменяемый журнал и 718 тестов.
+- [B24 Agent](cards/b24agent.md) — анализ продаж Bitrix24 и проверяемость цифр.
+- [AI Support](cards/p03-support.md), [AI Booking](cards/p04-booking.md), [LeadHunter](cards/p06-leadhunter.md) — три узких продукта с сильными safety-ограничениями.
+- [LaplaceFX](cards/laplacefx.md) — demo-исполнение Forex-стратегии, risk management и наблюдаемость.
+</details>
+
+<details>
+<summary><b>Mobile, desktop, embedded, data и frontend</b></summary>
+
+- [ChAT-app](cards/chat-app.md) — offline-first React Native messenger, OTP и security-rule tests.
+- [CardioGuard](cards/cardioguard.md) и [med-exe](cards/med-exe.md) — health-tech на mobile и desktop.
+- [Sentinel Edge](cards/sentinel-edge.md) и [BioFlux Observer](cards/bioflux-observer.md) — от firmware/telemetry до операторского dashboard.
+- [Lazy Coding](cards/lazy-coding.md) — жестовое управление компьютером через computer vision.
+- [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md) — RU/UZ/EN B2B-сайт, SEO и Playwright E2E.
+- [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md) — публичные фронтенд-проекты с заметной визуальной инженерией.
+</details>
+
+## Как читать статусы
+
+**Live** — доступен публично. **Приватный коммерческий** — реальная система, описанная безопасно. **Активная основа** — код и архитектура существуют, но зрелость не выдается за production. **Прототип** — исследовательская или учебная реализация. **Реестр** — полный список, где будущие или пустые репозитории помечены именно так.
 
 ---
 
 # English
 
-## Samandar Mansurkhodjaev — Project Portfolio
+## Samandar Mansurkhodjaev — Project Atlas
 
-**Product engineering · applied AI · automation · quality engineering**
+This is a curated portfolio of public products and code-safe private case studies. Each card states the problem, ownership, architecture, quality approach, available proof and actual maturity without exposing client code, secrets or personal data.
 
-This repository combines public work and code-safe case studies for private products. Every card states the actual maturity level, ownership, problem, architecture, quality approach and available proof without exposing customer source code, data or secrets.
+[All cards](cards/README.md) · [Complete register](PROJECT_REGISTER.md) · [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Demos and evidence](proof.md)
 
-[Full gallery](cards/README.md) · [Project comparison](project-cards.md) · [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Demos and evidence](proof.md)
+**Start with:** [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; [GrowthOps AI](cards/growthops-ai.md) for controlled business automation; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
 
-## Start Here
-
-| Project | Status | Main signal |
-|---|---|---|
-| [Dostupnoe Pravo](cards/dostupnoe-pravo.md) | Public + live demo | Legal CRM, Clean Architecture, RLS, concurrency control and 192 tests |
-| [Klawis](cards/klawis.md) | Private + live | Legal AI, RAG, citations, evaluations and sensitive-domain UX |
-| [Softly / CoupleOS](cards/coupleos.md) | Private + live | Founder-led consumer product, privacy, PWA and emotional UX |
-| [ChAT-app](cards/chat-app.md) | Public learning project | React Native messenger, durable offline outbox, security rules and 234 automated checks |
-| [CarSuperApp](cards/carsuperapp.md) | Active foundation | Multi-tenant design, PostgreSQL RLS, recovery, CI and risk-based QA |
-| [TTYL Platform](cards/ttyl-platform.md) | Private commercial | On-prem collaboration, RBAC, realtime, storage and enterprise testing |
-| [AI Classroom](cards/ai-classroom.md) | Private foundation | Evidence-first AI, local privacy, human review and reproducible validation |
-| [Platform Core](cards/platform-core.md) | Active scaffolding | Go AI gateway, NestJS omnichannel hub and Python evaluation harness |
-| [Sentinel Edge](cards/sentinel-edge.md) | Public + demo | C++ firmware and serial protocol through to a React dashboard |
-
-The full gallery also covers Forge, BelfProctor, VFS automation, Marketbot, Task-manager, CardioGuard, med-exe, BioFlux Observer, IZATULO and 3D frontend work.
-
-Quality is treated as an engineering decision: requirements and risks define the valuable test layer, while public evidence distinguishes implemented coverage from planned improvements.
+The full atlas is organised into product/AI systems, automation/backend, and mobile/desktop/embedded/frontend. The register keeps every repository visible while distinguishing shipped products from foundations, experiments and empty placeholders.

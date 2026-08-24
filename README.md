@@ -1,10 +1,30 @@
 # Атлас проектов Самандара Мансурходжаева
 
-**Продуктовая разработка · прикладной AI · автоматизация · инженерия качества**
+**Продуктовая разработка · product/project delivery · прикладной AI · автоматизация · инженерия качества**
 
 Это не склад ссылок. Здесь собраны живые публичные продукты и безопасные карточки приватных систем: проблема, зона ответственности, архитектура, причины решений, QA-подход и честный статус. Исходный код клиентов, секреты и персональные данные не публикуются.
 
 [Все карточки](cards/README.md) · [Полный реестр](PROJECT_REGISTER.md) · [QA-портфолио](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Демо и доказательства](proof.md)
+
+## Product & Project Delivery
+
+**1,3 года коммерческой product/project-практики.** От проблемного запроса до релиза: декомпозиция, приоритизация, требования и сценарии, планирование, синхронизация разработки/дизайна, риски, приёмка, демонстрация результата и документация решения. Эта зона ответственности дополняет инженерную работу, а не маскирует её.
+
+<sub><b>1.3 years of commercial product/project delivery practice.</b> From an ambiguous request to a release: decomposition, prioritization, requirements and flows, planning, engineering/design alignment, risks, acceptance, demos and documented decisions. This complements the engineering work rather than disguising it.</sub>
+
+## Сильнейшие системы
+
+### [DentForma](cards/dentforma.md) — private dental 3D workflow
+
+Ролевая browser-система для 2–4 STL-моделей, детерминированного редактирования, приватного хранения, audit и неизменяемых ревизий. Engineering beta имеет исполнимые QA-доказательства и готова к контролируемому пилоту; medical/compliance claims не раздуваются.
+
+### [MeetingFlow RU/UZ](cards/meetingflow.md) — production meeting automation
+
+Корпоративный маршрут Telegram → Google Calendar/Meet → tl;dv → ElevenLabs → Drive → Telegram. Управляемая serverless-архитектура с idempotency, retry, polling fallback, delivery proof и безопасным хранением секретов.
+
+### [Telegram Task Bot for Google Sheets](cards/telegram-google-sheets-task-bot.md) — controlled spreadsheet workflow
+
+Приватный task workflow без сервера и отдельной базы: atomic Sheets updates, signed callbacks, durable outbox, retry/DLQ, AI confirmation и 126 локальных тестов. Внешняя acceptance-поставка помечена как следующий честный gate.
 
 ## Главные точки входа
 
@@ -45,6 +65,7 @@
 - [Дело](cards/delo.md) — небольшая live CRM-демонстрация с изолированным workspace и канбаном.
 - [Platform Core](cards/platform-core.md) — общий контур AI gateway, омниканального hub и evaluation.
 - [BOMOND Engineering Pack](cards/bomond-engineering-pack.md) — управляемый контур требований, решений, аудитов и QA для доставки AI-продукта.
+- [DentForma](cards/dentforma.md) — browser-based dental 3D workflow с private storage, role boundaries и executable QA evidence.
 </details>
 
 <details>
@@ -57,6 +78,8 @@
 - [B24 Agent](cards/b24agent.md) — анализ продаж Bitrix24 и проверяемость цифр.
 - [AI Support](cards/p03-support.md), [AI Booking](cards/p04-booking.md), [LeadHunter](cards/p06-leadhunter.md) — три узких продукта с сильными safety-ограничениями.
 - [LaplaceFX](cards/laplacefx.md) — demo-исполнение Forex-стратегии, risk management и наблюдаемость.
+- [MeetingFlow RU/UZ](cards/meetingflow.md) — production meeting automation с serverless-интеграциями и наблюдаемым восстановлением.
+- [Telegram Task Bot for Google Sheets](cards/telegram-google-sheets-task-bot.md) — private task workflow: atomic Sheets transactions, AI confirmation, retry/DLQ и release gates.
 </details>
 
 <details>
@@ -68,11 +91,12 @@
 - [Lazy Coding](cards/lazy-coding.md) — жестовое управление компьютером через computer vision.
 - [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md) — RU/UZ/EN B2B-сайт, SEO и Playwright E2E.
 - [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md) — публичные фронтенд-проекты с заметной визуальной инженерией.
+- [Echelon Desktop](cards/echelon-desktop.md) — live Astro-представление продукта с RU/EN/UZ, session narrative, reduced motion и visual/a11y evidence.
 </details>
 
 ## Как читать статусы
 
-**Live** — доступен публично. **Приватный коммерческий** — реальная система, описанная безопасно. **Активная основа** — код и архитектура существуют, но зрелость не выдается за production. **Прототип** — исследовательская или учебная реализация. **Реестр** — полный список, где будущие или пустые репозитории помечены именно так.
+**Live** — доступен публично. **Приватный коммерческий** — реальная система, описанная безопасно. **Engineering beta** — локально/стендово проверенная система без неподтверждённых external или compliance claims. **Активная основа** — код и архитектура существуют, но зрелость не выдается за production. **Прототип** — исследовательская или учебная реализация. **Реестр** — полный список, где будущие или пустые репозитории помечены именно так.
 
 ---
 
@@ -84,6 +108,8 @@ This is a curated portfolio of public products and code-safe private case studie
 
 [All cards](cards/README.md) · [Complete register](PROJECT_REGISTER.md) · [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Demos and evidence](proof.md)
 
-**Start with:** [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; [GrowthOps AI](cards/growthops-ai.md) for controlled business automation; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
+**Product/project delivery:** 1.3 years of commercial practice across decomposition, prioritization, requirements and flows, release planning, cross-functional coordination, acceptance, risk work and documented decisions.
+
+**Start with:** [DentForma](cards/dentforma.md) for private dental 3D workflow and executable QA evidence; [MeetingFlow RU/UZ](cards/meetingflow.md) for production meeting automation; [Telegram Task Bot](cards/telegram-google-sheets-task-bot.md) for controlled serverless workflow design; [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
 
 The full atlas is organised into product/AI systems, automation/backend, and mobile/desktop/embedded/frontend. The register keeps every repository visible while distinguishing shipped products from foundations, experiments and empty placeholders.

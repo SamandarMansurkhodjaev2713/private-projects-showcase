@@ -1,36 +1,96 @@
-# Реестр репозиториев
+# Реестр репозиториев / Repository Register
 
-Это полный навигатор по репозиториям Самандара Мансурходжаева. Он намеренно отделяет готовые продукты от работающих основ, экспериментов, версий и пустых заготовок. Так портфолио остаётся честным и читаемым.
+Это полная карта GitHub-портфеля Самандара Мансурходжаева: **47 личных репозиториев** на момент обновления. Реестр намеренно не превращает каждый технический вариант, учебную основу или пустую заготовку в «ещё один готовый продукт». Для сильных систем есть подробные двуязычные карточки; для связанных репозиториев честно указана их роль.
 
-## Продукты и безопасные карточки
+> **Как читать:** **Live** — публично доступен; **приватный коммерческий** — описан без кода и данных клиента; **engineering beta** — есть локальные/стендовые доказательства, но нет неподтверждённых внешних или compliance-заявлений; **основа** — активная архитектура или продуктовая заготовка; **навигация** — репозиторий-витрина; **placeholder** — сохранённый, но не продвигаемый пустой/технический репозиторий.
 
-- **Live и публичные:** [Доступное Право](cards/dostupnoe-pravo.md), [Klawis](cards/klawis.md), [Softly / CoupleOS](cards/coupleos.md), [ChAT-app](cards/chat-app.md), [CardioGuard](cards/cardioguard.md), [Sentinel Edge](cards/sentinel-edge.md) (`sentinel-edge-smart-system`), [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md) (`izatullo-komir-`), [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md), [BioFlux Observer](cards/bioflux-observer.md).
-- **Приватные коммерческие и внутренние:** [TTYL Platform](cards/ttyl-platform.md), [BelfProctor](cards/belfproctor.md), [Marketbot](cards/marketbot.md), [VFS Killer](cards/vfs-killer-main.md), [Vacation Agent](cards/vacation-agent.md), [Birthday Agent](cards/birthday-agent.md), [B24 Agent](cards/b24agent.md), [Task Manage Bot](cards/task-manage-bot.md), [LaplaceFX](cards/laplacefx.md), [Trading research bot](cards/tg-bot-trading.md) (`tg-bot-trading`), [med-exe](cards/med-exe.md), [Lazy Coding](cards/lazy-coding.md).
-- **Активные продуктовые основы:** [CarSuperApp](cards/carsuperapp.md), [AI Classroom](cards/ai-classroom.md), [Forge / Learning OS](cards/forge-learning-os.md), [GrowthOps AI](cards/growthops-ai.md), [Platform Core](cards/platform-core.md), [BOMOND Engineering Pack](cards/bomond-engineering-pack.md), [AI Support](cards/p03-support.md), [AI Booking](cards/p04-booking.md), [LeadHunter](cards/p06-leadhunter.md), [Дело](cards/delo.md).
+## Сильнейшие системы / Flagship Systems
 
-## Версии и связанные репозитории
+| Репозиторий | Статус | Что это | Где посмотреть |
+| --- | --- | --- | --- |
+| `TitanPro3D` | Приватный · engineering beta | **DentForma**: browser-based dental 3D workflow с STL, ролями, приватным хранилищем и исполнимой QA-кампанией. | [Карточка](cards/dentforma.md) |
+| `meetingflow-ru-uz` | Приватный · эксплуатационная автоматизация | **MeetingFlow RU/UZ**: Telegram → Calendar/Meet → tl;dv → ElevenLabs → Drive → Telegram, с retry, fallback и наблюдаемой доставкой. | [Карточка](cards/meetingflow.md) |
+| `Klawis` | Приватный · live | Legal AI для навигации по правовым вопросам: RAG, источники, цитирование и детерминированные границы. | [Сайт](https://klawis.uz) · [Карточка](cards/klawis.md) |
+| `TTYL-platform` | Приватный коммерческий | On-prem платформа командной работы: проекты, задачи, чат, файлы, поиск, роли, аудит и realtime. | [Карточка](cards/ttyl-platform.md) |
+| `dostupnoe-pravo` | Публичный · live | Legal CRM: данные, статусы, интеграции, PostgreSQL/RLS, CI и 192 автоматизированные проверки. | [Демо](https://dostupnoe-pravo-alpha.vercel.app) · [Код](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo) · [Карточка](cards/dostupnoe-pravo.md) |
+| `CoupleOS` | Приватный · live | **Softly / CoupleOS**: mobile-first продукт для пар, приватные сценарии, PWA и UX вокруг совместных ритуалов. | [Сайт](https://softlylove.uz) · [Карточка](cards/coupleos.md) |
+| `telegram-google-sheets-task-bot` | Приватный · release candidate | Telegram task workflow на Apps Script и Google Sheets: атомарные операции, signed callbacks, outbox, retry/DLQ, 126 локальных тестов. | [Карточка](cards/telegram-google-sheets-task-bot.md) |
+| `qa-engineering-portfolio` | Публичный | Проверяемые QA-артефакты: тест-дизайн, API, SQL, UI/E2E и автоматизация. | [Открыть](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) |
 
-- `Klawis-PAA` — приватная продуктовая реализация Klawis; [карточка](cards/klawis-paa.md) показывает её как часть одного продукта, а не как искусственно раздутый второй проект.
-- `platform` — исходная основа, отражённая в [Platform Core](cards/platform-core.md).
-- `task-manage-bot` и публичный `Task-manager` — два варианта одной продуктовой линии task/workflow automation.
-- `Vfs-killer-main-add-supabase-logic` — placeholder/submodule; не выставляется как самостоятельный готовый продукт.
-- `System-sales-automation` — рабочий BOMOND engineering pack; [карточка](cards/bomond-engineering-pack.md).
+## Продукты и AI-системы / Product & AI Systems
 
-## Портфолио и навигация
+| Репозиторий | Статус | Роль в портфеле |
+| --- | --- | --- |
+| `CarSuperApp` | Приватный · активная основа | Multi-tenant PWA для автосервисов: изоляция данных, recovery и risk-based QA. [Карточка](cards/carsuperapp.md) |
+| `AI-Classroom` | Приватный · активная основа | Privacy-first аналитика обучения с AI-worker и human review. [Карточка](cards/ai-classroom.md) |
+| `forge-learning-os` | Приватный · активная основа | Forge / Learning OS: обучение через проекты, evidence и портфельные кейсы. [Карточка](cards/forge-learning-os.md) |
+| `growthops-ai` | Публичный | Каталог контролируемых AI-автоматизаций для SMB. [Карточка](cards/growthops-ai.md) |
+| `platform` | Приватный · связанная основа | Общий контур AI gateway, каналов, workflows и evaluation; не отдельный продукт. [Карточка](cards/platform-core.md) |
+| `System-sales-automation` | Приватный · активная основа | BOMOND engineering pack: требования, решения, аудиты и QA-доказательства для AI-assisted delivery. [Карточка](cards/bomond-engineering-pack.md) |
+| `delo` | Приватный · live demo | Компактная Legal CRM с изолированными workspace, state-machine статусами и канбаном. [Карточка](cards/delo.md) |
+| `p03-support` | Приватный · активная основа | AI-поддержка с источниками, guardrails и human handoff. [Карточка](cards/p03-support.md) |
+| `p04-booking` | Приватный · активная основа | AI-администратор записи: детерминированное бронирование и защита от double booking. [Карточка](cards/p04-booking.md) |
+| `p06-leadhunter` | Приватный · активная основа | ICP-driven поиск и квалификация лидов без спама. [Карточка](cards/p06-leadhunter.md) |
+| `Klawis-PAA` | Публичный · связанная реализация | Реализация/версия Klawis, показанная как часть одной продуктовой линии, а не второй искусственный продукт. [Карточка](cards/klawis-paa.md) |
+| `SoftlyApp` | Приватный · связанная реализация | Исходное рабочее пространство Softly / CoupleOS; относится к одному consumer-продукту. [Карточка CoupleOS](cards/coupleos.md) |
 
-- `SamandarMansurkhodjaev2713` — профильный README.
-- `private-projects-showcase` — этот атлас.
-- `qa-engineering-portfolio` — QA-доказательства, матрица рисков и тестовые материалы.
-- `CV-Samandar` — интерактивный CV-сайт.
-- `selected-work`, `frontend-work-index`, `ttyl.uz` — дополнительные публичные точки входа в портфель.
+## Автоматизация, агенты и backend / Automation, Agents & Backend
 
-## Не продвигаются как готовые продукты
+| Репозиторий | Статус | Роль в портфеле |
+| --- | --- | --- |
+| `task-manage-bot` | Приватный коммерческий | Voice-to-task автоматизация: роли, сроки, напоминания и workers. [Карточка](cards/task-manage-bot.md) |
+| `Task-manager` | Публичный · связанная версия | Открытая Rust-версия task/workflow линии, а не отдельная дублирующая система. [Репозиторий](https://github.com/SamandarMansurkhodjaev2713/Task-manager) |
+| `vacation-agent` | Приватный коммерческий | Отпуска, документы, Excel diff, роли и подтверждения. [Карточка](cards/vacation-agent.md) |
+| `birthday-agent` | Приватный коммерческий | Корпоративные поздравления, импорт Excel, аудит, Docker и 718 тестов. [Карточка](cards/birthday-agent.md) |
+| `b24agent` | Приватный коммерческий | Проверяемая аналитика продаж Bitrix24: расписание, Docker и воспроизводимые отчёты. [Карточка](cards/b24agent.md) |
+| `marketbot` | Приватный коммерческий | Commerce automation: офферы, подписки, RabbitMQ, Telegram и admin web. [Карточка](cards/marketbot.md) |
+| `tg-bot-trading` | Приватный · прототип | AI/Forex research: индикаторы, backtesting, риск-контур и bot workflows. [Карточка](cards/tg-bot-trading.md) |
+| `Vfs-killer-main-add-supabase-logic` | Приватный · placeholder/submodule | Сохранённая техническая основа VFS-проекта; не заявляется как самостоятельный готовый продукт. [Карточка линии](cards/vfs-killer-main.md) |
 
-- `TravelSuperApp` — пустой репозиторий.
-- `delo`, `p03-support`, `p04-booking`, `p06-leadhunter` — учитываются выше с фактическим статусом активной основы/разработки, а не как completed production.
+## Mobile, desktop, embedded, data и frontend / Client & Interface Work
+
+| Репозиторий | Статус | Роль в портфеле |
+| --- | --- | --- |
+| `ChAT-app` | Публичный | Offline-first React Native мессенджер: OTP, realtime, durable outbox и security-rule tests. [Карточка](cards/chat-app.md) |
+| `cardioguard` | Публичный · live | Кроссплатформенный health-tech прототип: доменная логика, i18n, PDF и тесты. [Карточка](cards/cardioguard.md) |
+| `med-exe` | Приватный | Offline Windows desktop app: Rust domain engine и Tauri UI. [Карточка](cards/med-exe.md) |
+| `sentinel-edge-smart-system` | Публичный · live | Edge monitoring: C++/Arduino firmware, Node.js bridge и React dashboard. [Карточка](cards/sentinel-edge.md) |
+| `bioflux-observer` | Публичный | Industrial telemetry dashboard для здоровья процесса, тревог и решений оператора. [Карточка](cards/bioflux-observer.md) |
+| `lazy-coding` | Приватный | Virtual mouse с OpenCV, MediaPipe и PyAutoGUI. [Карточка](cards/lazy-coding.md) |
+| `izatullo-komir-` | Приватный · live | RU/UZ/EN B2B-сайт, SEO, content validation и Playwright E2E. [Карточка](cards/izatulo-bel-alma.md) |
+| `echelon-site-main` | Публичный · live | Текущая версия Echelon Desktop: Astro, RU/EN/UZ, a11y/visual QA и reduced motion. [Сайт](https://samandarmansurkhodjaev2713.github.io/echelon-site-main/) · [Карточка](cards/echelon-desktop.md) |
+| `echelon-site` | Публичный · связанная версия | Предыдущая версия Echelon; сохраняется как история реализации, не как второй продукт. |
+| `helion` | Публичный · live | Cinematic space-tourism site: React, strict TypeScript, video/canvas и RU/UZ. [Карточка](cards/helion.md) |
+| `stones` | Публичный | Кинематографичный RU/UZ лендинг о геологическом времени. [Карточка](cards/stones.md) |
+| `3d-landing` | Публичный · live | Three.js/WebGL лендинг со scroll motion и адаптивной производительностью. [Карточка](cards/3d-landing.md) |
+
+## Портфолио и навигация / Portfolio & Navigation
+
+| Репозиторий | Роль |
+| --- | --- |
+| `SamandarMansurkhodjaev2713` | Этот профильный README: сильнейшие работы, стек, QA и product/project delivery. |
+| `private-projects-showcase` | Этот атлас: безопасные двуязычные карточки и полный реестр. |
+| `CV-Samandar` | Интерактивное CV-портфолио. [Открыть](https://samandarmansurkhodjaev2713.github.io/CV-Samandar/) |
+| `selected-work` | Короткая публичная точка входа к сильным работам и кейсам. |
+| `frontend-work-index` | Витрина публичных frontend-, product-interface- и live-demo работ. |
+| `ttyl.uz` | Открытая карточка архитектуры TTYL без приватного кода. |
+
+## Сохранённые заготовки / Retained Placeholders
+
+| Репозиторий | Честный статус |
+| --- | --- |
+| `TravelSuperApp` | Пустая заготовка. Сохранена, но не выдаётся за готовый продукт. |
+
+## Организационные коммерческие работы / Organization Work
+
+Работы `DRM-Digital-Revolution-Makers/belfProctor` и `DRM-Digital-Revolution-Makers/Vfs-killer-main` не входят в счётчик личных 47 репозиториев, но представлены как [BelfProctor](cards/belfproctor.md) и [VFS Killer](cards/vfs-killer-main.md) в этом атласе. Карточки раскрывают роль, архитектурный уровень и QA-подход без кода, данных заказчика и названия клиента.
 
 ---
 
 # English
 
-This is the complete repository register. It distinguishes public/live products, code-safe private systems, active foundations, related implementation repositories, portfolio navigation repositories and empty placeholders. The distinction is intentional: completeness should not turn drafts into falsely shipped work.
+This is the full GitHub map: **47 personal repositories** at the time of this update. It deliberately keeps related implementations, foundations and placeholders distinct from independently shipped products. Flagship systems have bilingual case studies; private work is shown without client code, secrets or personal data.
+
+**Legend:** **Live** is publicly available; **private commercial** is safely described client work; **engineering beta** has local/staging evidence without unverified external or compliance claims; **foundation** is active architecture or product groundwork; **navigation** is a portfolio entry point; **placeholder** is retained but not promoted as finished work.
+
+For a role-based route, see the [Project Navigator](project-cards.md). For all bilingual product stories, start with the [Case Library](cards/README.md).

@@ -1,6 +1,6 @@
 # Реестр репозиториев / Repository Register
 
-Это полная карта GitHub-портфеля Самандара Мансурходжаева: **47 личных репозиториев** на момент обновления. Реестр намеренно не превращает каждый технический вариант, учебную основу или пустую заготовку в «ещё один готовый продукт». Для сильных систем есть подробные двуязычные карточки; для связанных репозиториев честно указана их роль.
+Это полная карта GitHub-портфеля Самандара Мансурходжаева: **50 личных репозиториев** на момент обновления. Реестр намеренно не превращает каждый технический вариант, учебную основу или пустую заготовку в «ещё один готовый продукт». Для сильных систем есть подробные двуязычные карточки; для связанных репозиториев честно указана их роль.
 
 > **Как читать:** **Live** — публично доступен; **приватный коммерческий** — описан без кода и данных клиента; **engineering beta** — есть локальные/стендовые доказательства, но нет неподтверждённых внешних или compliance-заявлений; **основа** — активная архитектура или продуктовая заготовка; **навигация** — репозиторий-витрина; **placeholder** — сохранённый, но не продвигаемый пустой/технический репозиторий.
 
@@ -15,6 +15,7 @@
 | `dostupnoe-pravo` | Публичный · live | Legal CRM: данные, статусы, интеграции, PostgreSQL/RLS, CI и 192 автоматизированные проверки. | [Демо](https://dostupnoe-pravo-alpha.vercel.app) · [Код](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo) · [Карточка](cards/dostupnoe-pravo.md) |
 | `CoupleOS` | Приватный · live | **Softly / CoupleOS**: mobile-first продукт для пар, приватные сценарии, PWA и UX вокруг совместных ритуалов. | [Сайт](https://softlylove.uz) · [Карточка](cards/coupleos.md) |
 | `telegram-google-sheets-task-bot` | Приватный · release candidate | Telegram task workflow на Apps Script и Google Sheets: атомарные операции, signed callbacks, outbox, retry/DLQ, 126 локальных тестов. | [Карточка](cards/telegram-google-sheets-task-bot.md) |
+| `wedding-invitations-uz` | Приватный · активный продукт | Мультиязычная платформа свадебных сайтов: десять арт-направлений, совместный редактор, приватная публикация и RSVP. | [Карточка](cards/wedding-invitations-uz.md) |
 | `qa-engineering-portfolio` | Публичный | Проверяемые QA-артефакты: тест-дизайн, API, SQL, UI/E2E и автоматизация. | [Открыть](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) |
 
 ## Продукты и AI-системы / Product & AI Systems
@@ -41,7 +42,7 @@
 | `task-manage-bot` | Приватный коммерческий | Voice-to-task автоматизация: роли, сроки, напоминания и workers. [Карточка](cards/task-manage-bot.md) |
 | `Task-manager` | Публичный · связанная версия | Открытая Rust-версия task/workflow линии, а не отдельная дублирующая система. [Репозиторий](https://github.com/SamandarMansurkhodjaev2713/Task-manager) |
 | `vacation-agent` | Приватный коммерческий | Отпуска, документы, Excel diff, роли и подтверждения. [Карточка](cards/vacation-agent.md) |
-| `birthday-agent` | Приватный коммерческий | Корпоративные поздравления, импорт Excel, аудит, Docker и 718 тестов. [Карточка](cards/birthday-agent.md) |
+| `birthday-agent` | Приватный коммерческий | Корпоративные поздравления, импорт Excel, аудит, Docker и 761 тест. [Карточка](cards/birthday-agent.md) |
 | `b24agent` | Приватный коммерческий | Проверяемая аналитика продаж Bitrix24: расписание, Docker и воспроизводимые отчёты. [Карточка](cards/b24agent.md) |
 | `marketbot` | Приватный коммерческий | Commerce automation: офферы, подписки, RabbitMQ, Telegram и admin web. [Карточка](cards/marketbot.md) |
 | `tg-bot-trading` | Приватный · прототип | AI/Forex research: индикаторы, backtesting, риск-контур и bot workflows. [Карточка](cards/tg-bot-trading.md) |
@@ -63,6 +64,8 @@
 | `helion` | Публичный · live | Cinematic space-tourism site: React, strict TypeScript, video/canvas и RU/UZ. [Карточка](cards/helion.md) |
 | `stones` | Публичный | Кинематографичный RU/UZ лендинг о геологическом времени. [Карточка](cards/stones.md) |
 | `3d-landing` | Публичный · live | Three.js/WebGL лендинг со scroll motion и адаптивной производительностью. [Карточка](cards/3d-landing.md) |
+| `gorilla-five-signals-concept` | Публичный · evolving concept | Независимое портфолио-исследование для Gorilla Energy Uzbekistan: пять продуктовых миров, RU/UZ/EN, authored motion, accessibility и release gates. [Демо](https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/) · [Карточка](cards/gorilla-five-signals.md) |
+| `YuliaCV` | Публичный | Двуязычное editorial-портфолио SMM-специалиста: React, strict TypeScript, authored motion, accessibility и visual regression. [Карточка](cards/yulia-smm-portfolio.md) |
 
 ## Портфолио и навигация / Portfolio & Navigation
 
@@ -89,7 +92,7 @@
 
 # English
 
-This is the full GitHub map: **47 personal repositories** at the time of this update. It deliberately keeps related implementations, foundations and placeholders distinct from independently shipped products. Flagship systems have bilingual case studies; private work is shown without client code, secrets or personal data.
+This is the full GitHub map: **50 personal repositories** at the time of this update. It deliberately keeps related implementations, foundations and placeholders distinct from independently shipped products. Flagship systems have bilingual case studies; private work is shown without client code, secrets or personal data.
 
 **Legend:** **Live** is publicly available; **private commercial** is safely described client work; **engineering beta** has local/staging evidence without unverified external or compliance claims; **foundation** is active architecture or product groundwork; **navigation** is a portfolio entry point; **placeholder** is retained but not promoted as finished work.
 

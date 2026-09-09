@@ -10,6 +10,7 @@
 - [TTYL Platform](ttyl-platform.md) · on-prem collaboration: realtime, RBAC, storage, audit и system design.
 - [Доступное Право](dostupnoe-pravo.md) · публичная Legal CRM: PostgreSQL/RLS, CI и 192 checks.
 - [Softly / CoupleOS](coupleos.md) · founder-led relationship product: PWA, private flows и UX.
+- [Wedding Invitations Uzbekistan](wedding-invitations-uz.md) · мультиязычная платформа: десять арт-направлений, совместный editor, private publishing и RSVP.
 - [QA-портфолио](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · тест-дизайн, API, SQL, UI/E2E и автоматизация.
 
 ## AI, product foundations и business systems
@@ -34,6 +35,7 @@
 - [ChAT-app](chat-app.md) · [CardioGuard](cardioguard.md) · [med-exe](med-exe.md)
 - [Sentinel Edge](sentinel-edge.md) · [BioFlux Observer](bioflux-observer.md) · [Lazy Coding](lazy-coding.md)
 - [Echelon Desktop](echelon-desktop.md) · [IZATULO / BEL ALMA](izatulo-bel-alma.md) · [Helion](helion.md) · [Stones](stones.md) · [3D Landing](3d-landing.md)
+- [Gorilla Five Signals](gorilla-five-signals.md) · [Yulia SMM Portfolio](yulia-smm-portfolio.md)
 
 ## Как читать статусы / How to Read Status
 

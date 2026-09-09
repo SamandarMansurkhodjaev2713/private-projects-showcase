@@ -8,9 +8,9 @@
 
 ## Product & Project Delivery
 
-**1,3 года коммерческой product/project-практики.** От проблемного запроса до релиза: декомпозиция, приоритизация, требования и сценарии, планирование, синхронизация разработки/дизайна, риски, приёмка, демонстрация результата и документация решения. Эта зона ответственности дополняет инженерную работу, а не маскирует её.
+**1,7 года коммерческой и фриланс-практики в разработке и product/project delivery.** Внутри этого опыта — **11 месяцев в TTYL** в совмещённой зоне Product / Project Manager, Technical Lead, QA и AI Automation Engineer. От проблемного запроса до релиза: декомпозиция, приоритизация, требования и сценарии, планирование, синхронизация разработки/дизайна, риски, приёмка, демонстрация результата и документация решения.
 
-<sub><b>1.3 years of commercial product/project delivery practice.</b> From an ambiguous request to a release: decomposition, prioritization, requirements and flows, planning, engineering/design alignment, risks, acceptance, demos and documented decisions. This complements the engineering work rather than disguising it.</sub>
+<sub><b>1.7 years of commercial and freelance product/engineering delivery, including 11 months at TTYL</b> across Product / Project Management, Technical Lead, QA and AI Automation responsibilities. From an ambiguous request to a release: decomposition, prioritization, requirements and flows, planning, engineering/design alignment, risks, acceptance, demos and documented decisions.</sub>
 
 ## Сильнейшие системы
 
@@ -25,6 +25,10 @@
 ### [Telegram Task Bot for Google Sheets](cards/telegram-google-sheets-task-bot.md) — controlled spreadsheet workflow
 
 Приватный task workflow без сервера и отдельной базы: atomic Sheets updates, signed callbacks, durable outbox, retry/DLQ, AI confirmation и 126 локальных тестов. Внешняя acceptance-поставка помечена как следующий честный gate.
+
+### [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) — multilingual product platform
+
+Платформа свадебных сайтов для Узбекистана: десять самостоятельных арт-направлений, совместный редактор, приватная публикация и RSVP на русском, узбекской латинице и кириллице. Продуктовая логика, API-контракт, локализация и QA собраны в одном управляемом контуре.
 
 ## Главные точки входа
 
@@ -66,6 +70,7 @@
 - [Platform Core](cards/platform-core.md) — общий контур AI gateway, омниканального hub и evaluation.
 - [BOMOND Engineering Pack](cards/bomond-engineering-pack.md) — управляемый контур требований, решений, аудитов и QA для доставки AI-продукта.
 - [DentForma](cards/dentforma.md) — browser-based dental 3D workflow с private storage, role boundaries и executable QA evidence.
+- [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) — мультиязычная платформа приглашений с editor workflow, приватной публикацией и RSVP.
 </details>
 
 <details>
@@ -74,7 +79,7 @@
 - [TTYL Platform](cards/ttyl-platform.md), [BelfProctor](cards/belfproctor.md), [Marketbot](cards/marketbot.md), [VFS Killer](cards/vfs-killer-main.md).
 - [Task Manage Bot](cards/task-manage-bot.md) и публичный [Task-manager](https://github.com/SamandarMansurkhodjaev2713/Task-manager) — task/workflow automation.
 - [Vacation Agent](cards/vacation-agent.md) — отпуска, документы, импорт Excel, роли и подтверждения.
-- [Birthday Agent](cards/birthday-agent.md) — корпоративные поздравления, неизменяемый журнал и 718 тестов.
+- [Birthday Agent](cards/birthday-agent.md) — корпоративные поздравления, неизменяемый журнал и 761 тест.
 - [B24 Agent](cards/b24agent.md) — анализ продаж Bitrix24 и проверяемость цифр.
 - [AI Support](cards/p03-support.md), [AI Booking](cards/p04-booking.md), [LeadHunter](cards/p06-leadhunter.md) — три узких продукта с сильными safety-ограничениями.
 - [LaplaceFX](cards/laplacefx.md) — demo-исполнение Forex-стратегии, risk management и наблюдаемость.
@@ -92,6 +97,8 @@
 - [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md) — RU/UZ/EN B2B-сайт, SEO и Playwright E2E.
 - [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md) — публичные фронтенд-проекты с заметной визуальной инженерией.
 - [Echelon Desktop](cards/echelon-desktop.md) — live Astro-представление продукта с RU/EN/UZ, session narrative, reduced motion и visual/a11y evidence.
+- [Gorilla Five Signals](cards/gorilla-five-signals.md) — независимый Astro-концепт с пятью продуктовыми мирами, RU/UZ/EN, authored motion и строгими quality gates.
+- [Yulia SMM Portfolio](cards/yulia-smm-portfolio.md) — двуязычное editorial-портфолио на React с accessibility, visual regression и GitHub Pages delivery.
 </details>
 
 ## Как читать статусы
@@ -108,8 +115,8 @@ This is a curated portfolio of public products and code-safe private case studie
 
 [All cards](cards/README.md) · [Complete register](PROJECT_REGISTER.md) · [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Demos and evidence](proof.md)
 
-**Product/project delivery:** 1.3 years of commercial practice across decomposition, prioritization, requirements and flows, release planning, cross-functional coordination, acceptance, risk work and documented decisions.
+**Product/project delivery:** 1.7 years of commercial and freelance product/engineering delivery, including 11 months at TTYL across Product / Project Management, Technical Lead, QA and AI Automation responsibilities.
 
-**Start with:** [DentForma](cards/dentforma.md) for private dental 3D workflow and executable QA evidence; [MeetingFlow RU/UZ](cards/meetingflow.md) for production meeting automation; [Telegram Task Bot](cards/telegram-google-sheets-task-bot.md) for controlled serverless workflow design; [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
+**Start with:** [DentForma](cards/dentforma.md) for private dental 3D workflow and executable QA evidence; [MeetingFlow RU/UZ](cards/meetingflow.md) for production meeting automation; [Telegram Task Bot](cards/telegram-google-sheets-task-bot.md) for controlled serverless workflow design; [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) for multilingual product delivery; [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
 
 The full atlas is organised into product/AI systems, automation/backend, and mobile/desktop/embedded/frontend. The register keeps every repository visible while distinguishing shipped products from foundations, experiments and empty placeholders.

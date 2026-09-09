@@ -10,6 +10,7 @@
 | **[Доступное Право](cards/dostupnoe-pravo.md)** | Публичная Legal CRM: UX, Next.js, данные, RLS, интеграции, CI и 192 проверки. |
 | **[Klawis](cards/klawis.md)** | Legal AI: RAG, источники, правила, границы чувствительного домена и live delivery. |
 | **[Softly / CoupleOS](cards/coupleos.md)** | Founder-led mobile-first продукт: позиционирование, private flows, PWA и аккуратный consumer UX. |
+| **[Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md)** | Мультиязычная продуктовая платформа: editor workflow, приватная публикация, RSVP, API-контракт и release planning. |
 | **[Echelon Desktop](cards/echelon-desktop.md)** | Astro, мультиязычный продуктовый narrative, accessibility, visual regression и production-ready frontend discipline. |
 
 ## Backend, интеграции и system design / Backend, Integrations & System Design
@@ -46,7 +47,7 @@
 
 ## Product & Project Delivery
 
-**1,3 года коммерческой практики.** В этой части работы фокус — не на «координации ради координации», а на том, чтобы превратить неясную задачу в управляемую поставку:
+**1,7 года коммерческой и фриланс-практики, включая 11 месяцев в TTYL.** В этой части работы фокус — не на «координации ради координации», а на том, чтобы превратить неясную задачу в управляемую поставку:
 
 1. Уточнить проблему, пользователя, границы и критерии приёмки.
 2. Разбить работу на релизный объём, зависимости, риски и следующий проверяемый шаг.
@@ -61,7 +62,7 @@
 | --- | --- |
 | **Mobile и desktop** | [ChAT-app](cards/chat-app.md), [CardioGuard](cards/cardioguard.md), [med-exe](cards/med-exe.md) |
 | **Edge, IoT и telemetry** | [Sentinel Edge](cards/sentinel-edge.md), [BioFlux Observer](cards/bioflux-observer.md), [Lazy Coding](cards/lazy-coding.md) |
-| **B2B и визуальный frontend** | [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md), [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md), [Echelon](cards/echelon-desktop.md) |
+| **B2B и визуальный frontend** | [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md), [Gorilla Five Signals](cards/gorilla-five-signals.md), [Yulia SMM Portfolio](cards/yulia-smm-portfolio.md), [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md), [Echelon](cards/echelon-desktop.md) |
 
 Полная инвентаризация, включая связанные реализации и сохранённые заготовки: [Project Register](PROJECT_REGISTER.md). Все карточки: [Case Library](cards/README.md).
 
@@ -71,4 +72,4 @@
 
 Use this guide to select work by role: full-stack/product engineering, backend and integrations, AI/business automation, QA/quality engineering, product/project delivery, or client/edge/interface work. Every linked case is bilingual and documents actual maturity and available evidence; the [Project Register](PROJECT_REGISTER.md) keeps related versions and placeholders visible without presenting them as separate shipped products.
 
-**Product/project delivery:** 1.3 years of commercial practice across problem framing, requirements and acceptance criteria, scope and risk management, cross-functional alignment, release acceptance and documented next steps.
+**Product/project delivery:** 1.7 years of commercial and freelance product/engineering delivery, including 11 months at TTYL across Product / Project Management, Technical Lead, QA and AI Automation responsibilities.

@@ -4,7 +4,7 @@
 
 ## Сильнейшие системы / Flagship Systems
 
-- [DentForma](dentforma.md) · приватный dental 3D workflow: STL, роли, приватное хранилище, deterministic editing и executable QA evidence.
+- [DentForma / SmileMax](dentforma.md) · приватный dental 3D workflow: STL, роли, приватное хранилище, deterministic editing и executable QA evidence.
 - [MeetingFlow RU/UZ](meetingflow.md) · production meeting automation: Telegram, Calendar/Meet, tl;dv, ElevenLabs, Drive и надёжная доставка.
 - [Klawis](klawis.md) · Legal AI с RAG, источниками, цитатами и domain boundaries.
 - [TTYL Platform](ttyl-platform.md) · on-prem collaboration: realtime, RBAC, storage, audit и system design.
@@ -15,6 +15,9 @@
 
 ## AI, product foundations и business systems
 
+- [Tayvero](https://github.com/SamandarMansurkhodjaev2713/tayvero) · open-source CRM и управляемая основа Business OS; активная разработка.
+- `therio` · приватное продуктовое направление по самопознанию; без неподтверждённых деталей.
+- `wedding-invitations-uz` · приватный мультиязычный invitation workflow с редактором, публикацией и RSVP.
 - [CarSuperApp](carsuperapp.md) · multi-tenant PWA для автосервисов: RLS, recovery и risk-based QA.
 - [AI Classroom](ai-classroom.md) · privacy-first AI analytics и human review.
 - [Forge / Learning OS](forge-learning-os.md) · project-first learning/product platform.
@@ -32,6 +35,7 @@
 
 ## Mobile, desktop, embedded, data и frontend
 
+- [¡Vamos! Spanish](https://github.com/SamandarMansurkhodjaev2713/vamos-spanish) · испанский для начинающих с последовательными уроками, разговорной практикой, аудио и локальным прогрессом.
 - [ChAT-app](chat-app.md) · [CardioGuard](cardioguard.md) · [med-exe](med-exe.md)
 - [Sentinel Edge](sentinel-edge.md) · [BioFlux Observer](bioflux-observer.md) · [Lazy Coding](lazy-coding.md)
 - [Echelon Desktop](echelon-desktop.md) · [IZATULO / BEL ALMA](izatulo-bel-alma.md) · [Helion](helion.md) · [Stones](stones.md) · [3D Landing](3d-landing.md)

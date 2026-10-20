@@ -14,9 +14,9 @@
 
 ## Сильнейшие системы
 
-### [DentForma](cards/dentforma.md) — private dental 3D workflow
+### [DentForma / SmileMax](cards/dentforma.md) — private dental 3D workflow
 
-Ролевая browser-система для 2–4 STL-моделей, детерминированного редактирования, приватного хранения, audit и неизменяемых ревизий. Engineering beta имеет исполнимые QA-доказательства и готова к контролируемому пилоту; medical/compliance claims не раздуваются.
+Приватная ролевая browser-система для стоматологических 3D-моделей. В репозитории продуктовая линия называется DentForma, текущий пользовательский бренд — SmileMax. Engineering beta имеет исполнимые QA-доказательства; статусы и ограничения описаны без заявлений о клинической готовности или сертификации. [Скриншоты реального интерфейса](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-2026-10-18) · [Дизайн-концепты, отдельно помеченные как макеты](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-design-2026-10-20).
 
 ### [MeetingFlow RU/UZ](cards/meetingflow.md) — production meeting automation
 
@@ -85,6 +85,8 @@
 - [LaplaceFX](cards/laplacefx.md) — demo-исполнение Forex-стратегии, risk management и наблюдаемость.
 - [MeetingFlow RU/UZ](cards/meetingflow.md) — production meeting automation с serverless-интеграциями и наблюдаемым восстановлением.
 - [Telegram Task Bot for Google Sheets](cards/telegram-google-sheets-task-bot.md) — private task workflow: atomic Sheets transactions, AI confirmation, retry/DLQ и release gates.
+- [Tayvero](https://github.com/SamandarMansurkhodjaev2713/tayvero) — открытая CRM и развиваемая основа Business OS; README отделяет реализованные функции от интеграций, требующих настройки.
+- `therio` — приватный продуктовый проект в области самопознания и психологического развития; описание ограничено метаданными репозитория.
 </details>
 
 <details>
@@ -96,6 +98,7 @@
 - [Lazy Coding](cards/lazy-coding.md) — жестовое управление компьютером через computer vision.
 - [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md) — RU/UZ/EN B2B-сайт, SEO и Playwright E2E.
 - [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md) — публичные фронтенд-проекты с заметной визуальной инженерией.
+- [¡Vamos! Spanish](https://github.com/SamandarMansurkhodjaev2713/vamos-spanish) — испанский для русскоязычных начинающих: последовательные уроки, разговорная практика, аудио и локальный прогресс.
 - [Echelon Desktop](cards/echelon-desktop.md) — live Astro-представление продукта с RU/EN/UZ, session narrative, reduced motion и visual/a11y evidence.
 - [Gorilla Five Signals](cards/gorilla-five-signals.md) — независимый Astro-концепт с пятью продуктовыми мирами, RU/UZ/EN, authored motion и строгими quality gates.
 - [Yulia SMM Portfolio](cards/yulia-smm-portfolio.md) — двуязычное editorial-портфолио на React с accessibility, visual regression и GitHub Pages delivery.
@@ -117,6 +120,6 @@ This is a curated portfolio of public products and code-safe private case studie
 
 **Product/project delivery:** 1.7 years of commercial and freelance product/engineering delivery, including 11 months at TTYL across Product / Project Management, Technical Lead, QA and AI Automation responsibilities.
 
-**Start with:** [DentForma](cards/dentforma.md) for private dental 3D workflow and executable QA evidence; [MeetingFlow RU/UZ](cards/meetingflow.md) for production meeting automation; [Telegram Task Bot](cards/telegram-google-sheets-task-bot.md) for controlled serverless workflow design; [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) for multilingual product delivery; [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
+**Start with:** [DentForma / SmileMax](cards/dentforma.md) for private dental 3D workflow and executable QA evidence; [MeetingFlow RU/UZ](cards/meetingflow.md) for production meeting automation; [Tayvero](https://github.com/SamandarMansurkhodjaev2713/tayvero) for open-source CRM and governed AI workflows; [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) for multilingual product delivery; [¡Vamos! Spanish](https://github.com/SamandarMansurkhodjaev2713/vamos-spanish) for a learning product; [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
 
-The full atlas is organised into product/AI systems, automation/backend, and mobile/desktop/embedded/frontend. The register keeps every repository visible while distinguishing shipped products from foundations, experiments and empty placeholders.
+The full atlas is organised into product/AI systems, automation/backend, and mobile/desktop/embedded/frontend. The register distinguishes shipped products from foundations, experiments and empty placeholders. Recent additions include [Gorilla Five Signals](https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept) and private product lines in self-development and multilingual event invitations; their listing does not imply a public launch.

@@ -1,4 +1,6 @@
-# DentForma
+# DentForma / SmileMax
+
+Актуальный пользовательский бренд проекта — **SmileMax**; DentForma остаётся названием репозитория и технической продуктовой линии. В приватном репозитории доступны [проверенные снимки действующего интерфейса](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-2026-10-18) и отдельно [дизайн-концепты, помеченные как концепты](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-design-2026-10-20).
 
 <p><img alt="Dental 3D" src="https://img.shields.io/badge/Dental%203D-private%20workflow-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-engineering%20beta-e3a008?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/Quality-executable%20evidence-0f6b52?style=flat-square"></p>
 

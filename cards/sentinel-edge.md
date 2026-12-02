@@ -1,5 +1,7 @@
 # Sentinel Edge / smart-system
 
+<img src="../assets/covers/sentinel.jpg" alt="Sentinel Edge / smart-system" width="100%">
+
 <p>
   <img alt="Arduino" src="https://img.shields.io/badge/Arduino-Firmware-00878f?style=flat-square">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-Serial%20Bridge-339933?style=flat-square">
@@ -77,4 +79,4 @@
 
 ---
 
-[Назад к галерее](README.md) | [Case study](../case-studies/sentinel-edge.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

@@ -1,5 +1,7 @@
 # CardioGuard
 
+<img src="../assets/covers/cardioguard.jpg" alt="CardioGuard" width="100%">
+
 <p>
   <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-149eca?style=flat-square">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-Compose-7f52ff?style=flat-square">
@@ -38,4 +40,4 @@
 React Native/Expo and the original Kotlin/Compose implementation share a domain-first approach. Deterministic calculators and engines are separated from UI/I/O; Jest, strict TypeScript and CI cover calculations, persistence, store and screens. The project is presented as an academic prototype, not a clinically validated medical device.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

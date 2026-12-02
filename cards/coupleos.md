@@ -1,5 +1,7 @@
 # CoupleOS / Softly
 
+<img src="../assets/covers/softly.jpg" alt="CoupleOS / Softly" width="100%">
+
 <p>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-App-111111?style=flat-square">
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Auth%20%2B%20Data-3ecf8e?style=flat-square">
@@ -77,4 +79,4 @@
 
 ---
 
-[Назад к галерее](README.md) | [Case study](../case-studies/coupleos.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

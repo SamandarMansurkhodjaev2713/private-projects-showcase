@@ -1,5 +1,7 @@
 # IZATULO / BEL ALMA
 
+<img src="../assets/covers/izatullo.jpg" alt="IZATULO / BEL ALMA" width="100%">
+
 <p>
   <img alt="Frontend" src="https://img.shields.io/badge/Frontend-HTML%20CSS%20JS-c64b36?style=flat-square">
   <img alt="Languages" src="https://img.shields.io/badge/i18n-RU%20UZ%20EN-0f766e?style=flat-square">
@@ -42,4 +44,4 @@ Static HTML/CSS/JavaScript keeps deployment simple and fast. Content and RU/UZ/E
 **Links:** [repository](https://github.com/SamandarMansurkhodjaev2713/izatullo-komir-) · [live website](https://samandarmansurkhodjaev2713.github.io/izatullo-komir-/)
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

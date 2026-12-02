@@ -1,5 +1,7 @@
 # ChAT-app — offline-first мессенджер
 
+<img src="../assets/covers/chat-app.jpg" alt="ChAT-app — offline-first мессенджер" width="100%">
+
 <p>
   <img alt="Status" src="https://img.shields.io/badge/Status-Public%20learning%20project-c64b36?style=flat-square">
   <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-61dafb?style=flat-square">
@@ -51,4 +53,4 @@ Security coverage includes cryptographically generated, HMAC-protected OTP codes
 
 ---
 
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

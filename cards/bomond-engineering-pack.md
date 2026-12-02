@@ -19,4 +19,4 @@
 Private engineering pack for delivering BOMOND v1 with Claude Code, Codex or another repository-aware agent. It is a control plane rather than product code: specifications, decision register, source evidence, task authorization, audits, test evidence and context rules. The canonical hierarchy prevents an agent from silently promoting inference into a requirement; validation and read-only planning precede implementation.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

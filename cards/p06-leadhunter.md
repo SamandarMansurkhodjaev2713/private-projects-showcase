@@ -17,4 +17,4 @@
 Personal lead-hunting machine that monitors owner-approved sources, scores candidates against an ICP and delivers only high-value candidates for a human decision. Discovery, qualification, explanation and the owner’s queue are separate; automatic outreach is deliberately excluded.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

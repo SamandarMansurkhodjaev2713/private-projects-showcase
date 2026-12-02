@@ -1,125 +1,302 @@
-# Атлас проектов Самандара Мансурходжаева
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-showcase-dark.png">
+  <img src="assets/banner-showcase-light.png" alt="Selected Work — Samandar Mansurkhodjaev" width="100%">
+</picture>
 
-**Продуктовая разработка · product/project delivery · прикладной AI · автоматизация · инженерия качества**
+<p align="right"><small><a href="README.ru.md">Русский</a> · <b>English</b></small></p>
 
-Это не склад ссылок. Здесь собраны живые публичные продукты и безопасные карточки приватных систем: проблема, зона ответственности, архитектура, причины решений, QA-подход и честный статус. Исходный код клиентов, секреты и персональные данные не публикуются.
+Products, platforms and websites I have conceived, designed and built. Private projects are shown through their interface, architecture and my role — never client code, keys or personal data. Every project states its real status.
 
-[Все карточки](cards/README.md) · [Полный реестр](PROJECT_REGISTER.md) · [QA-портфолио](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Демо и доказательства](proof.md)
+<p align="center"><a href="#featured">Featured</a> · <a href="#products--platforms">Products</a> · <a href="#ai--automation">AI & automation</a> · <a href="#websites--frontend">Websites</a> · <a href="#more-projects">More</a> · <a href="https://github.com/SamandarMansurkhodjaev2713">Profile</a></p>
 
-## Product & Project Delivery
+## Featured
 
-**1,7 года коммерческой и фриланс-практики в разработке и product/project delivery.** Внутри этого опыта — **11 месяцев в TTYL** в совмещённой зоне Product / Project Manager, Technical Lead, QA и AI Automation Engineer. От проблемного запроса до релиза: декомпозиция, приоритизация, требования и сценарии, планирование, синхронизация разработки/дизайна, риски, приёмка, демонстрация результата и документация решения.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="cards/dentforma.md"><img src="assets/covers/smilemax.jpg" alt="SmileMax · DentForma" width="100%"></a>
+<h3>SmileMax · DentForma</h3>
+Browser-based 3D tooth-shape review: the lab, the doctor and the patient work on one model.<br>
+<small><b>Private · beta</b> · React · Three.js · NestJS · PostgreSQL · Playwright</small><br>
+<small><a href="cards/dentforma.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="cards/button-erp.md"><img src="assets/covers/button-erp.jpg" alt="Button ERP" width="100%"></a>
+<h3>Button ERP</h3>
+Button agency’s internal system: tasks, content, CRM, projects, people and finance. 154 screens, light and dark.<br>
+<small><b>Private · in use</b> · Next.js 16 · React 19 · PostgreSQL · Drizzle</small><br>
+<small><a href="cards/button-erp.md">Case</a></small>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://softlylove.uz"><img src="assets/covers/softly.jpg" alt="Softly" width="100%"></a>
+<h3>Softly</h3>
+An app for couples: shared rituals, conversations and a private space for two.<br>
+<small><b>Live</b> · Next.js · Supabase · PWA</small><br>
+<small><a href="https://softlylove.uz">Live</a> · <a href="cards/coupleos.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SamandarMansurkhodjaev2713/tayvero"><img src="assets/covers/tayvero.jpg" alt="Tayvero" width="100%"></a>
+<h3>Tayvero</h3>
+Open-source CRM and Business OS foundation: contacts, deals and accountable AI workflows.<br>
+<small><b>Open source</b> · React · TypeScript · PostgreSQL</small><br>
+<small><a href="https://github.com/SamandarMansurkhodjaev2713/tayvero">Code</a></small>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://baburism-art-space.majorquail512.chatgpt.site/ru"><img src="assets/covers/baburism.jpg" alt="Baburism" width="100%"></a>
+<h3>Baburism</h3>
+Website and CMS for artist Babur Ismailov’s space: detail-level artwork viewer, catalogue, RU/UZ/EN.<br>
+<small><b>Live</b> · React · Cloudflare Workers · D1 · R2</small><br>
+<small><a href="https://baburism-art-space.majorquail512.chatgpt.site/ru">Live</a> · <a href="cards/baburism.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="cards/superlofi-cam.md"><img src="assets/covers/superlofi.jpg" alt="Super LoFi Cam" width="100%"></a>
+<h3>Super LoFi Cam</h3>
+A native camera with character: 220 virtual cameras, Pro mode, scopes and an honest editor.<br>
+<small><b>In development</b> · Kotlin Multiplatform · Compose · SwiftUI · Metal</small><br>
+<small><a href="cards/superlofi-cam.md">Case</a></small>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="cards/dentorvi.md"><img src="assets/covers/dentorvi.jpg" alt="DENTORVI Studio" width="100%"></a>
+<h3>DENTORVI Studio</h3>
+The next generation of SmileMax: review rounds, comments, tasks and patient presentations.<br>
+<small><b>Private · preview</b> · React · Three.js · NestJS · Prisma</small><br>
+<small><a href="cards/dentorvi.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="cards/meetingflow.md"><img src="assets/covers/meetingflow.jpg" alt="MeetingFlow" width="100%"></a>
+<h3>MeetingFlow</h3>
+Meetings end to end: booking in Telegram, Google Meet, transcript, report in Drive and a summary back in chat.<br>
+<small><b>Production</b> · Apps Script · Cloudflare Workers · Google APIs</small><br>
+<small><a href="cards/meetingflow.md">Case</a></small>
+</td>
+</tr>
+</table>
 
-<sub><b>1.7 years of commercial and freelance product/engineering delivery, including 11 months at TTYL</b> across Product / Project Management, Technical Lead, QA and AI Automation responsibilities. From an ambiguous request to a release: decomposition, prioritization, requirements and flows, planning, engineering/design alignment, risks, acceptance, demos and documented decisions.</sub>
+## Products & platforms
 
-## Сильнейшие системы
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="cards/therio.md"><img src="assets/covers/therio.jpg" alt="Therio" width="100%"></a>
+<h3>Therio</h3>
+A self-discovery platform: journal, questionnaires and plans with history. Closed pilot.<br>
+<small><b>Private · pilot</b> · Python · PostgreSQL · Playwright</small><br>
+<small><a href="cards/therio.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="cards/wedding-invitations-uz.md"><img src="assets/covers/wedding.jpg" alt="Wedding Invitations" width="100%"></a>
+<h3>Wedding Invitations</h3>
+Wedding invitation sites: 10 art directions, an editor, private links and RSVP in three languages.<br>
+<small><b>Private</b> · TypeScript · React · PostgreSQL · OpenAPI</small><br>
+<small><a href="cards/wedding-invitations-uz.md">Case</a></small>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="cards/ttyl-platform.md"><img src="assets/covers/ttyl.jpg" alt="TTYL Platform" width="100%"></a>
+<h3>TTYL Platform</h3>
+An on-prem team platform: projects, chat, files, search, roles, audit and realtime.<br>
+<small><b>Private</b> · NestJS · Next.js · PostgreSQL · Redis · MinIO</small><br>
+<small><a href="cards/ttyl-platform.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="cards/carsuperapp.md"><img src="assets/covers/carsuperapp.jpg" alt="CarSuperApp" width="100%"></a>
+<h3>CarSuperApp</h3>
+A PWA for Uzbek auto-service workshops: bookings, work orders and tenant isolation.<br>
+<small><b>Private</b> · TypeScript · PWA · PostgreSQL</small><br>
+<small><a href="cards/carsuperapp.md">Case</a></small>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="cards/klawis.md"><img src="assets/covers/klawis.jpg" alt="Klawis" width="100%"></a>
+<h3>Klawis</h3>
+Legal AI: question routing, source retrieval and answers with citations.<br>
+<small><b>Private</b> · FastAPI · Next.js · Supabase · pgvector</small><br>
+<small><a href="cards/klawis.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo"><img src="assets/covers/dostupnoe-pravo.jpg" alt="Доступное Право" width="100%"></a>
+<h3>Доступное Право</h3>
+A legal-practice CRM: clients, cases, statuses, RLS and 192 automated checks.<br>
+<small><b>Open source</b> · Next.js · PostgreSQL · Playwright</small><br>
+<small><a href="https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo">Code</a> · <a href="cards/dostupnoe-pravo.md">Case</a></small>
+</td>
+</tr>
+</table>
 
-### [DentForma / SmileMax](cards/dentforma.md) — private dental 3D workflow
+## AI & automation
 
-Приватная ролевая browser-система для стоматологических 3D-моделей. В репозитории продуктовая линия называется DentForma, текущий пользовательский бренд — SmileMax. Engineering beta имеет исполнимые QA-доказательства; статусы и ограничения описаны без заявлений о клинической готовности или сертификации. [Скриншоты реального интерфейса](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-2026-10-18) · [Дизайн-концепты, отдельно помеченные как макеты](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-design-2026-10-20).
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="cards/button-hr.md"><img src="assets/covers/button-hr.jpg" alt="Button HR" width="100%"></a>
+<h3>Button HR</h3>
+Hiring inside Telegram: a candidate bot, a staff bot and an adaptive interview.<br>
+<small><b>In development</b> · Telegram · TypeScript · Cloudflare Workers</small><br>
+<small><a href="cards/button-hr.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="cards/telegram-google-sheets-task-bot.md"><img src="assets/covers/sheets-bot.jpg" alt="Task Bot × Sheets" width="100%"></a>
+<h3>Task Bot × Sheets</h3>
+Telegram tasks on Google Sheets: atomic writes, AI confirmation, audit and 126 tests.<br>
+<small><b>Private</b> · TypeScript · Google Sheets · Telegram</small><br>
+<small><a href="cards/telegram-google-sheets-task-bot.md">Case</a></small>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai"><img src="assets/covers/growthops.jpg" alt="GrowthOps AI" width="100%"></a>
+<h3>GrowthOps AI</h3>
+AI automation catalogue for SMB: money and irreversible actions follow strict rules.<br>
+<small><b>Open catalogue</b> · Python · TypeScript · LLM</small><br>
+<small><a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai">Code</a> · <a href="cards/growthops-ai.md">Case</a></small>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/SamandarMansurkhodjaev2713/ChAT-app"><img src="assets/covers/chat-app.jpg" alt="ChAT" width="100%"></a>
+<h3>ChAT</h3>
+An offline-first messenger: durable outbox, realtime, OTP sign-in and tested security rules.<br>
+<small><b>Open source</b> · React Native · Expo · Firebase</small><br>
+<small><a href="https://github.com/SamandarMansurkhodjaev2713/ChAT-app">Code</a> · <a href="cards/chat-app.md">Case</a></small>
+</td>
+</tr>
+</table>
 
-### [MeetingFlow RU/UZ](cards/meetingflow.md) — production meeting automation
+## Websites & frontend
 
-Корпоративный маршрут Telegram → Google Calendar/Meet → tl;dv → ElevenLabs → Drive → Telegram. Управляемая serverless-архитектура с idempotency, retry, polling fallback, delivery proof и безопасным хранением секретов.
+Every site below is live in the browser.
 
-### [Telegram Task Bot for Google Sheets](cards/telegram-google-sheets-task-bot.md) — controlled spreadsheet workflow
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/button-agency/"><img src="assets/covers/button-agency.jpg" alt="Button Agency" width="100%"></a>
+<b>Button Agency</b><br>
+<small>Marketing agency website</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/button-agency/">Live</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/"><img src="assets/covers/tayyor-obed.jpg" alt="Tayyor Obed" width="100%"></a>
+<b>Tayyor Obed</b><br>
+<small>Corporate lunch landing with Telegram leads</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/tayyor-obed">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://izzatullo.uz/"><img src="assets/covers/izatullo.jpg" alt="Izzatullo Kamoli" width="100%"></a>
+<b>Izzatullo Kamoli</b><br>
+<small>B2B supplier website, RU/UZ/EN</small><br>
+<small><a href="https://izzatullo.uz/">Live</a> · <a href="cards/izatulo-bel-alma.md">Case</a></small>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/helion/"><img src="assets/covers/helion.jpg" alt="Helion" width="100%"></a>
+<b>Helion</b><br>
+<small>Cinematic space-tourism site</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/helion/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/helion">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/stones/"><img src="assets/covers/stones.jpg" alt="Stones" width="100%"></a>
+<b>Stones</b><br>
+<small>A journey into geological time</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/stones/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/stones">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/"><img src="assets/covers/3d-landing.jpg" alt="3D Landing" width="100%"></a>
+<b>3D Landing</b><br>
+<small>Three.js landing with scroll motion</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/3d-landing">Code</a></small>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/"><img src="assets/covers/gorilla.jpg" alt="Gorilla Five Signals" width="100%"></a>
+<b>Gorilla Five Signals</b><br>
+<small>Independent brand concept</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/"><img src="assets/covers/echelon.jpg" alt="Echelon Desktop" width="100%"></a>
+<b>Echelon Desktop</b><br>
+<small>Product presentation, RU/UZ/EN</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/echelon-site-main">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/YuliaCV/"><img src="assets/covers/yulia.jpg" alt="Yulia Brynskikh" width="100%"></a>
+<b>Yulia Brynskikh</b><br>
+<small>SMM specialist portfolio</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/YuliaCV/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/YuliaCV">Code</a></small>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/"><img src="assets/covers/vamos.jpg" alt="¡Vamos! Spanish" width="100%"></a>
+<b>¡Vamos! Spanish</b><br>
+<small>Spanish for Russian speakers</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/vamos-spanish">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/academic-english/"><img src="assets/covers/academic-english.jpg" alt="Academic English" width="100%"></a>
+<b>Academic English</b><br>
+<small>30-day English course</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/academic-english/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/academic-english">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/"><img src="assets/covers/itpu-quiz.jpg" alt="ITPU AI Quiz" width="100%"></a>
+<b>ITPU AI Quiz</b><br>
+<small>Interactive AI quiz</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/itpu-ai-quiz">Code</a></small>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/"><img src="assets/covers/sentinel.jpg" alt="Sentinel Edge" width="100%"></a>
+<b>Sentinel Edge</b><br>
+<small>Monitoring: Arduino → Node.js → React</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/cardioguard/"><img src="assets/covers/cardioguard.jpg" alt="CardioGuard" width="100%"></a>
+<b>CardioGuard</b><br>
+<small>Cardiovascular risk monitoring</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/cardioguard/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/cardioguard">Code</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/"><img src="assets/covers/cv.jpg" alt="Portfolio" width="100%"></a>
+<b>Portfolio</b><br>
+<small>My interactive portfolio</small><br>
+<small><a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/">Live</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/CV-Samandar">Code</a></small>
+</td>
+</tr>
+</table>
 
-Приватный task workflow без сервера и отдельной базы: atomic Sheets updates, signed callbacks, durable outbox, retry/DLQ, AI confirmation и 126 локальных тестов. Внешняя acceptance-поставка помечена как следующий честный gate.
+## More projects
 
-### [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) — multilingual product platform
-
-Платформа свадебных сайтов для Узбекистана: десять самостоятельных арт-направлений, совместный редактор, приватная публикация и RSVP на русском, узбекской латинице и кириллице. Продуктовая логика, API-контракт, локализация и QA собраны в одном управляемом контуре.
-
-## Главные точки входа
-
-### [Klawis](cards/klawis.md) — Legal AI с источниками, правилами и ответственным UX
-
-Живой продукт для навигации по правовым вопросам Узбекистана. Здесь важны не только RAG и chat: маршрутизация, цитирование, детерминированная подсудность, проверка вывода и понятные границы юридической информации.
-
-[Открыть klawis.uz](https://klawis.uz)
-
-### [Доступное Право](cards/dostupnoe-pravo.md) — публичная Legal CRM
-
-Клиенты, дела, статусы, история, следующий шаг и интеграции. Архитектура, RLS, конкурентные обновления, CI и **192 проверки** доступны для изучения в публичном репозитории.
-
-[Открыть демо](https://dostupnoe-pravo-alpha.vercel.app) · [Открыть код](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo)
-
-### [TTYL Platform](cards/ttyl-platform.md) — on-prem collaboration system
-
-Приватная корпоративная система: проекты, чаты, файлы, поиск, роли, аудит и realtime. Публичная карточка раскрывает инженерную глубину без раскрытия клиентского кода.
-
-### [GrowthOps AI](cards/growthops-ai.md) — прикладная автоматизация для SMB
-
-Каталог операционных AI-продуктов, построенный на принципе: детерминированные правила для денег и необратимых действий, AI — только как контролируемый помощник, человек — в рискованных точках.
-
-### [QA-портфолио](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) — качество, которое можно проверить
-
-Тест-дизайн, API, SQL, UI/E2E, автоматизация и QA-кейсы по реальным продуктовым рискам, а не учебные «логин-пароль» примеры.
-
-## Полная работа по направлениям
-
-<details open>
-<summary><b>Продукты, AI и system design</b></summary>
-
-- [CarSuperApp](cards/carsuperapp.md) — multi-tenant PWA для автосервисов: изоляция, recovery, CI и risk-based QA.
-- [Klawis](cards/klawis.md) и [Klawis PAA](cards/klawis-paa.md) — публичная продуктовая витрина и приватная реализация legal AI-навигации.
-- [Softly / CoupleOS](cards/coupleos.md) — founder-led продукт для пар, privacy-first UX и PWA.
-- [AI Classroom](cards/ai-classroom.md) — evidence-first аналитика аудитории с human review.
-- [Forge / Learning OS](cards/forge-learning-os.md) — project-first learning platform и evidence engine.
-- [Дело](cards/delo.md) — небольшая live CRM-демонстрация с изолированным workspace и канбаном.
-- [Platform Core](cards/platform-core.md) — общий контур AI gateway, омниканального hub и evaluation.
-- [BOMOND Engineering Pack](cards/bomond-engineering-pack.md) — управляемый контур требований, решений, аудитов и QA для доставки AI-продукта.
-- [DentForma](cards/dentforma.md) — browser-based dental 3D workflow с private storage, role boundaries и executable QA evidence.
-- [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) — мультиязычная платформа приглашений с editor workflow, приватной публикацией и RSVP.
-</details>
-
-<details>
-<summary><b>Автоматизация, агенты и backend</b></summary>
-
-- [TTYL Platform](cards/ttyl-platform.md), [BelfProctor](cards/belfproctor.md), [Marketbot](cards/marketbot.md), [VFS Killer](cards/vfs-killer-main.md).
-- [Task Manage Bot](cards/task-manage-bot.md) и публичный [Task-manager](https://github.com/SamandarMansurkhodjaev2713/Task-manager) — task/workflow automation.
-- [Vacation Agent](cards/vacation-agent.md) — отпуска, документы, импорт Excel, роли и подтверждения.
-- [Birthday Agent](cards/birthday-agent.md) — корпоративные поздравления, неизменяемый журнал и 761 тест.
-- [B24 Agent](cards/b24agent.md) — анализ продаж Bitrix24 и проверяемость цифр.
-- [AI Support](cards/p03-support.md), [AI Booking](cards/p04-booking.md), [LeadHunter](cards/p06-leadhunter.md) — три узких продукта с сильными safety-ограничениями.
-- [LaplaceFX](cards/laplacefx.md) — demo-исполнение Forex-стратегии, risk management и наблюдаемость.
-- [MeetingFlow RU/UZ](cards/meetingflow.md) — production meeting automation с serverless-интеграциями и наблюдаемым восстановлением.
-- [Telegram Task Bot for Google Sheets](cards/telegram-google-sheets-task-bot.md) — private task workflow: atomic Sheets transactions, AI confirmation, retry/DLQ и release gates.
-- [Tayvero](https://github.com/SamandarMansurkhodjaev2713/tayvero) — открытая CRM и развиваемая основа Business OS; README отделяет реализованные функции от интеграций, требующих настройки.
-- `therio` — приватный продуктовый проект в области самопознания и психологического развития; описание ограничено метаданными репозитория.
-</details>
-
-<details>
-<summary><b>Mobile, desktop, embedded, data и frontend</b></summary>
-
-- [ChAT-app](cards/chat-app.md) — offline-first React Native messenger, OTP и security-rule tests.
-- [CardioGuard](cards/cardioguard.md) и [med-exe](cards/med-exe.md) — health-tech на mobile и desktop.
-- [Sentinel Edge](cards/sentinel-edge.md) и [BioFlux Observer](cards/bioflux-observer.md) — от firmware/telemetry до операторского dashboard.
-- [Lazy Coding](cards/lazy-coding.md) — жестовое управление компьютером через computer vision.
-- [IZATULO / BEL ALMA](cards/izatulo-bel-alma.md) — RU/UZ/EN B2B-сайт, SEO и Playwright E2E.
-- [Helion](cards/helion.md), [Stones](cards/stones.md), [3D Landing](cards/3d-landing.md) — публичные фронтенд-проекты с заметной визуальной инженерией.
-- [¡Vamos! Spanish](https://github.com/SamandarMansurkhodjaev2713/vamos-spanish) — испанский для русскоязычных начинающих: последовательные уроки, разговорная практика, аудио и локальный прогресс.
-- [Echelon Desktop](cards/echelon-desktop.md) — live Astro-представление продукта с RU/EN/UZ, session narrative, reduced motion и visual/a11y evidence.
-- [Gorilla Five Signals](cards/gorilla-five-signals.md) — независимый Astro-концепт с пятью продуктовыми мирами, RU/UZ/EN, authored motion и строгими quality gates.
-- [Yulia SMM Portfolio](cards/yulia-smm-portfolio.md) — двуязычное editorial-портфолио на React с accessibility, visual regression и GitHub Pages delivery.
-</details>
-
-## Как читать статусы
-
-**Live** — доступен публично. **Приватный коммерческий** — реальная система, описанная безопасно. **Engineering beta** — локально/стендово проверенная система без неподтверждённых external или compliance claims. **Активная основа** — код и архитектура существуют, но зрелость не выдается за production. **Прототип** — исследовательская или учебная реализация. **Реестр** — полный список, где будущие или пустые репозитории помечены именно так.
+| Project | What it is |
+| --- | --- |
+| [Birthday Agent](cards/birthday-agent.md) | Corporate birthday workflow: Excel import, PostgreSQL, audit log and 761 tests |
+| [Vacation Agent](cards/vacation-agent.md) | Vacations in Telegram: roles, Excel diff, documents and audit |
+| [B24 Agent](cards/b24agent.md) | Traceable, scheduled Bitrix24 sales analytics |
+| [AI Support · Booking · LeadHunter](cards/p03-support.md) | Three focused AI products with strict guardrails |
+| [Platform Core](cards/platform-core.md) | Shared foundation for AI products: contracts, workflows, quality gates |
+| [Task-manager](https://github.com/SamandarMansurkhodjaev2713/Task-manager) | Rust Telegram task bot: clean architecture, reminders, Docker |
+| [Marketbot](cards/marketbot.md) | Commerce platform: subscriptions, RabbitMQ events, admin web |
+| [AI Classroom](cards/ai-classroom.md) | Classroom analytics with private AI workers and human review |
+| [Forge Learning OS](cards/forge-learning-os.md) | Project-first learning with skill evidence and portfolio cases |
+| [med-exe](cards/med-exe.md) | Offline Windows app: risk calculation in Rust and Tauri |
+| [BioFlux Observer](cards/bioflux-observer.md) | Biogas plant telemetry: alarms and data quality |
+| [ITPU VR](https://github.com/SamandarMansurkhodjaev2713/ITPU_3D_Meta_VR_Game) | Meta Quest 3 VR experience for a university showcase |
+| [Дело](cards/delo.md) | A small CRM: isolated workspaces and kanban |
+| [LaplaceFX](cards/laplacefx.md) | Trading strategy research: backtests and risk management |
+| [Lazy Coding](cards/lazy-coding.md) | Hand-gesture computer control with OpenCV and MediaPipe |
 
 ---
 
-# English
+<small><b>Status labels.</b> <b>Live</b> — publicly available. <b>Production</b> — running for a client. <b>Private</b> — a real system with closed code. <b>Beta / preview / pilot</b> — running on staging or for a limited group. <b>In development</b> — active work, not released yet.</small>
 
-## Samandar Mansurkhodjaev — Project Atlas
-
-This is a curated portfolio of public products and code-safe private case studies. Each card states the problem, ownership, architecture, quality approach, available proof and actual maturity without exposing client code, secrets or personal data.
-
-[All cards](cards/README.md) · [Complete register](PROJECT_REGISTER.md) · [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) · [Demos and evidence](proof.md)
-
-**Product/project delivery:** 1.7 years of commercial and freelance product/engineering delivery, including 11 months at TTYL across Product / Project Management, Technical Lead, QA and AI Automation responsibilities.
-
-**Start with:** [DentForma / SmileMax](cards/dentforma.md) for private dental 3D workflow and executable QA evidence; [MeetingFlow RU/UZ](cards/meetingflow.md) for production meeting automation; [Tayvero](https://github.com/SamandarMansurkhodjaev2713/tayvero) for open-source CRM and governed AI workflows; [Wedding Invitations Uzbekistan](cards/wedding-invitations-uz.md) for multilingual product delivery; [¡Vamos! Spanish](https://github.com/SamandarMansurkhodjaev2713/vamos-spanish) for a learning product; [Klawis](cards/klawis.md) for source-grounded legal AI; [Dostupnoe Pravo](cards/dostupnoe-pravo.md) for public full-stack CRM and 192 tests; [TTYL Platform](cards/ttyl-platform.md) for private enterprise system design; and the [QA portfolio](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio) for evidence across requirements, APIs, data, UI and E2E.
-
-The full atlas is organised into product/AI systems, automation/backend, and mobile/desktop/embedded/frontend. The register distinguishes shipped products from foundations, experiments and empty placeholders. Recent additions include [Gorilla Five Signals](https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept) and private product lines in self-development and multilingual event invitations; their listing does not imply a public launch.
+<p align="center">Get in touch: <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/">portfolio</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA portfolio</a></p>

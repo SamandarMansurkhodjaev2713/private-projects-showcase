@@ -38,4 +38,4 @@
 The React/TypeScript architecture separates domain models, mock API contracts and UI panels. A deliberate read-only boundary keeps the prototype away from equipment control, while simulated operational scenarios validate alarms, drift, poor-data and investor reporting flows before real telemetry integration.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

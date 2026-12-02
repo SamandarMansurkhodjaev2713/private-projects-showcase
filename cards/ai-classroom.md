@@ -40,4 +40,4 @@
 The platform records timestamped evidence with source model, confidence, data-quality state and review state. FastAPI, React/TypeScript, Python workers, shared contracts, queues and local storage are separated through layered architecture and ports. Local-first processing protects sensitive media; deterministic demo data and golden reports make the system reviewable and regression-testable before real-room hardware is connected.
 
 ---
-[Назад к галерее](README.md) | [Case study](../case-studies/ai-classroom.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

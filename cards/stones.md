@@ -1,5 +1,7 @@
 # Stones
 
+<img src="../assets/covers/stones.jpg" alt="Stones" width="100%">
+
 <p><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Frontend-3178c6?style=flat-square"> <img alt="QA" src="https://img.shields.io/badge/QA-Documented-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20creative%20site-e3a008?style=flat-square"></p>
 
 ## Русский
@@ -17,4 +19,4 @@
 Public cinematic journey through geological time in Russian and Uzbek. The TypeScript/Vite project separates content, visual scenes and UI logic, and includes documentation, QA notes and deployment structure so the visual experience remains maintainable rather than a disposable static page.
 
 ---
-[Открыть код](https://github.com/SamandarMansurkhodjaev2713/stones) | [Назад к галерее](README.md)
+[Открыть код](https://github.com/SamandarMansurkhodjaev2713/stones) | [Назад к витрине](../README.ru.md)

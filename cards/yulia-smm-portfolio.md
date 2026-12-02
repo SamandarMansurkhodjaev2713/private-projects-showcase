@@ -1,5 +1,7 @@
 # Yulia SMM Portfolio
 
+<img src="../assets/covers/yulia.jpg" alt="Yulia SMM Portfolio" width="100%">
+
 `Public` · `React` · `TypeScript strict` · `Motion` · `Playwright`
 
 ## Русский
@@ -20,4 +22,4 @@ My ownership covers information architecture, visual system, typed RU/EN content
 
 ---
 
-[Public repository](https://github.com/SamandarMansurkhodjaev2713/YuliaCV) · [Back to gallery](README.md)
+[Public repository](https://github.com/SamandarMansurkhodjaev2713/YuliaCV) · [Back to gallery](../README.md)

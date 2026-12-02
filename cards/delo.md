@@ -12,7 +12,6 @@
 
 **Качество.** Основные риски — неверный статус, потеря контекста и смешение данных между посетителями. Поэтому в фокусе инварианты переходов, действия карточки и границы workspace.
 
-**Демо:** [delo-mu.vercel.app](https://delo-mu.vercel.app)
 
 ## English
 
@@ -21,4 +20,4 @@
 Live legal CRM demo with client table, case statuses, cards, kanban, search, counters and next actions. Next.js keeps domain state separate from presentation; a finite-state model offers only valid transitions. Every visitor receives an isolated demo workspace, making public exploration safe and repeatable.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

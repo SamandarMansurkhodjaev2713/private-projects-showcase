@@ -1,5 +1,7 @@
 # MeetingFlow RU/UZ
 
+<img src="../assets/covers/meetingflow.jpg" alt="MeetingFlow RU/UZ" width="100%">
+
 <p><img alt="Automation" src="https://img.shields.io/badge/Meeting%20automation-RU%2FUZ-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-private%20production-e3a008?style=flat-square"> <img alt="Architecture" src="https://img.shields.io/badge/Architecture-serverless-0f6b52?style=flat-square"></p>
 
 ## Русский
@@ -32,4 +34,4 @@
 
 ---
 
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

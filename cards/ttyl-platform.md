@@ -1,5 +1,7 @@
 # TTYL Platform
 
+<img src="../assets/covers/ttyl.jpg" alt="TTYL Platform" width="100%">
+
 <p>
   <img alt="NestJS" src="https://img.shields.io/badge/NestJS-Backend-e0234e?style=flat-square">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-Frontend-111111?style=flat-square">
@@ -77,4 +79,4 @@
 
 ---
 
-[Назад к галерее](README.md) | [Case study](../case-studies/ttyl-platform.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

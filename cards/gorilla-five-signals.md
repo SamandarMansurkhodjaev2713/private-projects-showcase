@@ -1,5 +1,7 @@
 # Gorilla Five Signals
 
+<img src="../assets/covers/gorilla.jpg" alt="Gorilla Five Signals" width="100%">
+
 `Public evolving concept` · `Astro 7` · `TypeScript` · `GSAP` · `Playwright`
 
 ## Русский
@@ -20,4 +22,4 @@ My ownership covers art direction, product narrative, information architecture, 
 
 ---
 
-[Live concept](https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/) · [Public repository](https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept) · [Back to gallery](README.md)
+[Live concept](https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/) · [Public repository](https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept) · [Back to gallery](../README.md)

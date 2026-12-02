@@ -1,5 +1,7 @@
 # Klawis
 
+<img src="../assets/covers/klawis.jpg" alt="Klawis" width="100%">
+
 <p>
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-API-009688?style=flat-square">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-Frontend-111111?style=flat-square">
@@ -77,4 +79,4 @@
 
 ---
 
-[Назад к галерее](README.md) | [Case study](../case-studies/klawis.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

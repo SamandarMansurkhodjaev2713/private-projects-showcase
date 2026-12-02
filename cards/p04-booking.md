@@ -19,4 +19,4 @@
 Active foundation for appointment booking in service businesses. The LLM handles language and intent clarification; availability, reservation and confirmation stay deterministic. This contract turns a risky text interaction into a verifiable transaction, with priority on double-booking, stale interaction, cancellation and unavailable-resource cases.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

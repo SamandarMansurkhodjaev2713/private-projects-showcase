@@ -1,5 +1,7 @@
 # Доступное Право / Dostupnoe Pravo
 
+<img src="../assets/covers/dostupnoe-pravo.jpg" alt="Доступное Право / Dostupnoe Pravo" width="100%">
+
 <p>
   <img alt="Live" src="https://img.shields.io/badge/Live-Demo-15803d?style=flat-square">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-111111?style=flat-square">
@@ -26,7 +28,7 @@
 
 **Качество:** 192 теста покрывают domain, use cases, устойчивость, i18n parity и архитектурные границы. Инварианты БД проверяются на живом PostgreSQL, CI запускает typecheck, lint, tests и build. Доступность, empty/loading/error states и mobile layout входят в критерии готовности.
 
-**Ссылки:** [репозиторий](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo) · [живое демо](https://dostupnoe-pravo-alpha.vercel.app)
+**Ссылки:** [репозиторий](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo)
 
 ## English
 
@@ -39,7 +41,7 @@
 
 Next.js 16, React 19, strict TypeScript and Supabase/PostgreSQL are organized as web → infrastructure → application → domain. RLS isolates workspaces, compare-and-swap protects status transitions, retries/circuit breaker isolate notification failures, and 192 tests cover domain rules, use cases, resilience, translations and architecture boundaries.
 
-**Links:** [repository](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo) · [live demo](https://dostupnoe-pravo-alpha.vercel.app)
+**Links:** [repository](https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo)
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

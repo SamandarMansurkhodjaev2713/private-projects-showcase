@@ -19,4 +19,4 @@
 Private corporate Telegram bot for employee records and scheduled channel congratulations. It combines previewed Excel import, archive/export, channel-permission checks, immutable audit history and curated templates. Clean `domain → application → infrastructure` boundaries keep core rules independent from Telegram and storage. The repository records 761 tests, strict typing and CI, with risk focus on deduplication, dates, permissions and personal-data safety.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

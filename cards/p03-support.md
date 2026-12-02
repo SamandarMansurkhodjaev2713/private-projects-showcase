@@ -19,4 +19,4 @@
 Active foundation for a digital support employee across web, Telegram, WhatsApp and Instagram. It answers only from a sourced knowledge base and hands the conversation to a person below a confidence threshold. The architecture separates omnichannel contract, guardrails, knowledge, handoff and auditability so unsupported answers are treated as a product risk rather than a feature.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

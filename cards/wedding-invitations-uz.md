@@ -1,5 +1,7 @@
 # Wedding Invitations Uzbekistan
 
+<img src="../assets/covers/wedding.jpg" alt="Wedding Invitations Uzbekistan" width="100%">
+
 `Private product` · `RU / UZ-Latn / UZ-Cyrl` · `TypeScript` · `PostgreSQL`
 
 ## Русский
@@ -20,4 +22,4 @@ My ownership spans requirements, information architecture, localization, fronten
 
 ---
 
-[Project gallery](README.md) · [Portfolio](https://samandarmansurkhodjaev2713.github.io/CV-Samandar/projects/wedding-invitations-uz/)
+[Project gallery](../README.md) · [Portfolio](https://samandarmansurkhodjaev2713.github.io/CV-Samandar/projects/wedding-invitations-uz/)

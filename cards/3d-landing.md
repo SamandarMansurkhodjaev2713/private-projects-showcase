@@ -1,5 +1,7 @@
 # 3d-landing
 
+<img src="../assets/covers/3d-landing.jpg" alt="3d-landing" width="100%">
+
 <p>
   <img alt="Three.js" src="https://img.shields.io/badge/Three.js-WebGL-111111?style=flat-square">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-Frontend-646cff?style=flat-square">
@@ -77,4 +79,4 @@
 
 ---
 
-[Назад к галерее](README.md) | [Case study](../case-studies/3d-landing.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

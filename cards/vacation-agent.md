@@ -21,4 +21,4 @@
 Private Telegram workflow for organisation structure, vacation schedules, Excel import/export, order preparation, reminders and incomplete-action tracking. Python domain logic is separated from Telegram and PostgreSQL/Docker infrastructure; imports show a diff before confirmation, changes are journaled, and archival replaces destructive deletion. The safe case focuses on roles, idempotent monthly flows and recovery without exposing employee data.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

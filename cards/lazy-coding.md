@@ -19,4 +19,4 @@
 Private research prototype that turns hand gestures from a camera into cursor movement and actions. Python connects OpenCV, MediaPipe and PyAutoGUI while separating frame capture, landmarks/gesture recognition, coordinate smoothing and OS control. It is not presented as a finished accessibility app; its value is real-time input, noise, latency and safe OS-action boundaries.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

@@ -1,5 +1,7 @@
 # Helion
 
+<img src="../assets/covers/helion.jpg" alt="Helion" width="100%">
+
 <p><img alt="React" src="https://img.shields.io/badge/React-18-149eca?style=flat-square"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Strict-3178c6?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20live%20demo-e3a008?style=flat-square"></p>
 
 ## Русский
@@ -19,4 +21,4 @@
 Public cinematic React site for a fictional space-tourism brand. React 18, strict TypeScript, Vite and Tailwind support a scroll-driven desktop video hero, a lightweight mobile frame sequence, RU/UZ localisation and motion built around reduced-motion and device performance constraints.
 
 ---
-[Открыть демо](https://samandarmansurkhodjaev2713.github.io/helion/) | [Назад к галерее](README.md)
+[Открыть демо](https://samandarmansurkhodjaev2713.github.io/helion/) | [Назад к витрине](../README.ru.md)

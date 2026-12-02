@@ -19,4 +19,4 @@
 Private Bitrix24 sales-analysis agent for CRM extraction, weekly/monthly reporting and explicit metric provenance. Containerised Python boundaries separate integration, domain calculation and report delivery. Documentation and QA materials focus on calculation integrity, currencies, scheduled runs, repeatability and secret safety rather than decorative AI.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

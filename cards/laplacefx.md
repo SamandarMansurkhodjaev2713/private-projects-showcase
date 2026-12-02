@@ -19,4 +19,4 @@
 Private Telegram bot for Forex research, explainable signals and demo execution. Hexagonal Python architecture separates UX, signal engine, execution, risk and observability across FastAPI, PostgreSQL/TimescaleDB, Redis, Prometheus/Grafana and Docker. Strategies are checked with walk-forward analysis, window-shift robustness and Deflated Sharpe Ratio before demo execution. It is research on a demo account, not investment advice.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

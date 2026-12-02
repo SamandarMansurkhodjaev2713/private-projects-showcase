@@ -38,4 +38,4 @@
 Go powers provider routing, fallback, cache, rate limits and cost accounting. NestJS normalizes omnichannel events and human takeover. Python owns dialogue datasets and AI regression gates. Shared contracts reduce drift between products. The project is explicitly presented as active scaffolding, not as production-proven infrastructure.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

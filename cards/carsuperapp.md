@@ -1,5 +1,7 @@
 # CarSuperApp
 
+<img src="../assets/covers/carsuperapp.jpg" alt="CarSuperApp" width="100%">
+
 <p>
   <img alt="Status" src="https://img.shields.io/badge/Status-Active%20foundation-c64b36?style=flat-square">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Strict-3178c6?style=flat-square">
@@ -42,4 +44,4 @@
 The architecture uses a modular monolith with Next.js/React, NestJS/Fastify, PostgreSQL/Prisma, Redis/BullMQ and object storage. Tenant and branch isolation are enforced by PostgreSQL RLS; audit, idempotency, outbox and recovery are explicit product concerns. Quality gates cover type safety, tests, coverage, builds, offline PWA behavior and dependency risk. Unverified providers, devices and compliance claims remain explicit release gates rather than hidden assumptions.
 
 ---
-[Назад к галерее](README.md) | [Главная витрина](../README.md)
+[Назад к витрине](../README.ru.md) | [Main page](../README.md)

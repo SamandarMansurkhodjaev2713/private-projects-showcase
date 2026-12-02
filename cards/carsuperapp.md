@@ -1,6 +1,6 @@
 # CarSuperApp
 
-<img src="../assets/covers/carsuperapp.jpg" alt="CarSuperApp" width="100%">
+<img src="../assets/covers/carsuperapp.jpg?v=2" alt="CarSuperApp" width="100%">
 
 <p>
   <img alt="Status" src="https://img.shields.io/badge/Status-Active%20foundation-c64b36?style=flat-square">

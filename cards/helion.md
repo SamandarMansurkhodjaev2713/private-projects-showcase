@@ -1,6 +1,6 @@
 # Helion
 
-<img src="../assets/covers/helion.jpg" alt="Helion" width="100%">
+<img src="../assets/covers/helion.jpg?v=2" alt="Helion" width="100%">
 
 <p><img alt="React" src="https://img.shields.io/badge/React-18-149eca?style=flat-square"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Strict-3178c6?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20live%20demo-e3a008?style=flat-square"></p>
 

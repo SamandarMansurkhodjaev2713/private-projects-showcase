@@ -1,6 +1,6 @@
 # Klawis PAA — Product Architecture
 
-<img src="../assets/covers/klawis.jpg" alt="Klawis PAA — Product Architecture" width="100%">
+<img src="../assets/covers/klawis.jpg?v=2" alt="Klawis PAA — Product Architecture" width="100%">
 
 <p><img alt="Legal AI" src="https://img.shields.io/badge/Legal%20AI-RAG%20%2B%20rules-e3a008?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Private%20product%20implementation-0f6b52?style=flat-square"> <img alt="Live" src="https://img.shields.io/badge/Klawis-live-e3a008?style=flat-square"></p>
 

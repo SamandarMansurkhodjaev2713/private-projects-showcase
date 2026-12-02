@@ -1,6 +1,6 @@
 # Button ERP
 
-<img src="../assets/covers/button-erp.jpg" alt="Button ERP" width="100%">
+<img src="../assets/covers/button-erp.jpg?v=2" alt="Button ERP" width="100%">
 
 `Next.js 16` `React 19` `TypeScript` `PostgreSQL` `Drizzle ORM` `NextAuth` `Tailwind CSS 4` · **Приватный · используется в работе / Private · in daily use**
 

@@ -1,6 +1,6 @@
 # Sentinel Edge / smart-system
 
-<img src="../assets/covers/sentinel.jpg" alt="Sentinel Edge / smart-system" width="100%">
+<img src="../assets/covers/sentinel.jpg?v=2" alt="Sentinel Edge / smart-system" width="100%">
 
 <p>
   <img alt="Arduino" src="https://img.shields.io/badge/Arduino-Firmware-00878f?style=flat-square">

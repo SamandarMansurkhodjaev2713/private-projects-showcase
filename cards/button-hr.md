@@ -1,6 +1,6 @@
 # Button HR
 
-<img src="../assets/covers/button-hr.jpg" alt="Button HR" width="100%">
+<img src="../assets/covers/button-hr.jpg?v=2" alt="Button HR" width="100%">
 
 `Telegram Bot API` `TypeScript` `Cloudflare Workers` `SQL` · **Приватный · в разработке / Private · in development**
 

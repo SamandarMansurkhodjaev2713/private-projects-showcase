@@ -1,6 +1,6 @@
 # Доступное Право / Dostupnoe Pravo
 
-<img src="../assets/covers/dostupnoe-pravo.jpg" alt="Доступное Право / Dostupnoe Pravo" width="100%">
+<img src="../assets/covers/dostupnoe-pravo.jpg?v=2" alt="Доступное Право / Dostupnoe Pravo" width="100%">
 
 <p>
   <img alt="Live" src="https://img.shields.io/badge/Live-Demo-15803d?style=flat-square">

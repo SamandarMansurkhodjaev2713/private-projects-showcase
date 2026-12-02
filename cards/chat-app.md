@@ -1,6 +1,6 @@
 # ChAT-app — offline-first мессенджер
 
-<img src="../assets/covers/chat-app.jpg" alt="ChAT-app — offline-first мессенджер" width="100%">
+<img src="../assets/covers/chat-app.jpg?v=2" alt="ChAT-app — offline-first мессенджер" width="100%">
 
 <p>
   <img alt="Status" src="https://img.shields.io/badge/Status-Public%20learning%20project-c64b36?style=flat-square">

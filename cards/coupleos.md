@@ -1,6 +1,6 @@
 # CoupleOS / Softly
 
-<img src="../assets/covers/softly.jpg" alt="CoupleOS / Softly" width="100%">
+<img src="../assets/covers/softly.jpg?v=2" alt="CoupleOS / Softly" width="100%">
 
 <p>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-App-111111?style=flat-square">

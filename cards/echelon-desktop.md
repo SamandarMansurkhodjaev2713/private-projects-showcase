@@ -1,6 +1,6 @@
 # Echelon Desktop
 
-<img src="../assets/covers/echelon.jpg" alt="Echelon Desktop" width="100%">
+<img src="../assets/covers/echelon.jpg?v=2" alt="Echelon Desktop" width="100%">
 
 <p><img alt="Astro" src="https://img.shields.io/badge/Astro-product%20narrative-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-live%20presentation-0f6b52?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/Quality-i18n%20%2B%20a11y-e3a008?style=flat-square"></p>
 

@@ -1,6 +1,6 @@
 # TTYL Platform
 
-<img src="../assets/covers/ttyl.jpg" alt="TTYL Platform" width="100%">
+<img src="../assets/covers/ttyl.jpg?v=2" alt="TTYL Platform" width="100%">
 
 <p>
   <img alt="NestJS" src="https://img.shields.io/badge/NestJS-Backend-e0234e?style=flat-square">

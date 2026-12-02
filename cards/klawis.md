@@ -1,6 +1,6 @@
 # Klawis
 
-<img src="../assets/covers/klawis.jpg" alt="Klawis" width="100%">
+<img src="../assets/covers/klawis.jpg?v=2" alt="Klawis" width="100%">
 
 <p>
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-API-009688?style=flat-square">

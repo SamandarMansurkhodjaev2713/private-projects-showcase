@@ -1,6 +1,6 @@
 # 3d-landing
 
-<img src="../assets/covers/3d-landing.jpg" alt="3d-landing" width="100%">
+<img src="../assets/covers/3d-landing.jpg?v=2" alt="3d-landing" width="100%">
 
 <p>
   <img alt="Three.js" src="https://img.shields.io/badge/Three.js-WebGL-111111?style=flat-square">

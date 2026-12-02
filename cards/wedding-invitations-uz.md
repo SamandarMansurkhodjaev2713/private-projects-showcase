@@ -1,6 +1,6 @@
 # Wedding Invitations Uzbekistan
 
-<img src="../assets/covers/wedding.jpg" alt="Wedding Invitations Uzbekistan" width="100%">
+<img src="../assets/covers/wedding.jpg?v=2" alt="Wedding Invitations Uzbekistan" width="100%">
 
 `Private product` · `RU / UZ-Latn / UZ-Cyrl` · `TypeScript` · `PostgreSQL`
 

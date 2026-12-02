@@ -1,6 +1,6 @@
 # IZATULO / BEL ALMA
 
-<img src="../assets/covers/izatullo.jpg" alt="IZATULO / BEL ALMA" width="100%">
+<img src="../assets/covers/izatullo.jpg?v=2" alt="IZATULO / BEL ALMA" width="100%">
 
 <p>
   <img alt="Frontend" src="https://img.shields.io/badge/Frontend-HTML%20CSS%20JS-c64b36?style=flat-square">

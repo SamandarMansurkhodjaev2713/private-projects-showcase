@@ -1,6 +1,6 @@
 # GrowthOps AI
 
-<img src="../assets/covers/growthops.jpg" alt="GrowthOps AI" width="100%">
+<img src="../assets/covers/growthops.jpg?v=2" alt="GrowthOps AI" width="100%">
 
 <p><img alt="AI Automation" src="https://img.shields.io/badge/AI-Controlled%20automation-e3a008?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/Quality-1023%20tests-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20catalog-0f6b52?style=flat-square"></p>
 

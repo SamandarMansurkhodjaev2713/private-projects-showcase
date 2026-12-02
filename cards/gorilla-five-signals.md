@@ -1,6 +1,6 @@
 # Gorilla Five Signals
 
-<img src="../assets/covers/gorilla.jpg" alt="Gorilla Five Signals" width="100%">
+<img src="../assets/covers/gorilla.jpg?v=2" alt="Gorilla Five Signals" width="100%">
 
 `Public evolving concept` · `Astro 7` · `TypeScript` · `GSAP` · `Playwright`
 

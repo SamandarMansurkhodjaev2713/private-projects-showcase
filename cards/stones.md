@@ -1,6 +1,6 @@
 # Stones
 
-<img src="../assets/covers/stones.jpg" alt="Stones" width="100%">
+<img src="../assets/covers/stones.jpg?v=2" alt="Stones" width="100%">
 
 <p><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Frontend-3178c6?style=flat-square"> <img alt="QA" src="https://img.shields.io/badge/QA-Documented-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20creative%20site-e3a008?style=flat-square"></p>
 

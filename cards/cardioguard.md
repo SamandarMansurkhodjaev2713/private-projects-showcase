@@ -1,6 +1,6 @@
 # CardioGuard
 
-<img src="../assets/covers/cardioguard.jpg" alt="CardioGuard" width="100%">
+<img src="../assets/covers/cardioguard.jpg?v=2" alt="CardioGuard" width="100%">
 
 <p>
   <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-149eca?style=flat-square">

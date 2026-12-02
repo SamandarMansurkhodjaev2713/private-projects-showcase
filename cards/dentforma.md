@@ -1,6 +1,6 @@
 # DentForma / SmileMax
 
-<img src="../assets/covers/smilemax.jpg" alt="DentForma / SmileMax" width="100%">
+<img src="../assets/covers/smilemax.jpg?v=2" alt="DentForma / SmileMax" width="100%">
 
 Актуальный пользовательский бренд проекта — **SmileMax**; DentForma остаётся названием репозитория и технической продуктовой линии. В приватном репозитории доступны [проверенные снимки действующего интерфейса](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-2026-10-18) и отдельно [дизайн-концепты, помеченные как концепты](https://github.com/SamandarMansurkhodjaev2713/TitanPro3D/tree/main/docs/assets/smilemax-design-2026-10-20).
 

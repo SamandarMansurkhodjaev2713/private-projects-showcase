@@ -1,6 +1,6 @@
 # Telegram Task Bot for Google Sheets
 
-<img src="../assets/covers/sheets-bot.jpg" alt="Telegram Task Bot for Google Sheets" width="100%">
+<img src="../assets/covers/sheets-bot.jpg?v=2" alt="Telegram Task Bot for Google Sheets" width="100%">
 
 <p><img alt="Telegram" src="https://img.shields.io/badge/Telegram-task%20workflow-1769aa?style=flat-square"> <img alt="Architecture" src="https://img.shields.io/badge/Google%20Sheets-transactional%20store-e3a008?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/QA-126%20local%20tests-0f6b52?style=flat-square"></p>
 

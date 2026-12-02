@@ -1,6 +1,6 @@
 # Yulia SMM Portfolio
 
-<img src="../assets/covers/yulia.jpg" alt="Yulia SMM Portfolio" width="100%">
+<img src="../assets/covers/yulia.jpg?v=2" alt="Yulia SMM Portfolio" width="100%">
 
 `Public` · `React` · `TypeScript strict` · `Motion` · `Playwright`
 

@@ -2,23 +2,28 @@
 
 <img src="../assets/covers/growthops.jpg?v=2" alt="GrowthOps AI" width="100%">
 
-<p><img alt="AI Automation" src="https://img.shields.io/badge/AI-Controlled%20automation-e3a008?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/Quality-1023%20tests-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20catalog-0f6b52?style=flat-square"></p>
+`Python · TypeScript · PostgreSQL · LLM` · **Публичный каталог / Public catalogue**
 
 ## Русский
 
-> **Главный сигнал:** не один абстрактный «AI-агент», а каталог узких бизнес-продуктов с детерминированным ядром и явными границами AI.
+**Что это.** Каталог узких автоматизаций для малого и среднего бизнеса: поддержка, запись, поиск клиентов, аналитика продаж, отчёты. Готово и протестировано 31 решение из 50 запланированных; исходный код закрыт.
 
-**Что это.** Публичный каталог автоматизаций для малого и среднего бизнеса. В витрине зафиксировано 31 построенный и протестированный продукт из планируемых 50; исходный код остаётся проприетарным.
+**Как устроено.** Деньги, скидки, бюджеты и необратимые действия считаются строгими правилами. AI пишет только черновики там, где это уместно, а рискованные действия подтверждает человек.
 
-**Архитектурный принцип.** Деньги, скидки, бюджеты и необратимые действия считаются правилами и транзакциями. Модель генерирует только черновик там, где это уместно; рискованное действие подтверждает человек. Конкурентные сценарии проверяются на реальной PostgreSQL базе.
+**Качество.** 1023 автотеста и 50 проверок конкурентных ситуаций на настоящем PostgreSQL. Ограничения каждого продукта описаны открыто.
 
-**Качество.** Каталог заявляет 1023 автотеста и 50 проверок конкурентных гонок. Публичный материал отдельно фиксирует ограничения каждого продукта и последовательность дальнейшей разработки.
+[Каталог](https://github.com/SamandarMansurkhodjaev2713/growthops-ai)
 
 ## English
 
-> **Main signal:** not one vague AI agent, but a catalogue of narrow business products with deterministic cores and explicit AI boundaries.
+**What it is.** A catalogue of focused automations for small and medium businesses: support, booking, lead research, sales analytics and reports. 31 of 50 planned products are built and tested; source code is proprietary.
 
-Public catalogue of SMB automations, documenting 31 built/tested products out of 50 planned while keeping proprietary source private. Money and irreversible actions remain rule- and transaction-driven; model output is a draft, and risky actions require human confirmation. The public material records 1,023 automated tests, 50 database concurrency checks, residual limits and a published build order.
+**How it works.** Money, discounts, budgets and irreversible actions follow strict rules. AI only drafts where it makes sense, and a person approves risky actions.
+
+**Quality.** 1,023 automated tests and 50 concurrency checks on a real PostgreSQL. Each product’s limits are documented openly.
+
+[Catalogue](https://github.com/SamandarMansurkhodjaev2713/growthops-ai)
 
 ---
-[Открыть каталог](https://github.com/SamandarMansurkhodjaev2713/growthops-ai) | [Назад к витрине](../README.ru.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

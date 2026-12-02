@@ -1,22 +1,23 @@
 # LaplaceFX
 
-<p><img alt="Python" src="https://img.shields.io/badge/Python-Trading%20research-3776ab?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Private%20demo%20execution-0f6b52?style=flat-square"> <img alt="Risk" src="https://img.shields.io/badge/Focus-Risk%20management-c2410c?style=flat-square"></p>
+`Python` `FastAPI` `PostgreSQL` `TimescaleDB` `Redis` `Prometheus` `Grafana` `Docker` · **Приватный · демо-счёт / Private · demo account**
 
 ## Русский
 
-> **Главный сигнал:** финансовый прототип оценивается по устойчивости и управлению риском, а не по обещанию «сигналов с высокой точностью».
+**Что это.** Telegram-бот для исследований на рынке Forex, сигналов и автоторговли на демо-счёте. Он объясняет каждое решение, считает риск, ведёт позиции и показывает статистику, не скрывая размер выборки и ограничения стратегии. Это исследовательский продукт, а не инвестиционная рекомендация и не обещание доходности.
 
-**Что это.** Приватный Telegram-бот для Forex research, сигналов и demo-автотрейдинга. Он объясняет решение, считает риск, ведёт позиции, показывает статистику и не скрывает размер выборки или ограничения стратегии.
+**Как сделано.** Гексагональная архитектура на Python: интерфейс в Telegram, FastAPI для проверки состояния и метрик, PostgreSQL с TimescaleDB, Redis, планировщик, Prometheus и Grafana, Docker Compose. Сигналы, исполнение, управление риском и наблюдаемость разделены.
 
-**Архитектура.** Гексагональная Python-архитектура: Telegram UX, FastAPI health/metrics, PostgreSQL + TimescaleDB, Redis, планировщик, Prometheus/Grafana и Docker Compose. Рыночный сигнал, исполнение, риск и наблюдаемость разделены.
-
-**Качество.** Идеи проходят walk-forward, проверку устойчивости к сдвигу окна и Deflated Sharpe Ratio до demo-исполнения. Это исследовательский продукт на демо-счёте, не инвестиционная рекомендация и не обещание доходности.
+**Качество.** Прежде чем попасть на демо-счёт, стратегия проходит walk-forward-анализ, проверку устойчивости к сдвигу окна и Deflated Sharpe Ratio. Прототип оценивается по устойчивости и контролю риска, а не по «точности сигналов».
 
 ## English
 
-> **Main signal:** a financial prototype is judged by robustness and risk management, not by a promise of highly accurate signals.
+**What it is.** A Telegram bot for Forex research, explainable signals and automated trading on a demo account. It explains each decision, calculates risk, manages positions and shows statistics without hiding sample size or strategy limits. It is research, not investment advice or a promise of returns.
 
-Private Telegram bot for Forex research, explainable signals and demo execution. Hexagonal Python architecture separates UX, signal engine, execution, risk and observability across FastAPI, PostgreSQL/TimescaleDB, Redis, Prometheus/Grafana and Docker. Strategies are checked with walk-forward analysis, window-shift robustness and Deflated Sharpe Ratio before demo execution. It is research on a demo account, not investment advice.
+**How it is built.** Hexagonal Python architecture: Telegram UI, FastAPI for health and metrics, PostgreSQL with TimescaleDB, Redis, a scheduler, Prometheus/Grafana and Docker Compose. Signals, execution, risk and observability are separate.
+
+**Quality.** Strategies pass walk-forward analysis, window-shift robustness checks and the Deflated Sharpe Ratio before demo execution. The prototype is judged by robustness and risk control, not by signal accuracy.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

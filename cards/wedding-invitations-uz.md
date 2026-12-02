@@ -1,25 +1,29 @@
-# Wedding Invitations Uzbekistan
+# Wedding Invitations
 
-<img src="../assets/covers/wedding.jpg?v=2" alt="Wedding Invitations Uzbekistan" width="100%">
+<img src="../assets/covers/wedding.jpg?v=2" alt="Wedding Invitations" width="100%">
 
-`Private product` · `RU / UZ-Latn / UZ-Cyrl` · `TypeScript` · `PostgreSQL`
+`TypeScript · React · PostgreSQL · OpenAPI · Playwright` · **Приватный · в разработке / Private · in development**
 
 ## Русский
 
-Платформа свадебных сайтов-приглашений для Узбекистана: десять самостоятельных арт-направлений, управляемый редактор, совместная работа пары, приватная публикация, RSVP и операционный контур для запуска.
+**Что это.** Платформа свадебных сайтов-приглашений для Узбекистана: десять самостоятельных арт-направлений, совместный редактор для пары, приватная публикация по ссылке и RSVP для гостей. Всё работает на русском, узбекской латинице и кириллице.
 
-**Моя зона ответственности:** продуктовые требования, информационная архитектура, локализация, frontend/backend-контракты, приватность, план релиза, QA и документация для эксплуатации.
+**Как устроено.** TypeScript-монорепозиторий: клиент, API по контракту OpenAPI и PostgreSQL. Вся система поднимается локально одной командой и сохраняет черновики, гостей и публикации между перезапусками.
 
-**Архитектура:** TypeScript-монорепозиторий с клиентским приложением, API, PostgreSQL-совместимым хранилищем, OpenAPI-контрактом и отдельной обезличенной admin-фикстурой. Локальная production-like среда поднимается одной командой и сохраняет черновики, гостей, публикации и метаданные между перезапусками.
+**Качество.** Проверки трёх языков, редактора, приватных ссылок, RSVP и миграций. Платежи, рассылки и домены отделены от локальной демонстрации и не выдаются за готовый production.
 
-**Качество:** проверки трёх локалей, редактора, приватных ссылок, RSVP, миграций и релизной готовности. Реальная отправка, платежи, object storage и wildcard-домены отделены от локальной демонстрации и не выдаются за уже подтверждённый production-контур.
+**Моя роль.** Требования, информационная архитектура, локализация, контракты API, приватность, план релиза и QA.
 
 ## English
 
-A multilingual wedding invitation platform for Uzbekistan with ten authored visual directions, managed editing, partner collaboration, private publishing and RSVP across Russian, Uzbek Latin and Uzbek Cyrillic.
+**What it is.** A wedding invitation platform for Uzbekistan: ten original art directions, a shared editor for the couple, private link publishing and guest RSVP — in Russian, Uzbek Latin and Uzbek Cyrillic.
 
-My ownership spans requirements, information architecture, localization, frontend/backend contracts, privacy, release planning, QA and operational documentation. The repository includes a deterministic local product environment while keeping real delivery, payments and production infrastructure behind explicit launch gates.
+**How it works.** A TypeScript monorepo with a client, an OpenAPI-contract API and PostgreSQL. The whole stack starts locally with one command and keeps drafts, guests and publications across restarts.
+
+**Quality.** Checks for all three languages, the editor, private links, RSVP and migrations. Payments, messaging and domains are kept separate from the local demo and are not presented as production-ready.
+
+**My role.** Requirements, information architecture, localisation, API contracts, privacy, release plan and QA.
 
 ---
 
-[Project gallery](../README.md) · [Portfolio](https://samandarmansurkhodjaev2713.github.io/CV-Samandar/projects/wedding-invitations-uz/)
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

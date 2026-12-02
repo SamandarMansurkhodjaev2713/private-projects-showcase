@@ -1,41 +1,34 @@
 # Platform Core
 
-<p>
-  <img alt="Go" src="https://img.shields.io/badge/Go-AI%20Gateway-00add8?style=flat-square">
-  <img alt="NestJS" src="https://img.shields.io/badge/NestJS-Omnichannel%20Hub-e0234e?style=flat-square">
-  <img alt="Python" src="https://img.shields.io/badge/Python-Eval%20Harness-3776ab?style=flat-square">
-  <img alt="Status" src="https://img.shields.io/badge/Status-Active%20scaffolding-d97706?style=flat-square">
-</p>
+`Go` `NestJS` `Python` `Chatwoot` · **Приватный · каркас в работе / Private · scaffolding in progress**
 
 ## Русский
 
-> **Главный сигнал:** AI-проекты получают общий эксплуатационный контур вместо копирования provider logic, каналов и eval-кода в каждый продукт.
+**Что это.** Общее ядро для набора AI-продуктов. Вместо того чтобы в каждом продукте заново подключать LLM-провайдеров, каналы и оценку качества, они получают единый эксплуатационный контур. Иначе быстро появляются разные форматы, непредсказуемые расходы, слабые запасные варианты, дублирование кода и невозможность централизованно проверять поведение моделей.
 
-| Быстрый взгляд | Деталь |
-|---|---|
-| Статус | Приватный проект · активный scaffolding |
-| Моя роль | System architecture, service boundaries, contracts и foundation implementation |
-| Продукт | Shared core для портфеля AI-решений |
-| Компоненты | AI Gateway, Omnichannel Hub, Eval Harness |
+**Что внутри.**
+- **AI Gateway (Go):** маршрутизация запросов между LLM-провайдерами, запасной провайдер, кэш, лимиты запросов и учёт стоимости.
+- **Omnichannel Hub (NestJS):** единый формат событий из Telegram, WhatsApp, Instagram и веба, передача диалога живому оператору через Chatwoot.
+- **Eval Harness (Python):** наборы диалогов, превращающие регрессию поведения AI в проверку в CI.
 
-**Проблема и ценность:** когда каждый AI-продукт напрямую интегрируется с провайдерами и каналами, быстро появляются разные форматы, непредсказуемые расходы, слабый fallback, дублирование и невозможность централизованно тестировать поведение моделей.
+**Как сделано.** Языки выбраны по задаче, а не ради микросервисов: Go — для компактного конкурентного шлюза, NestJS — для событийной омниканальной оркестрации, Python — для оценки и AI-инструментов. Общие контракты, адаптеры и пресеты уменьшают расхождения между продуктами.
 
-**Архитектура:** Go gateway маршрутизирует запросы между LLM-провайдерами, применяет fallback, cache, rate limits и cost accounting. NestJS hub нормализует Telegram, WhatsApp, Instagram и web-события и поддерживает human takeover через Chatwoot. Python eval harness хранит наборы диалогов и превращает регрессию AI-поведения в CI gate. Общие contracts/adapters/presets уменьшают расхождения между продуктами.
+**Качество.** Проверяется не только «HTTP 200», но и маршрутизация с переключением, ограничения стоимости, контракты схем, идемпотентность каналов, передача оператору и регрессия качества ответов. Архитектура и границы готовы; промышленная нагрузка не заявляется.
 
-**Почему именно так:** Go подходит для компактного конкурентного gateway, NestJS — для событийного омниканального orchestration, Python — для evaluation и работы с AI tooling. Разделение не ради микросервисов, а по разным эксплуатационным профилям и ответственности.
-
-**Качество:** ключевая проверка — не только HTTP 200, а routing/fallback, ограничения стоимости, schema contracts, идемпотентность каналов, takeover flow и регрессия качества ответов. Проект честно отмечен как scaffolding: архитектура и границы готовы, production-нагрузка не заявляется.
+**Моя роль.** Системная архитектура, границы сервисов, контракты и базовая реализация.
 
 ## English
 
-> **Main signal:** AI products share one operational core instead of duplicating provider, channel and evaluation logic.
+**What it is.** A shared core for a portfolio of AI products. Instead of each product wiring up LLM providers, channels and evaluation on its own, they share one operational layer — avoiding mismatched formats, unpredictable costs, weak fallbacks, duplication and no central way to test model behaviour.
 
-| Quick view | Detail |
-|---|---|
-| Status | Private active scaffolding |
-| My role | Platform architecture, service boundaries, AI routing design and evaluation strategy |
+**Inside.** A Go AI Gateway for provider routing, fallback, caching, rate limits and cost accounting; a NestJS Omnichannel Hub that normalises Telegram, WhatsApp, Instagram and web events and hands conversations to humans via Chatwoot; and a Python Eval Harness whose dialogue datasets make AI regressions a CI gate.
 
-Go powers provider routing, fallback, cache, rate limits and cost accounting. NestJS normalizes omnichannel events and human takeover. Python owns dialogue datasets and AI regression gates. Shared contracts reduce drift between products. The project is explicitly presented as active scaffolding, not as production-proven infrastructure.
+**How it is built.** Each language fits its job rather than a microservices fashion: Go for a compact concurrent gateway, NestJS for event-driven orchestration, Python for evaluation and AI tooling. Shared contracts, adapters and presets reduce drift between products.
+
+**Quality.** Checks go beyond HTTP 200: routing and fallback, cost limits, schema contracts, channel idempotency, human takeover and answer-quality regression. The architecture and boundaries are in place; production load is not claimed.
+
+**My role.** System architecture, service boundaries, contracts and foundation implementation.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

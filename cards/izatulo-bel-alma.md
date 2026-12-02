@@ -1,47 +1,29 @@
-# IZATULO / BEL ALMA
+# Izzatullo Kamoli · BEL ALMA
 
-<img src="../assets/covers/izatullo.jpg?v=2" alt="IZATULO / BEL ALMA" width="100%">
+<img src="../assets/covers/izatullo.jpg?v=2" alt="Izzatullo Kamoli · BEL ALMA" width="100%">
 
-<p>
-  <img alt="Frontend" src="https://img.shields.io/badge/Frontend-HTML%20CSS%20JS-c64b36?style=flat-square">
-  <img alt="Languages" src="https://img.shields.io/badge/i18n-RU%20UZ%20EN-0f766e?style=flat-square">
-  <img alt="SEO" src="https://img.shields.io/badge/SEO-hreflang%20%2B%20schema-334155?style=flat-square">
-  <img alt="QA" src="https://img.shields.io/badge/QA-Playwright-15803d?style=flat-square">
-</p>
+`HTML · CSS · JavaScript · Playwright` · **Live / Live**
 
 ## Русский
 
-> **Главный сигнал:** коммерческий сайт поставщика построен как быстрый мультиязычный sales-инструмент с проверяемым контентом, SEO и мобильным conversion flow.
+**Что это.** Сайт официального дилера угля BEL ALMA в Узбекистане на русском, узбекском и английском. Покупатель быстро сравнивает фракции и характеристики и пишет менеджеру в Telegram.
 
-| Быстрый взгляд | Деталь |
-|---|---|
-| Статус | Публичный коммерческий frontend-проект |
-| Моя роль | Product/UX direction, frontend implementation, content architecture, SEO и QA |
-| Продукт | Сайт официального дилера угля BEL ALMA в Узбекистане |
-| Доказательства | Public repo, RU/UZ/EN, runtime validation, Playwright E2E |
+**Как устроено.** Статический сайт без сборки: так он быстрее, дешевле и надёжнее. Тексты и переводы вынесены отдельно и проверяются автоматически. Для поиска настроены canonical, hreflang, Open Graph, FAQ-разметка и sitemap. Форма не отправляет данные на сторонний сервер, а открывает Telegram с готовым сообщением.
 
-**Проблема и ценность:** B2B-покупателю нужно быстро сравнить фракции, характеристики и назначение угля, увидеть доказательства поставки и перейти в привычный Telegram-канал. Контент структурирован вокруг выбора продукта и доверия, а не вокруг абстрактного имиджа.
+**Качество.** Playwright проверяет языки, форму, мобильное меню, изображения и отсутствие горизонтальной прокрутки на телефоне.
 
-**Архитектура:** статические HTML/CSS/JavaScript modules без обязательной сборки; данные и переводы вынесены в отдельный content layer; runtime validators проверяют контакты, товары и ассеты. Canonical, hreflang, Open Graph, FAQ schema и sitemap поддерживают поисковую видимость.
-
-**Почему именно так:** для небольшого каталога статическая архитектура быстрее, дешевле и надёжнее фреймворка. Форма не отправляет персональные данные на случайный backend: она валидирует ввод и открывает Telegram с подготовленным черновиком, оставляя отправку под контролем пользователя.
-
-**Качество:** Playwright проверяет языки, форму, мобильное меню, изображения и отсутствие горизонтального overflow; отдельные проверки валидируют контент и файлы. Layout адаптирован для desktop/tablet/mobile, а мобильная CTA-панель появляется после первого экрана и не дублирует hero.
-
-**Ссылки:** [публичный репозиторий](https://github.com/SamandarMansurkhodjaev2713/izatullo-komir-) · [живой сайт](https://samandarmansurkhodjaev2713.github.io/izatullo-komir-/)
+[Открыть сайт](https://izzatullo.uz/) · [Код](https://github.com/SamandarMansurkhodjaev2713/izatullo-komir-)
 
 ## English
 
-> **Main signal:** a commercial supplier website built as a fast multilingual sales tool with validated content, SEO and a mobile conversion flow.
+**What it is.** The website of the official BEL ALMA coal dealer in Uzbekistan, in Russian, Uzbek and English. Buyers quickly compare grades and specs and message a manager in Telegram.
 
-| Quick view | Detail |
-|---|---|
-| Status | Public commercial frontend project with live demo |
-| My role | Product and UX direction, frontend implementation, content architecture, SEO and QA |
+**How it works.** A static site with no build step — faster, cheaper and more reliable. Texts and translations are separate and validated automatically. SEO covers canonical, hreflang, Open Graph, FAQ schema and a sitemap. The form sends no data to a third-party server; it opens Telegram with a ready message.
 
-Static HTML/CSS/JavaScript keeps deployment simple and fast. Content and RU/UZ/EN translations are separated from rendering; runtime validation protects product/contact data; canonical, hreflang, structured data and sitemap support SEO. Playwright covers language switching, forms, mobile navigation, images and horizontal overflow.
+**Quality.** Playwright checks languages, the form, the mobile menu, images and that there is no horizontal scroll on mobile.
 
-**Links:** [repository](https://github.com/SamandarMansurkhodjaev2713/izatullo-komir-) · [live website](https://samandarmansurkhodjaev2713.github.io/izatullo-komir-/)
+[Open the site](https://izzatullo.uz/) · [Code](https://github.com/SamandarMansurkhodjaev2713/izatullo-komir-)
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

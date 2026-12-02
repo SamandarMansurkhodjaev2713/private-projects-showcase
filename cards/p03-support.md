@@ -1,22 +1,23 @@
 # AI Support 2.0
 
-<p><img alt="AI" src="https://img.shields.io/badge/AI-Support%20guardrails-e3a008?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Active%20foundation-0f6b52?style=flat-square"> <img alt="Channels" src="https://img.shields.io/badge/Channels-Omnichannel-1769aa?style=flat-square"></p>
+`AI` `Telegram` `WhatsApp` `Instagram` · **Фундамент в работе / Foundation in progress**
 
 ## Русский
 
-> **Главный сигнал:** AI-поддержка построена вокруг репутационных ограничений, а не вокруг желания отвечать на всё.
+**Что это.** Основа цифрового сотрудника поддержки для сайта, Telegram, WhatsApp и Instagram. Он отвечает только по базе знаний и со ссылкой на источник, а если уверенность ниже порога — передаёт диалог человеку.
 
-**Что это.** Активная основа цифрового сотрудника поддержки для web, Telegram, WhatsApp и Instagram. Он отвечает только на основании базы знаний с источниками; ниже порога уверенности передаёт диалог человеку.
+**Как сделано.** Продукт подключается к омниканальному хабу через явный контракт, а не к каждому каналу и модели по отдельности. Ограничения ответов, база знаний, передача оператору и журналирование — отдельные части системы.
 
-**Архитектура.** Продукт зависит от омниканального hub через явный контракт, а не подключается к каналам и моделям хаотично. Guardrails, база знаний, handoff и журналирование выделены как отдельные ответственности.
-
-**Почему так.** Для бренда опаснее уверенный неверный ответ, чем честная передача оператору. Поэтому «не отвечать без основания» — ключевая функция, а не ограничение.
+**Почему так.** Для бренда уверенный неверный ответ опаснее, чем честная передача оператору. Поэтому умение не отвечать без основания — ключевая функция, а не недостаток.
 
 ## English
 
-> **Main signal:** AI support is designed around reputation guardrails, not the urge to answer everything.
+**What it is.** The foundation of a digital support agent for the web, Telegram, WhatsApp and Instagram. It answers only from a sourced knowledge base and hands the conversation to a person when confidence falls below a threshold.
 
-Active foundation for a digital support employee across web, Telegram, WhatsApp and Instagram. It answers only from a sourced knowledge base and hands the conversation to a person below a confidence threshold. The architecture separates omnichannel contract, guardrails, knowledge, handoff and auditability so unsupported answers are treated as a product risk rather than a feature.
+**How it is built.** The product talks to an omnichannel hub through an explicit contract rather than wiring each channel and model directly. Guardrails, knowledge, handoff and audit logging are separate responsibilities.
+
+**Why.** For a brand, a confident wrong answer is worse than an honest handoff, so declining to answer without grounds is a core feature, not a limitation.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

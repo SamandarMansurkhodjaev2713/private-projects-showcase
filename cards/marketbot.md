@@ -1,80 +1,38 @@
 # Marketbot
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-Services-3776ab?style=flat-square">
-  <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-Events-ff6600?style=flat-square">
-  <img alt="gRPC" src="https://img.shields.io/badge/gRPC-Contracts-244c5a?style=flat-square">
-  <img alt="Commerce" src="https://img.shields.io/badge/Signal-Commerce%20Automation-7c2d12?style=flat-square">
-</p>
+`Python` `gRPC` `RabbitMQ` `PostgreSQL` `Telegram` `React` · **Приватный · коммерческий проект / Private · commercial project**
 
 ## Русский
 
-> **Главный сигнал:** commerce automation с event-driven backend, а не просто бот для уведомлений.
+**Что это.** Платформа автоматизации для электронной коммерции: собирает предложения магазинов, ведёт подписки пользователей, генерирует партнёрские ссылки и доставляет уведомления в Telegram. Ручной рутины нет, а операционная панель даёт контроль над процессом.
 
-| Быстрый взгляд | Деталь |
-|---|---|
-| Продукт | Offers, subscriptions, affiliate links, Telegram delivery |
-| Статус | Приватный коммерческий проект |
-| Моя роль | Backend/automation architecture, integrations и operational QA |
-| Сложность | RabbitMQ, gRPC, service boundaries, admin visibility |
-| Эффект | Показывает backend для бизнес-процессов и монетизации |
+**Как сделано.** Событийная архитектура на Python-сервисах с контрактами gRPC и очередями RabbitMQ:
+- **Сбор:** получает и нормализует предложения.
+- **Подписки:** хранит интересы пользователей.
+- **Уведомления:** доставляет события в Telegram-бот.
+- **Ссылки:** генерирует партнёрские ссылки.
+- **Панель на React:** контроль и диагностика.
 
-**Что это:** Marketbot - приватная e-commerce automation платформа для сбора офферов, подписок, affiliate links, Telegram notifications и операционной панели.
+Очереди делают систему устойчивой к задержкам и сбоям внешних источников и к росту числа сценариев.
 
-**Какую проблему решает:** commerce/offers продукту нужны ingestion, фильтрация, подписки, уведомления, генерация ссылок, админский контроль, обработка ошибок и доставка событий пользователю без ручной рутины.
+**Качество.** pytest для доменной логики: защита от дублей, правила цен и скидок, ссылки. Отдельно проверяются повторные попытки, хранение, возврат сообщений в очередь и уведомления в Telegram; есть отчёт о нагрузочном тестировании. Это снижает риск дублей, неверной цены и потерянных уведомлений.
 
-**Стек:** Python services, gRPC, RabbitMQ, PostgreSQL, Telegram bot, React admin, service boundaries, event-driven workflows.
+**Моя роль.** Архитектура бэкенда и автоматизации, интеграции и эксплуатационное QA.
 
-**Архитектура:** ingestion service собирает и нормализует офферы, subscription service хранит интересы пользователей, notification service доставляет события, affiliate/link service генерирует ссылки, Telegram bot выводит value пользователю, admin panel дает контроль и диагностику.
-
-**Почему именно так:** commerce automation сильно зависит от событий и внешних источников. Event-driven подход через очереди делает систему устойчивее к задержкам, сбоям и росту количества сценариев.
-
-**Уникальность и сильные стороны:** microservice-style thinking, event-driven backend, Telegram delivery, affiliate workflow, admin visibility и продуктовая логика вокруг коммерческого результата.
-
-**Профессиональный результат:** умение строить backend automation для бизнеса: события, очереди, сервисные контракты, delivery, retries, админка и монетизационная логика.
-
-**Что можно показать:** case study, архитектуру сервисов, безопасные screenshots и demo flow без коммерческих данных.
-
-## Как обеспечивалось качество
-
-**Реализованное QA-покрытие:** pytest для доменной логики deduplication, money/discount rules и URL, а также service-level проверки retries, retention, requeue и Telegram notifications; отдельно задокументирован load-test report. Это снижает риск дублей офферов, неверной цены и потерянных уведомлений.
-
-[Полная матрица QA-доказательств](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Ссылки:** [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
 
 ## English
 
-> **Main signal:** commerce automation with an event-driven backend, not just a notification bot.
+**What it is.** An e-commerce automation platform that collects offers, manages user subscriptions, generates affiliate links and delivers Telegram notifications, with an operations panel for control.
 
-| Quick view | Detail |
-|---|---|
-| Product | Offers, subscriptions, affiliate links and Telegram delivery |
-| Status | Private commercial project |
-| My role | Backend/automation architecture, integrations and operational QA |
-| Complexity | RabbitMQ, gRPC, service boundaries and admin visibility |
-| Impact | Shows backend work for business workflows and monetization |
+**How it is built.** Event-driven Python services with gRPC contracts and RabbitMQ queues: ingestion normalises offers, a subscription service stores interests, a notification service delivers events to the Telegram bot, a link service generates affiliate links, and a React panel provides control and diagnostics. Queues make the system resilient to delays, failing sources and growing scenarios.
 
-**What it is:** Marketbot is a private e-commerce automation platform for offer collection, subscriptions, affiliate links, Telegram notifications and an operational admin panel.
+**Quality.** pytest for deduplication, price and discount rules and URLs, plus service-level checks for retries, retention, requeueing and Telegram notifications; a load-test report is documented separately.
 
-**Problem it solves:** a commerce/offers product needs ingestion, filtering, subscriptions, notifications, link generation, admin control, error handling and event delivery to users without manual routine.
+**My role.** Backend and automation architecture, integrations and operational QA.
 
-**Stack:** Python services, gRPC, RabbitMQ, PostgreSQL, Telegram bot, React admin, service boundaries and event-driven workflows.
-
-**Architecture:** the ingestion service collects and normalizes offers, the subscription service stores user interests, the notification service delivers events, the affiliate/link service generates links, the Telegram bot brings value to users, and the admin panel provides control and diagnostics.
-
-**Why this architecture:** commerce automation depends heavily on events and external sources. An event-driven approach with queues makes the system more resilient to delays, failures and growth in scenario complexity.
-
-**Unique strengths:** microservice-style thinking, event-driven backend, Telegram delivery, affiliate workflow, admin visibility and product logic around commercial outcomes.
-
-**Professional outcome:** ability to build business backend automation: events, queues, service contracts, delivery, retries, admin tooling and monetization logic.
-
-**Safe proof:** case study, service architecture, safe screenshots and demo flow without commercial data.
-
-## Quality engineering
-
-**Implemented quality coverage:** pytest for deduplication, money/discount rules and URLs, plus service-level retry, retention, requeue and Telegram notification checks; a load-test report is documented separately. This targets duplicate offers, incorrect prices and lost notifications.
-
-[Full QA evidence matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Links:** [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
 
 ---
 
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

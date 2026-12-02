@@ -2,21 +2,24 @@
 
 <img src="../assets/covers/stones.jpg?v=2" alt="Stones" width="100%">
 
-<p><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Frontend-3178c6?style=flat-square"> <img alt="QA" src="https://img.shields.io/badge/QA-Documented-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20creative%20site-e3a008?style=flat-square"></p>
+`TypeScript` `Vite` · **Публичный проект / Public project**
 
 ## Русский
 
-> **Главный сигнал:** визуальный сайт может быть исследовательским и выразительным, не теряя структуры, i18n и QA-подхода.
+**Что это.** Кинематографичный лендинг — путешествие вглубь геологического времени на русском и узбекском языках.
 
-**Что это.** Публичный кинематографичный лендинг-путешествие в глубину геологического времени на русском и узбекском языках.
+**Как сделано.** Фронтенд на TypeScript и Vite с отдельными слоями для контента, визуальных сцен и логики интерфейса. В репозитории есть документация, раздел о тестировании, материалы для деплоя и понятная структура, поэтому выразительная визуальная часть остаётся поддерживаемой, а не одноразовой статичной страницей.
 
-**Архитектура.** TypeScript/Vite frontend с отдельными слоями контента, визуальных сцен и интерфейсной логики. В репозитории есть документация, QA-раздел, материалы для деплоя и явная структура проекта, поэтому визуальная часть не превращается в одноразовую статичную страницу.
+**Ссылки:** [Сайт](https://samandarmansurkhodjaev2713.github.io/stones/) · [Код](https://github.com/SamandarMansurkhodjaev2713/stones)
 
 ## English
 
-> **Main signal:** a visual site can be exploratory and expressive without losing structure, localisation and a QA mindset.
+**What it is.** A cinematic landing page that takes you on a journey through geological time, in Russian and Uzbek.
 
-Public cinematic journey through geological time in Russian and Uzbek. The TypeScript/Vite project separates content, visual scenes and UI logic, and includes documentation, QA notes and deployment structure so the visual experience remains maintainable rather than a disposable static page.
+**How it is built.** A TypeScript and Vite frontend with separate layers for content, visual scenes and UI logic. The repository includes documentation, QA notes, deployment material and a clear structure, so the expressive visuals stay maintainable rather than becoming a disposable static page.
+
+**Links:** [Website](https://samandarmansurkhodjaev2713.github.io/stones/) · [Code](https://github.com/SamandarMansurkhodjaev2713/stones)
 
 ---
-[Открыть код](https://github.com/SamandarMansurkhodjaev2713/stones) | [Назад к витрине](../README.ru.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

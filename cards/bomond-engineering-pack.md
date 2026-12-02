@@ -1,22 +1,23 @@
 # BOMOND Engineering Pack
 
-<p><img alt="AI Delivery" src="https://img.shields.io/badge/AI-Delivery%20governance-e3a008?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/Quality-Evidence%20first-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Private%20engineering%20pack-0f6b52?style=flat-square"></p>
+`Claude Code` `Codex` `AI-assisted delivery` · **Приватный · инженерный пакет / Private · engineering pack**
 
 ## Русский
 
-> **Главный сигнал:** работа с AI-агентами требует не «напиши код», а управляемого контура требований, решений, аудита и доказательств качества.
+**Что это.** Набор правил и документов для разработки BOMOND v1 с помощью Claude Code, Codex или другого агента, работающего с репозиторием. Это не код продукта, а контур управления: спецификации, реестр решений, источники, разрешения на задачи, аудиты, доказательства тестирования и правила работы с контекстом.
 
-**Что это.** Приватный engineering pack для доставки BOMOND v1 с Claude Code, Codex или другим repository-aware агентом. Это не продуктовый код, а control plane: спецификации, реестр решений, источники, авторизация задач, аудиты, тестовые доказательства и правила работы с контекстом.
+**Как сделано.** Строгая иерархия документов не даёт агенту молча превратить догадку в требование. Перед реализацией пакет проходит проверку, а работа начинается в режиме чтения и планирования. Финансовая логика, запись во внешние системы, история изменений и остаточные риски вынесены в явные контрольные точки.
 
-**Архитектурный принцип.** Каноническая иерархия запрещает агенту молча превращать догадку в требование. Перед реализацией запускается проверка pack, затем работа начинается в read-only/plan режиме. Financial logic, внешние записи, revision history и residual risks выделены как явные контрольные точки.
-
-**Почему это важно.** Это показывает зрелую сторону AI-assisted разработки: скорость возникает не из бесконтрольной генерации, а из хорошо спроектированных ограничений и воспроизводимой проверки результата.
+**Почему так.** Скорость в разработке с AI-агентами даёт не бесконтрольная генерация, а продуманные ограничения и воспроизводимая проверка результата.
 
 ## English
 
-> **Main signal:** AI-agent work needs an explicit system for requirements, decisions, audits and quality evidence, not just a prompt to write code.
+**What it is.** A set of rules and documents for building BOMOND v1 with Claude Code, Codex or another repository-aware agent. It is not product code but a control layer: specifications, a decision register, sources, task authorisation, audits, test evidence and context rules.
 
-Private engineering pack for delivering BOMOND v1 with Claude Code, Codex or another repository-aware agent. It is a control plane rather than product code: specifications, decision register, source evidence, task authorization, audits, test evidence and context rules. The canonical hierarchy prevents an agent from silently promoting inference into a requirement; validation and read-only planning precede implementation.
+**How it is built.** A strict document hierarchy stops an agent from silently turning a guess into a requirement. The pack is validated before implementation, and work starts in read-only planning mode. Financial logic, writes to external systems, revision history and residual risks are explicit checkpoints.
+
+**Why this way.** Speed with AI agents comes not from unchecked generation but from well-designed constraints and repeatable verification.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

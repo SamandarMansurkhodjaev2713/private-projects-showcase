@@ -2,24 +2,32 @@
 
 <img src="../assets/covers/gorilla.jpg?v=2" alt="Gorilla Five Signals" width="100%">
 
-`Public evolving concept` · `Astro 7` · `TypeScript` · `GSAP` · `Playwright`
+`Astro 7` `TypeScript` `GSAP` `Playwright` `Vitest` · **Публичный концепт · в развитии / Public concept · evolving**
 
 ## Русский
 
-Независимый, некоммерческий портфолио-концепт для Gorilla Energy Uzbekistan. Пять продуктов превращены в пять разных визуальных миров: со своей типографикой, материалами, движением и ритмом взаимодействия. Проект не является официальным сайтом бренда и не заявляет о сотрудничестве или одобрении со стороны правообладателя.
+**Что это.** Независимый некоммерческий концепт для портфолио на тему Gorilla Energy Uzbekistan. Пять продуктов превращены в пять визуальных миров — у каждого своя типографика, материалы, движение и ритм взаимодействия. Это не официальный сайт бренда; сотрудничество или одобрение правообладателя не заявляется.
 
-**Моя зона ответственности:** арт-направление, продуктовая история, информационная архитектура, локализация RU/UZ/EN, frontend, motion-система, адаптивность, доступность, документация и выпуск через GitHub Pages.
+**Как сделано.** Статический проект на Astro со строгим TypeScript и контентом, проверяемым по схемам. Страницы, продуктовые модули, движок анимаций и общие стили разделены. Есть полная, облегчённая и приостановленная версии, а также режимы для «меньше движения» и без JavaScript.
 
-**Архитектура:** статический Astro-проект со строгим TypeScript, schema-validated контентом и отдельными границами для страниц, продуктовых модулей, motion runtime и общих стилей. Предусмотрены полная, облегчённая, приостановленная, reduced-motion и no-script версии опыта.
+**Качество.** Vitest, Playwright, axe и Lighthouse; проверки форматирования, линтера, типов, покрытия, ссылок, бюджетов производительности, целостности контента, лицензий и зависимостей. Статус честный: развивающийся арт-концепт, а не готовый коммерческий релиз.
 
-**Качество:** Vitest, Playwright, Axe и Lighthouse; проверки форматирования, lint, типов, unit coverage, ссылок, бюджетов, целостности контента, лицензий и зависимостей. Текущий статус честно обозначен как развивающийся арт-концепт, а не завершённый коммерческий релиз.
+**Моя роль.** Арт-дирекция, продуктовая история, информационная архитектура, локализация RU/UZ/EN, фронтенд, анимации, адаптивность, доступность, документация и публикация на GitHub Pages.
+
+**Ссылки:** [Демо](https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/) · [Код](https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept)
 
 ## English
 
-An independent, non-commissioned portfolio concept for Gorilla Energy Uzbekistan. Five products become five distinct visual worlds through authored typography, material studies, interaction and finite motion. It is not an official brand website and does not claim endorsement, commission or affiliation.
+**What it is.** An independent, non-commissioned portfolio concept for Gorilla Energy Uzbekistan. Five products become five distinct visual worlds, each with its own typography, materials, motion and interaction rhythm. It is not an official brand site and claims no endorsement, commission or affiliation.
 
-My ownership covers art direction, product narrative, information architecture, RU/UZ/EN localization, frontend engineering, motion, responsive behavior, accessibility, documentation and GitHub Pages delivery. The Astro architecture separates validated content, product modules, motion runtime and shared styling, while Vitest, Playwright, Axe and Lighthouse provide repeatable release evidence.
+**How it is built.** A static Astro project with strict TypeScript and schema-validated content. Pages, product modules, the motion runtime and shared styles are separate. Full, lightweight, paused, reduced-motion and no-script versions of the experience are provided.
+
+**Quality.** Vitest, Playwright, axe and Lighthouse, plus formatting, lint, type, coverage, link, budget, content-integrity, licence and dependency checks. It is presented as an evolving art concept, not a finished commercial release.
+
+**My role.** Art direction, product narrative, information architecture, RU/UZ/EN localisation, frontend, motion, responsive behaviour, accessibility, documentation and GitHub Pages delivery.
+
+**Links:** [Demo](https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/) · [Code](https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept)
 
 ---
 
-[Live concept](https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/) · [Public repository](https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept) · [Back to gallery](../README.md)
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

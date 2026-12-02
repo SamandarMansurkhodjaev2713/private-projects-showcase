@@ -1,4 +1,4 @@
-<img src="assets/banner-showcase.jpg" alt="Selected Work — Samandar Mansurkhodjaev" width="100%">
+<img src="assets/banner-showcase.jpg?v=3" alt="Selected Work — Samandar Mansurkhodjaev" width="100%">
 
 <p align="right"><small><a href="README.ru.md">Русский</a> · <b>English</b></small></p>
 
@@ -172,15 +172,11 @@ Every site below is live in the browser.
 <small>Product presentation, RU/UZ/EN<br><a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/echelon-site-main">Code</a></small>
 </td>
 <td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/YuliaCV/"><img src="assets/covers/yulia.jpg?v=2" alt="Yulia Brynskikh" width="100%"></a>
-<small>SMM specialist portfolio<br><a href="https://samandarmansurkhodjaev2713.github.io/YuliaCV/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/YuliaCV">Code</a></small>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/"><img src="assets/covers/vamos.jpg?v=2" alt="¡Vamos! Spanish" width="100%"></a>
 <small>Spanish for Russian speakers<br><a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/vamos-spanish">Code</a></small>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/academic-english/"><img src="assets/covers/academic-english.jpg?v=2" alt="Academic English" width="100%"></a>
 <small>30-day English course<br><a href="https://samandarmansurkhodjaev2713.github.io/academic-english/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/academic-english">Code</a></small>
@@ -189,19 +185,9 @@ Every site below is live in the browser.
 <a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/"><img src="assets/covers/itpu-quiz.jpg?v=2" alt="ITPU AI Quiz" width="100%"></a>
 <small>Interactive AI quiz<br><a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/itpu-ai-quiz">Code</a></small>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/"><img src="assets/covers/sentinel.jpg?v=2" alt="Sentinel Edge" width="100%"></a>
 <small>Monitoring: Arduino → Node.js → React<br><a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/cardioguard/"><img src="assets/covers/cardioguard.jpg?v=2" alt="CardioGuard" width="100%"></a>
-<small>Cardiovascular risk monitoring<br><a href="https://samandarmansurkhodjaev2713.github.io/cardioguard/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/cardioguard">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/"><img src="assets/covers/cv.jpg?v=2" alt="Portfolio" width="100%"></a>
-<small>My interactive portfolio<br><a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/CV-Samandar">Code</a></small>
 </td>
 </tr>
 </table>
@@ -221,6 +207,7 @@ Every site below is live in the browser.
 | [Forge Learning OS](cards/forge-learning-os.md) | Project-first learning with skill evidence and portfolio cases |
 | [med-exe](cards/med-exe.md) | Offline Windows app: risk calculation in Rust and Tauri |
 | [BioFlux Observer](cards/bioflux-observer.md) | Biogas plant telemetry: alarms and data quality |
+| [CardioGuard](cards/cardioguard.md) | Cardiovascular risk assessment: [demo](https://samandarmansurkhodjaev2713.github.io/cardioguard/) and a PDF report |
 | [ITPU VR](https://github.com/SamandarMansurkhodjaev2713/ITPU_3D_Meta_VR_Game) | Meta Quest 3 VR experience for a university showcase |
 | [Дело](cards/delo.md) | A small CRM: isolated workspaces and kanban |
 | [LaplaceFX](cards/laplacefx.md) | Trading strategy research: backtests and risk management |
@@ -230,4 +217,4 @@ Every site below is live in the browser.
 
 <small><b>Status labels.</b> <b>Live</b> — publicly available. <b>Production</b> — running for a client. <b>Private</b> — a real system with closed code. <b>Beta / preview / pilot</b> — running on staging or for a limited group. <b>In development</b> — active work, not released yet.</small>
 
-<p align="center">Get in touch: <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/">portfolio</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA portfolio</a></p>
+<p align="center">Get in touch: <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA portfolio</a></p>

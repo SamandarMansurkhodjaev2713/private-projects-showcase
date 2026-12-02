@@ -1,4 +1,4 @@
-<img src="assets/banner-showcase.jpg" alt="Selected Work — Samandar Mansurkhodjaev" width="100%">
+<img src="assets/banner-showcase.jpg?v=3" alt="Selected Work — Samandar Mansurkhodjaev" width="100%">
 
 <p align="right"><small><b>Русский</b> · <a href="README.md">English</a></small></p>
 
@@ -13,7 +13,7 @@
 <td width="50%" valign="top">
 <a href="cards/dentforma.md"><img src="assets/covers/smilemax.jpg?v=2" alt="SmileMax · DentForma" width="100%"></a>
 <p>Согласование формы зубов в 3D прямо в браузере: лаборатория, врач и пациент работают с одной моделью.</p>
-<small><b>Приватный · beta</b> · <a href="cards/dentforma.md">Карточка</a></small>
+<small><b>Приватный · бета</b> · <a href="cards/dentforma.md">Карточка</a></small>
 </td>
 <td width="50%" valign="top">
 <a href="cards/button-erp.md"><img src="assets/covers/button-erp.jpg?v=2" alt="Button ERP" width="100%"></a>
@@ -49,12 +49,12 @@
 <td width="50%" valign="top">
 <a href="cards/dentorvi.md"><img src="assets/covers/dentorvi.jpg?v=2" alt="DENTORVI Studio" width="100%"></a>
 <p>Следующее поколение SmileMax: раунды согласования, комментарии, задачи и презентации для пациента.</p>
-<small><b>Приватный · preview</b> · <a href="cards/dentorvi.md">Карточка</a></small>
+<small><b>Приватный · превью</b> · <a href="cards/dentorvi.md">Карточка</a></small>
 </td>
 <td width="50%" valign="top">
 <a href="cards/meetingflow.md"><img src="assets/covers/meetingflow.jpg?v=2" alt="MeetingFlow" width="100%"></a>
 <p>Встреча под ключ: запись в Telegram, Google Meet, расшифровка, отчёт в Drive и итог обратно в чат.</p>
-<small><b>Production</b> · <a href="cards/meetingflow.md">Карточка</a></small>
+<small><b>В продакшене</b> · <a href="cards/meetingflow.md">Карточка</a></small>
 </td>
 </tr>
 </table>
@@ -119,7 +119,7 @@
 <td width="50%" valign="top">
 <a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai"><img src="assets/covers/growthops.jpg?v=2" alt="GrowthOps AI" width="100%"></a>
 <p>Каталог AI-автоматизаций для малого бизнеса: деньги и необратимые действия — только по правилам.</p>
-<small><b>Open catalogue</b> · <a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai">Код</a> · <a href="cards/growthops-ai.md">Карточка</a></small>
+<small><b>Открытый каталог</b> · <a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai">Код</a> · <a href="cards/growthops-ai.md">Карточка</a></small>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/SamandarMansurkhodjaev2713/ChAT-app"><img src="assets/covers/chat-app.jpg?v=2" alt="ChAT" width="100%"></a>
@@ -172,15 +172,11 @@
 <small>Презентация продукта, RU/UZ/EN<br><a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/echelon-site-main">Код</a></small>
 </td>
 <td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/YuliaCV/"><img src="assets/covers/yulia.jpg?v=2" alt="Yulia Brynskikh" width="100%"></a>
-<small>Портфолио SMM-специалиста<br><a href="https://samandarmansurkhodjaev2713.github.io/YuliaCV/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/YuliaCV">Код</a></small>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/"><img src="assets/covers/vamos.jpg?v=2" alt="¡Vamos! Spanish" width="100%"></a>
 <small>Испанский для русскоязычных<br><a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/vamos-spanish">Код</a></small>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/academic-english/"><img src="assets/covers/academic-english.jpg?v=2" alt="Academic English" width="100%"></a>
 <small>30-дневный курс английского<br><a href="https://samandarmansurkhodjaev2713.github.io/academic-english/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/academic-english">Код</a></small>
@@ -189,19 +185,9 @@
 <a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/"><img src="assets/covers/itpu-quiz.jpg?v=2" alt="ITPU AI Quiz" width="100%"></a>
 <small>Интерактивный тест на знание AI<br><a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/itpu-ai-quiz">Код</a></small>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/"><img src="assets/covers/sentinel.jpg?v=2" alt="Sentinel Edge" width="100%"></a>
 <small>Мониторинг: Arduino → Node.js → React<br><a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system">Код</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/cardioguard/"><img src="assets/covers/cardioguard.jpg?v=2" alt="CardioGuard" width="100%"></a>
-<small>Мониторинг сердечно-сосудистого риска<br><a href="https://samandarmansurkhodjaev2713.github.io/cardioguard/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/cardioguard">Код</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/"><img src="assets/covers/cv.jpg?v=2" alt="Portfolio" width="100%"></a>
-<small>Моё интерактивное портфолио<br><a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/CV-Samandar">Код</a></small>
 </td>
 </tr>
 </table>
@@ -221,6 +207,7 @@
 | [Forge Learning OS](cards/forge-learning-os.md) | Обучение через проекты: доказательства навыков и портфолио |
 | [med-exe](cards/med-exe.md) | Офлайн-приложение для Windows: расчёт риска на Rust и Tauri |
 | [BioFlux Observer](cards/bioflux-observer.md) | Телеметрия биогазовой станции: тревоги и качество данных |
+| [CardioGuard](cards/cardioguard.md) | Оценка сердечно-сосудистого риска: [демо](https://samandarmansurkhodjaev2713.github.io/cardioguard/) и отчёт в PDF |
 | [ITPU VR](https://github.com/SamandarMansurkhodjaev2713/ITPU_3D_Meta_VR_Game) | VR-проект для Meta Quest 3 к университетскому показу |
 | [Дело](cards/delo.md) | Небольшая CRM: изолированные пространства и канбан |
 | [LaplaceFX](cards/laplacefx.md) | Исследование торговых стратегий: бэктесты и риск-менеджмент |
@@ -228,6 +215,6 @@
 
 ---
 
-<small><b>Статусы.</b> <b>Live</b> — открыт публично. <b>Production</b> — работает у заказчика. <b>Приватный</b> — реальная система, код закрыт. <b>Beta / preview / пилот</b> — работает на стенде или у ограниченного круга пользователей. <b>В разработке</b> — активная работа, релиза ещё нет.</small>
+<small><b>Статусы.</b> <b>Live</b> — открыт публично. <b>В продакшене</b> — работает у заказчика. <b>Приватный</b> — реальная система, код закрыт. <b>Бета / превью / пилот</b> — работает на стенде или у ограниченного круга пользователей. <b>В разработке</b> — активная работа, релиза ещё нет.</small>
 
-<p align="center">Связаться: <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://samandarmansurkhodjaev2713.github.io/CV-Samandar/">портфолио</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA-портфолио</a></p>
+<p align="center">Связаться: <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA-портфолио</a></p>

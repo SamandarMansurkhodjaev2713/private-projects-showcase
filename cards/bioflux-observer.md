@@ -1,41 +1,31 @@
 # BioFlux Observer
 
-<p>
-  <img alt="React" src="https://img.shields.io/badge/React-TypeScript-149eca?style=flat-square">
-  <img alt="Telemetry" src="https://img.shields.io/badge/Domain-Industrial%20telemetry-0f766e?style=flat-square">
-  <img alt="Safety" src="https://img.shields.io/badge/Boundary-Read%20only-c64b36?style=flat-square">
-  <img alt="Public" src="https://img.shields.io/badge/Repo-Public-15803d?style=flat-square">
-</p>
+`React` `TypeScript` `Vite` `TanStack Query` `Recharts` `Vitest` · **Публичный прототип / Public prototype**
 
 ## Русский
 
-> **Главный сигнал:** промышленный dashboard проектируется вокруг решений оператора, качества данных и safety boundaries, а не вокруг декоративных графиков.
+**Что это.** Панель наблюдения за биогазовой станцией, работающая только на чтение. Оператор за секунды видит стабильность процесса, дрейф сигналов, приоритет аварий, достоверность данных и экономику станции.
 
-| Быстрый взгляд | Деталь |
-|---|---|
-| Статус | Публичный frontend/product prototype |
-| Моя роль | Domain modeling, dashboard UX, frontend architecture и testing |
-| Продукт | Read-only observer для биогазовой станции |
-| Доказательства | Public React/TypeScript repo, simulated scenarios, passing build, базовый Vitest smoke |
+**Что внутри.** Телеметрия, схема процесса, аварии, качество данных, отчёты и экономика для инвестора.
 
-**Проблема и ценность:** оператору нужно за секунды понять стабильность процесса, дрейф сигналов, приоритет аварий, доверие к данным и экономическое состояние станции. Dashboard объединяет telemetry, process map, alarms, data quality, reports и investor economics.
+**Как сделано.** Типы описывают станции, сигналы, уровни критичности, участки процесса, роли и права. Имитация API повторяет будущий контракт бэкенда, поэтому сценарий можно проверить до подключения контроллеров и реальной телеметрии. Прототип намеренно не отправляет команды оборудованию: наблюдение отделено от управления. Симуляция воспроизводит штатный режим, дрейф, аварию и плохие данные без физической станции.
 
-**Архитектура:** React/TypeScript, Vite, TanStack Query, Recharts и domain-specific components. Типы описывают stations, signals, severity, process areas, roles и capabilities; mock API повторяет будущий backend contract, позволяя проверить продуктовый сценарий до подключения PLC и реальной телеметрии.
+**Качество.** Сборка проходит; в публичном наборе Vitest пока один смоук-тест. Следующий шаг — тесты правил аварий и качества данных, контрактные тесты со шлюзом телеметрии и визуальная регрессия плотных экранов.
 
-**Почему именно так:** прототип сознательно read-only — он не отправляет управляющие команды оборудованию. Это уменьшает риск и отделяет наблюдаемость от control plane. Сценарии симуляции позволяют тестировать normal, drift, alarm и poor-data состояния без физической станции.
-
-**Качество:** production build проходит; публичный Vitest-набор пока содержит один smoke-тест. Следующий обоснованный слой — тесты alarm/data-quality правил, contract tests с telemetry gateway и visual regression для плотных экранов.
+**Моя роль.** Предметная модель, UX панели, архитектура фронтенда и тестирование.
 
 ## English
 
-> **Main signal:** an industrial dashboard designed around operator decisions, data quality and safety boundaries rather than decorative charts.
+**What it is.** A read-only monitoring dashboard for a biogas plant. In seconds an operator can see process stability, signal drift, alarm priority, data trustworthiness and the plant's economics.
 
-| Quick view | Detail |
-|---|---|
-| Status | Public industrial telemetry prototype |
-| My role | Product architecture, React/TypeScript implementation, data-quality scenarios and safety boundaries |
+**Inside.** Telemetry, a process map, alarms, data quality, reports and investor economics.
 
-The React/TypeScript architecture separates domain models, mock API contracts and UI panels. A deliberate read-only boundary keeps the prototype away from equipment control, while simulated operational scenarios validate alarms, drift, poor-data and investor reporting flows before real telemetry integration.
+**How it is built.** Types describe stations, signals, severity, process areas, roles and permissions. A mock API mirrors the future backend contract, so the product flow can be tested before PLCs and real telemetry are connected. The prototype deliberately sends no commands to equipment, keeping monitoring apart from control. Simulated scenarios cover normal operation, drift, alarms and poor data without a physical plant.
+
+**Quality.** The production build passes; the public Vitest suite has a single smoke test so far. Next: tests for alarm and data-quality rules, contract tests against the telemetry gateway and visual regression for dense screens.
+
+**My role.** Domain modelling, dashboard UX, frontend architecture and testing.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

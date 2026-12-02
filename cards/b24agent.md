@@ -1,22 +1,23 @@
 # B24 Agent
 
-<p><img alt="Bitrix24" src="https://img.shields.io/badge/Bitrix24-Sales%20analytics-1769aa?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-Docker-3776ab?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Private%20integration-0f6b52?style=flat-square"></p>
+`Python` `Docker` `Bitrix24` · **Приватный · интеграция / Private · integration**
 
 ## Русский
 
-> **Главный сигнал:** аналитический агент не «рисует отчёт», а делает цифры CRM проверяемыми и объяснимыми.
+**Что это.** Агент-аналитик продаж для Bitrix24. Он собирает данные из CRM, строит отчёты за неделю и за месяц и фиксирует, откуда взялся каждый показатель.
 
-**Что это.** Приватный агент-аналитик продаж для Bitrix24: собирает данные CRM, формирует периоды week/month, готовит отчёты и фиксирует происхождение показателей.
+**Как сделано.** Python-сервис в контейнере с чёткими границами: интеграция с CRM, расчёты и подготовка отчёта живут отдельно. Документация разделяет допущения и источники данных, а тесты и QA-материалы покрывают логику расчётов и устойчивость интеграции.
 
-**Архитектура.** Контейнеризированный Python-сервис с явными границами интеграции, доменной обработки и представления отчёта. Документация отделяет допущения от источников, а тесты и QA-материалы покрывают логику расчётов и стабильность интеграции.
-
-**Почему так.** Решение для продаж теряет ценность, если пользователь не понимает, откуда взялась цифра. Поэтому проверяемость, валюты, расписание, повторный запуск и безопасное хранение ключей важнее декоративной «AI-аналитики».
+**Почему так.** Отчёт по продажам бесполезен, если непонятно, откуда цифра. Поэтому проверяемость, учёт валют, запуск по расписанию, повторяемость и безопасное хранение ключей здесь важнее эффектной «AI-аналитики».
 
 ## English
 
-> **Main signal:** the agent does not merely render a report; it makes CRM numbers traceable and explainable.
+**What it is.** A sales analytics agent for Bitrix24. It pulls CRM data, builds weekly and monthly reports and records where every metric comes from.
 
-Private Bitrix24 sales-analysis agent for CRM extraction, weekly/monthly reporting and explicit metric provenance. Containerised Python boundaries separate integration, domain calculation and report delivery. Documentation and QA materials focus on calculation integrity, currencies, scheduled runs, repeatability and secret safety rather than decorative AI.
+**How it is built.** A containerised Python service with clear boundaries between CRM integration, calculation and report delivery. The documentation separates assumptions from data sources, and tests and QA materials cover calculation logic and integration stability.
+
+**Why this way.** A sales report is useless if nobody knows where a number came from. Traceability, currencies, scheduled runs, repeatability and safe secret storage matter more here than decorative "AI analytics".
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

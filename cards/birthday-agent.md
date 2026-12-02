@@ -1,22 +1,32 @@
 # Birthday Agent
 
-<p><img alt="Python" src="https://img.shields.io/badge/Python-Clean%20Architecture-3776ab?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/Quality-761%20tests-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Private%20operational%20system-0f6b52?style=flat-square"></p>
+`Python` `PostgreSQL` `Docker` `Telegram` · **Приватный · в эксплуатации / Private · in operation**
 
 ## Русский
 
-> **Главный сигнал:** небольшая внешне задача спроектирована как надёжная система: не потерять данные, не поздравить дважды и не ошибиться публично.
+**Что это.** Корпоративный Telegram-бот, который ведёт список сотрудников и в нужный день сам публикует поздравление в канале. Небольшая на вид задача сделана как надёжная система: не потерять данные, не поздравить дважды и не ошибиться публично.
 
-**Что это.** Приватный корпоративный Telegram-бот, который ведёт список сотрудников и автоматически публикует поздравления в канал в нужный день. Есть импорт Excel с предпросмотром, архив, экспорт, проверка прав канала, библиотека авторских шаблонов и неизменяемый журнал действий.
+**Что внутри.**
+- **Импорт из Excel** с предпросмотром и подтверждением.
+- **Архив и экспорт** данных.
+- **Проверка прав** бота в канале.
+- **Библиотека авторских шаблонов** поздравлений.
+- **Неизменяемый журнал** действий.
 
-**Архитектура.** Чистые слои `domain → application → infrastructure`: календарная и кадровая логика не зависит от Telegram, базы или текущего времени. PostgreSQL, миграции, Docker, scheduler и healthchecks образуют эксплуатационный контур.
+**Как сделано.** Чистые слои `domain → application → infrastructure`: календарная и кадровая логика не зависит от Telegram, базы и текущего времени. PostgreSQL, миграции, Docker, планировщик и проверки состояния отвечают за эксплуатацию.
 
-**Качество.** В репозитории зафиксирован **761 тест**, strict typing и CI. Приоритет — дедупликация публикаций, импорт с подтверждением, права доступа, корректные даты и невозможность случайно раскрыть возраст или персональные данные.
+**Качество.** 761 тест, строгая типизация и CI. В приоритете — защита от повторных публикаций, импорт с подтверждением, права доступа, корректные даты и невозможность случайно раскрыть возраст или персональные данные.
 
 ## English
 
-> **Main signal:** a seemingly small task is engineered as a reliable system: do not lose data, congratulate twice or make a public mistake.
+**What it is.** A corporate Telegram bot that keeps employee records and posts a congratulation to the channel on the right day. A seemingly small task, engineered not to lose data, congratulate twice or make a public mistake.
 
-Private corporate Telegram bot for employee records and scheduled channel congratulations. It combines previewed Excel import, archive/export, channel-permission checks, immutable audit history and curated templates. Clean `domain → application → infrastructure` boundaries keep core rules independent from Telegram and storage. The repository records 761 tests, strict typing and CI, with risk focus on deduplication, dates, permissions and personal-data safety.
+**Inside.** Previewed Excel import, archive and export, channel-permission checks, a library of curated templates and an immutable audit log.
+
+**How it is built.** Clean `domain → application → infrastructure` layers keep calendar and staff rules independent of Telegram, storage and the clock. PostgreSQL, migrations, Docker, a scheduler and healthchecks handle operations.
+
+**Quality.** 761 tests, strict typing and CI, focused on deduplication, confirmed imports, permissions, correct dates and never exposing age or personal data by accident.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

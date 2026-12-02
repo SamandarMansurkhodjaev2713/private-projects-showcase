@@ -1,22 +1,23 @@
 # Lazy Coding — Gesture Mouse
 
-<p><img alt="Python" src="https://img.shields.io/badge/Python-Computer%20vision-3776ab?style=flat-square"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-MediaPipe-0f6b52?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Private%20prototype-c2410c?style=flat-square"></p>
+`Python` `OpenCV` `MediaPipe` `PyAutoGUI` · **Приватный · прототип / Private · prototype**
 
 ## Русский
 
-> **Главный сигнал:** широта инженерного интереса за пределами web: камера, CV-пайплайн и управление ОС.
+**Что это.** Исследовательский прототип виртуальной мыши: жесты руки, снятые камерой, превращаются в движение курсора и действия в операционной системе. Это не готовое приложение для людей с ограниченными возможностями, а эксперимент за пределами веба.
 
-**Что это.** Прототип виртуальной мыши: жесты руки с камеры преобразуются в перемещение курсора и действия в операционной системе.
+**Как сделано.** Python связывает OpenCV, MediaPipe и PyAutoGUI. Конвейер разбит на этапы: захват кадра, поиск ключевых точек руки и распознавание жеста, сглаживание координат и управление системой. Поэтому калибровку и поведение можно настраивать по отдельности, а не в одном неразделимом цикле.
 
-**Архитектура.** Python связывает OpenCV, MediaPipe и PyAutoGUI. Пайплайн отделяет захват кадра, landmarks/распознавание жеста, сглаживание координат и адаптер управления ОС, чтобы калибровка и поведение не были одним неразделимым циклом.
-
-**Честный статус.** Приватный исследовательский прототип, не позиционируется как готовое accessibility-приложение. Его ценность — работа с realtime input, шумом, latency и границей между ML/CV выводом и безопасным действием ОС.
+**Чем интересен.** Работа с вводом в реальном времени, шумом и задержкой, а также граница между выводом компьютерного зрения и безопасным действием в системе.
 
 ## English
 
-> **Main signal:** engineering range beyond web: camera input, a CV pipeline and operating-system control.
+**What it is.** A research prototype of a virtual mouse: hand gestures captured by a camera become cursor movement and system actions. It is not a finished accessibility app but an experiment beyond the web.
 
-Private research prototype that turns hand gestures from a camera into cursor movement and actions. Python connects OpenCV, MediaPipe and PyAutoGUI while separating frame capture, landmarks/gesture recognition, coordinate smoothing and OS control. It is not presented as a finished accessibility app; its value is real-time input, noise, latency and safe OS-action boundaries.
+**How it is built.** Python ties together OpenCV, MediaPipe and PyAutoGUI. The pipeline is split into stages — frame capture, hand landmarks and gesture recognition, coordinate smoothing and OS control — so calibration and behaviour can be tuned separately rather than in one tangled loop.
+
+**Why it is interesting.** Real-time input, noise and latency, and the boundary between computer-vision output and a safe system action.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

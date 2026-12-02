@@ -1,24 +1,27 @@
 # Vacation Agent
 
-<p><img alt="Python" src="https://img.shields.io/badge/Python-Telegram%20workflow-3776ab?style=flat-square"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-Durable%20data-336791?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Private%20operational%20system-0f6b52?style=flat-square"></p>
+`Python` `PostgreSQL` `Docker` `Telegram` · **Приватный · в эксплуатации / Private · in operation**
 
 ## Русский
 
-> **Главный сигнал:** корпоративная автоматизация, в которой важнее корректность процесса и подтверждение человека, чем «AI ради AI».
+**Что это.** Корпоративный Telegram-бот для структуры компании и графика отпусков: карточки сотрудников, роли, импорт и экспорт Excel, подготовка приказов, напоминания и контроль незавершённых действий.
 
-**Что это.** Приватный Telegram-бот для ведения структуры компании и графика отпусков: карточки сотрудников, роли, импорт/экспорт Excel, подготовка приказов, напоминания и контроль незавершённых действий.
+**Как сделано.** Python-приложение на PostgreSQL в Docker; доменная логика отделена от Telegram и хранения данных. Импорт сначала показывает разницу и ждёт подтверждения, все изменения пишутся в журнал, а вместо безвозвратного удаления — архив. Резервные копии, проверки состояния и автоперезапуск защищают ежедневную работу.
 
-**Архитектура.** Python-приложение работает поверх PostgreSQL в Docker; доменная логика отделена от Telegram-интерфейса и хранения данных. Импорт сначала строит diff и ждёт подтверждения, изменения пишутся в журнал, а архив заменяет необратимое удаление. Бэкап, healthcheck и перезапуск защищают повседневную эксплуатацию.
+**Почему так.** В кадровом процессе ошибочный автоматический шаг опаснее ручной задержки. Поэтому бот готовит документы и следит за цепочкой, но не выдаёт ожидание подтверждения человека за уже совершённое действие.
 
-**Почему так.** В кадровом процессе ошибочный «автоматический» шаг опаснее ручной задержки. Поэтому бот готовит документы и контролирует цепочку, но не выдаёт результат человеческого подтверждения за совершённое действие.
-
-**Качество и безопасный показ.** Проверяются роли, импорт с предпросмотром, идемпотентность ежемесячного цикла и восстановление после перезапуска. Репозиторий остаётся приватным из-за реальных персональных данных; публична только эта карточка.
+**Качество.** Проверяются роли, импорт с предпросмотром, идемпотентность ежемесячного цикла и восстановление после перезапуска. Репозиторий закрыт, потому что содержит реальные персональные данные; публична только эта карточка.
 
 ## English
 
-> **Main signal:** operational automation where deterministic workflow and human confirmation matter more than using AI for its own sake.
+**What it is.** A corporate Telegram bot for company structure and vacation schedules: employee records, roles, Excel import and export, order preparation, reminders and tracking of unfinished actions.
 
-Private Telegram workflow for organisation structure, vacation schedules, Excel import/export, order preparation, reminders and incomplete-action tracking. Python domain logic is separated from Telegram and PostgreSQL/Docker infrastructure; imports show a diff before confirmation, changes are journaled, and archival replaces destructive deletion. The safe case focuses on roles, idempotent monthly flows and recovery without exposing employee data.
+**How it is built.** A Python application on PostgreSQL in Docker, with domain logic separate from Telegram and storage. Imports show a diff and wait for confirmation, every change is journaled, and archiving replaces destructive deletion. Backups, healthchecks and restarts keep daily operation safe.
+
+**Why.** In HR, a wrong automatic step is worse than a manual delay, so the bot prepares documents and tracks the chain but never treats a pending human confirmation as a completed action.
+
+**Quality.** Roles, previewed imports, idempotent monthly cycles and recovery after restart are tested. The repository stays private because it holds real personal data; only this card is public.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

@@ -2,32 +2,32 @@
 
 <img src="../assets/covers/echelon.jpg?v=2" alt="Echelon Desktop" width="100%">
 
-<p><img alt="Astro" src="https://img.shields.io/badge/Astro-product%20narrative-1769aa?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-live%20presentation-0f6b52?style=flat-square"> <img alt="Quality" src="https://img.shields.io/badge/Quality-i18n%20%2B%20a11y-e3a008?style=flat-square"></p>
+`Astro` `Playwright` `axe-core` `GitHub Pages` · **Публичный сайт / Public site**
 
 ## Русский
 
-> **Главный сигнал:** презентационный сайт сам объясняет ценность продукта через работающий сценарий, а не через набор маркетинговых блоков.
+**Что это.** Презентационный сайт Echelon Desktop — концепта личного помощника владельца бизнеса. Страница рассказывает о продукте через одну рабочую «смену»: входящие события сортируются, правило пользователя запоминается, часть задач выполняется автоматически, а дорогие решения остаются за человеком.
 
-**Что это.** Публичный презентационный сайт Echelon Desktop - концепта персонального помощника владельца бизнеса. Страница устроена как одна «смена»: входящие события классифицируются, правило пользователя запоминается, часть задач автоматизируется, а решение с высокой ценой остаётся за человеком.
+**Как сделано.** Статический сайт на Astro с типизированными словарями RU/EN/UZ, локальным состоянием сессии и сценами из компонентов. Анимации написаны вручную, без UI-фреймворка и анимационного движка: при редизайне тяжёлый GSAP убран из критического пути, а переходы по прокрутке сохранены. Сайт работает с клавиатуры, учитывает настройку «меньше движения» и узкие экраны.
 
-**Архитектура и UX.** Astro static site с типизированными RU/EN/UZ-словарями, локальным session state, компонентной сценографией и нативной motion-логикой без UI framework и animation engine. Редизайн сознательно убрал тяжёлый GSAP с critical path, сохранив сценарные scroll-переходы и адаптировав сайт под клавиатуру, reduced motion и узкие экраны.
+**Качество.** Модульные проверки сессии, локализации и анимаций; сценарии Playwright в Chromium, Firefox, WebKit и на Pixel 7 при ширине 360 px; проверка доступности axe по WCAG 2.1 A/AA; визуальная регрессия по 51 эталонному снимку; контраст, консоль и переполнение. Публикация на GitHub Pages автоматизирована.
 
-**Качество.** Репозиторий фиксирует unit-проверки session/i18n/motion, Playwright-пути в Chromium, Firefox, WebKit и на Pixel 7/360 px, axe WCAG 2.1 A/AA, visual regression с 51 baseline, проверки contrast, console и overflow. Публикация на GitHub Pages автоматизирована workflow.
+**Репозитории.** `echelon-site-main` — актуальная версия, `echelon-site` — предыдущая реализация той же продуктовой линии.
 
-**Связанные репозитории.** `echelon-site-main` - актуальная live-версия; `echelon-site` сохранён как предыдущая реализация. Это одна продуктовая линия, а не два независимых продукта.
+**Ссылки:** [Демо](https://samandarmansurkhodjaev2713.github.io/echelon-site-main/) · [Код](https://github.com/SamandarMansurkhodjaev2713/echelon-site-main)
 
 ## English
 
-> **Main signal:** the presentation site explains product value through a working narrative, not through a stack of marketing blocks.
+**What it is.** A presentation site for Echelon Desktop, a personal assistant concept for business owners. The page tells the story as one working shift: events are sorted, a user rule is remembered, some work is automated and high-cost decisions stay with the human.
 
-**What it is.** A public presentation site for Echelon Desktop, a personal assistant concept for a business owner. The page behaves like one operating shift: events are classified, a user rule is remembered, some work is automated and high-cost decisions remain with the human.
+**How it is built.** A static Astro site with typed RU/EN/UZ dictionaries, local session state and component-driven scenes. Motion is native, with no UI framework or animation engine: the redesign removed heavy GSAP from the critical path while keeping scroll-driven transitions. It supports keyboard use, reduced motion and narrow screens.
 
-**Architecture and UX.** An Astro static site with typed RU/EN/UZ dictionaries, local session state, component-driven scenes and native motion without a UI framework or animation engine. The redesign deliberately removed heavy GSAP from the critical path while preserving scenario-based scroll transitions and supporting keyboard use, reduced motion and narrow screens.
+**Quality.** Unit checks for session, i18n and motion; Playwright journeys in Chromium, Firefox, WebKit and Pixel 7 at 360 px; axe WCAG 2.1 A/AA; visual regression against 51 baselines; contrast, console and overflow checks. GitHub Pages deployment runs through a workflow.
 
-**Quality.** The repository records unit coverage for session/i18n/motion, Playwright journeys in Chromium, Firefox, WebKit and Pixel 7/360 px, axe WCAG 2.1 A/AA, visual regression with 51 baselines, contrast/console/overflow checks and GitHub Pages deployment through a workflow.
+**Repositories.** `echelon-site-main` is the current version; `echelon-site` is the earlier implementation of the same product line.
 
-**Related repositories.** `echelon-site-main` is the current live version; `echelon-site` is retained as the earlier implementation. They are one product line, not two unrelated products.
+**Links:** [Demo](https://samandarmansurkhodjaev2713.github.io/echelon-site-main/) · [Code](https://github.com/SamandarMansurkhodjaev2713/echelon-site-main)
 
 ---
 
-[Сайт / Live](https://samandarmansurkhodjaev2713.github.io/echelon-site-main/) | [Код / Code](https://github.com/SamandarMansurkhodjaev2713/echelon-site-main) | [Назад к витрине](../README.ru.md)
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

@@ -1,22 +1,23 @@
 # AI Booking Administrator
 
-<p><img alt="AI" src="https://img.shields.io/badge/AI-Booking%20safety-e3a008?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Active%20foundation-0f6b52?style=flat-square"> <img alt="Rule" src="https://img.shields.io/badge/Rule-No%20double%20booking-c2410c?style=flat-square"></p>
+`LLM` · **Фундамент в работе / Foundation in progress**
 
 ## Русский
 
-> **Главный сигнал:** диалоговый AI-администратор никогда не подтверждает то, что система не зарезервировала.
+**Что это.** Основа для онлайн-записи в сервисном бизнесе — салонах, барбершопах и клиниках. AI-администратор ведёт диалог с клиентом, но никогда не подтверждает то, что система не зарезервировала: не придумывает свободное время и не допускает двойной записи.
 
-**Что это.** Активная продуктовая основа для записи в сервисном бизнесе: салоны, барбершопы и клиники. Она ведёт клиента по диалогу, но не придумывает свободное время и не допускает двойного бронирования.
+**Как сделано.** Языковая модель отвечает за речь и уточнение намерения, а выбор слота, резервирование и подтверждение принадлежат детерминированной доменной логике. Контракт между диалогом и календарём превращает рискованный текстовый сценарий в проверяемую транзакцию.
 
-**Архитектура.** LLM отвечает за язык и уточнение намерения, а слот, резервирование и подтверждение принадлежат детерминированному доменному контуру. Контракт между диалогом и календарём превращает рискованный текстовый сценарий в проверяемую транзакцию.
-
-**Качество.** Критичные проверки: параллельные запросы на слот, устаревшее сообщение, отмена, недоступный ресурс и отсутствие подтверждённой резервации.
+**Качество.** Критичные проверки: одновременные запросы на один слот, устаревшее сообщение, отмена, недоступный ресурс и отсутствие подтверждённой брони.
 
 ## English
 
-> **Main signal:** a conversational AI administrator never confirms what the system has not reserved.
+**What it is.** A foundation for appointment booking in service businesses — salons, barbershops and clinics. The AI administrator talks to the customer but never confirms anything the system has not reserved: no invented availability and no double bookings.
 
-Active foundation for appointment booking in service businesses. The LLM handles language and intent clarification; availability, reservation and confirmation stay deterministic. This contract turns a risky text interaction into a verifiable transaction, with priority on double-booking, stale interaction, cancellation and unavailable-resource cases.
+**How it is built.** The language model handles wording and intent clarification, while slot selection, reservation and confirmation stay in deterministic domain logic. The contract between dialogue and calendar turns a risky text exchange into a verifiable transaction.
+
+**Quality.** Critical checks: concurrent requests for the same slot, stale messages, cancellations, unavailable resources and missing confirmed reservations.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

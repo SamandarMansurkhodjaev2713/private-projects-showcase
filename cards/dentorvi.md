@@ -2,7 +2,7 @@
 
 <img src="../assets/covers/dentorvi.jpg?v=2" alt="DENTORVI Studio" width="100%">
 
-`React` `Three.js` `NestJS` `Fastify` `Prisma` `PostgreSQL` `S3` `Playwright` · **Приватный · preview / Private · preview**
+`React` `Three.js` `NestJS` `Fastify` `Prisma` `PostgreSQL` `S3` `Playwright` · **Приватный · превью / Private · preview**
 
 ## Русский
 

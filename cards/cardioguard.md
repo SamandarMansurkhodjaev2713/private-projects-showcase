@@ -2,42 +2,39 @@
 
 <img src="../assets/covers/cardioguard.jpg?v=2" alt="CardioGuard" width="100%">
 
-<p>
-  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-149eca?style=flat-square">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-Compose-7f52ff?style=flat-square">
-  <img alt="Tests" src="https://img.shields.io/badge/Tests-206%20passing-15803d?style=flat-square">
-  <img alt="Status" src="https://img.shields.io/badge/Status-Academic%20prototype-d97706?style=flat-square">
-</p>
+`React Native` `Expo` `TypeScript` `Zustand` `Zod` `Kotlin` `Jetpack Compose` `Jest` · **Учебный прототип · публичное демо / Academic prototype · public demo**
 
 ## Русский
 
-> **Главный сигнал:** кросс-платформенный health-tech прототип с изолированной доменной логикой, локальной аналитикой и 206 тестами, при этом клинические ограничения заявлены честно.
+**Что это.** Кроссплатформенный прототип для кардиометаболического мониторинга — для пациента и для врача или исследователя. Клинические алгоритмы здесь демонстрационные и требуют экспертной проверки; проект прямо об этом говорит.
 
-| Быстрый взгляд | Деталь |
-|---|---|
-| Статус | Публичный академический прототип · web demo |
-| Моя роль | Cross-platform architecture, domain implementation, mobile UX и QA |
-| Продукт | Кардиометаболический мониторинг для пациента и врача/исследователя |
-| Доказательства | 206 Jest tests, strict TypeScript, CI, React Native + Kotlin implementations |
+**Что внутри.**
+- **Пациент:** профиль и медкарта, показатели, напоминания и приверженность лечению, психоэмоциональное состояние.
+- **Риск:** демо-калькуляторы SCORE2 и Framingham, локальные тренды, ранние предупреждения и рекомендации.
+- **Исследователь:** аналитика по когортам и отчёт в PDF.
 
-**Что создано:** профили и медкарта, мониторинг показателей, SCORE2/Framingham demo-calculators, напоминания и приверженность, психоэмоциональный мониторинг, локальные тренды, ранние предупреждения, рекомендации, cohort analytics и PDF-отчёт.
+**Как сделано.** Актуальная версия — React Native и Expo с Zustand, AsyncStorage и Zod; исходная Android-версия — Kotlin, Compose и MVVM. Расчётные модули отделены от интерфейса и ввода-вывода, поэтому они детерминированы и тестируются без устройства.
 
-**Архитектура:** активная версия построена на React Native/Expo, Zustand, AsyncStorage, Zod и Expo services; исходная Android-версия — Kotlin/Compose/MVVM. Чистые domain engines отделены от UI и I/O, поэтому расчёты детерминированы и тестируются без устройства.
+**Качество.** 206 тестов на Jest покрывают калькуляторы, движки рисков и предупреждений, данные, хранилище состояния, базовые компоненты и экраны. Строгий TypeScript и CI. Повреждённые сохранённые данные не ломают приложение, Error Boundary защищает интерфейс, доступность и локализация ru/uz проверяются отдельно.
 
-**Качество и ответственность:** 206 тестов покрывают калькуляторы, risk/alert engines, данные, store, UI primitives и screens. Повреждённый persistence безопасно деградирует, Error Boundary защищает UI, a11y и ru/uz i18n проверяются отдельно. Проект прямо сообщает, что клинические алгоритмы демонстрационные и требуют экспертной валидации.
+**Моя роль.** Кроссплатформенная архитектура, доменная логика, мобильный интерфейс, автотесты и техническая документация.
 
-**Ссылки:** [репозиторий](https://github.com/SamandarMansurkhodjaev2713/cardioguard) · [web demo](https://samandarmansurkhodjaev2713.github.io/cardioguard/)
+**Ссылки:** [Демо](https://samandarmansurkhodjaev2713.github.io/cardioguard/) · [Код](https://github.com/SamandarMansurkhodjaev2713/cardioguard)
 
 ## English
 
-> **Main signal:** a cross-platform health-tech prototype with isolated domain logic, on-device analytics and 206 tests, while clinical limitations remain explicit.
+**What it is.** A cross-platform cardiometabolic monitoring prototype for patients and for doctors or researchers. The clinical algorithms are for demonstration and need expert validation; it is not a clinically validated medical device.
 
-| Quick view | Detail |
-|---|---|
-| Status | Public academic prototype with live demo |
-| My role | Cross-platform architecture, domain logic, UI, automated tests and technical documentation |
+**Inside.** Profiles and medical records, vital tracking, reminders and adherence, emotional wellbeing, SCORE2 and Framingham demo calculators, on-device trends, early warnings, recommendations, cohort analytics and a PDF report.
 
-React Native/Expo and the original Kotlin/Compose implementation share a domain-first approach. Deterministic calculators and engines are separated from UI/I/O; Jest, strict TypeScript and CI cover calculations, persistence, store and screens. The project is presented as an academic prototype, not a clinically validated medical device.
+**How it is built.** The current version uses React Native/Expo with Zustand, AsyncStorage and Zod; the original Android version uses Kotlin, Compose and MVVM. Deterministic calculators and engines are kept apart from UI and I/O, so they are testable without a device.
+
+**Quality.** 206 Jest tests cover calculations, risk and alert engines, persistence, the store, UI primitives and screens, with strict TypeScript and CI. Corrupted storage degrades safely, an error boundary protects the UI, and accessibility and ru/uz localisation are checked separately.
+
+**My role.** Cross-platform architecture, domain logic, mobile UI, automated tests and technical documentation.
+
+**Links:** [Demo](https://samandarmansurkhodjaev2713.github.io/cardioguard/) · [Code](https://github.com/SamandarMansurkhodjaev2713/cardioguard)
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

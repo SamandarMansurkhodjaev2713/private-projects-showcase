@@ -1,20 +1,19 @@
 # LeadHunter
 
-<p><img alt="AI" src="https://img.shields.io/badge/AI-Lead%20qualification-e3a008?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Active%20foundation-0f6b52?style=flat-square"> <img alt="Rule" src="https://img.shields.io/badge/Rule-No%20spam-1769aa?style=flat-square"></p>
+`AI` · **Фундамент в работе / Foundation in progress**
 
 ## Русский
 
-> **Главный сигнал:** лидогенерация без спама: система ищет и квалифицирует, но не пишет третьим лицам от имени владельца.
+**Что это.** Личный инструмент поиска лидов. Он следит за источниками, которые владелец и так читает, оценивает соответствие профилю идеального клиента и предлагает на ручное решение только достойные варианты.
 
-**Что это.** Персональная машина поиска лидов: мониторит источники, которые владелец уже читает, оценивает соответствие ICP и подаёт только достойные варианты на ручное решение.
-
-**Архитектура и границы.** Сбор источников, квалификация, объяснение оценки и личная очередь владельца разделены. В продукт намеренно не включён автоматический outreach: ценность — в экономии времени на исследовании, а не в неуправляемой рассылке.
+**Как сделано.** Сбор источников, квалификация, объяснение оценки и личная очередь владельца разделены. Автоматической рассылки нет намеренно: система ищет и оценивает, но никогда не пишет третьим лицам от имени владельца. Ценность — в сэкономленном на поиске времени, а не в спаме.
 
 ## English
 
-> **Main signal:** lead generation without spam: the system discovers and qualifies, but never messages third parties on the owner’s behalf.
+**What it is.** A personal lead-finding tool. It monitors sources the owner already reads, scores candidates against an ideal customer profile and surfaces only the worthwhile ones for a human decision.
 
-Personal lead-hunting machine that monitors owner-approved sources, scores candidates against an ICP and delivers only high-value candidates for a human decision. Discovery, qualification, explanation and the owner’s queue are separate; automatic outreach is deliberately excluded.
+**How it is built.** Discovery, qualification, score explanation and the owner's queue are separate. Automatic outreach is deliberately left out: the system finds and scores, but never messages third parties on the owner's behalf.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

@@ -1,23 +1,23 @@
 # Дело
 
-<p><img alt="Next.js" src="https://img.shields.io/badge/Next.js-Live%20CRM-111111?style=flat-square"> <img alt="Status" src="https://img.shields.io/badge/Status-Public%20demo-e3a008?style=flat-square"> <img alt="UX" src="https://img.shields.io/badge/Focus-Workflow%20UX-c2410c?style=flat-square"></p>
+`Next.js` · **Публичное демо / Public demo**
 
 ## Русский
 
-> **Главный сигнал:** маленький, но законченный workflow-продукт: полезный сценарий, безопасное демо и понятные переходы состояния.
+**Что это.** Небольшая CRM для юриста: таблица клиентов, статусы дел, карточка, канбан, поиск, счётчики и следующий шаг. Каждый посетитель работает в своём изолированном демо-пространстве без входа.
 
-**Что это.** Live CRM-демонстрация для юриста: таблица клиентов, статусы дел, карточка, канбан, поиск, счётчики и следующий шаг. Каждый посетитель работает в изолированном demo-workspace без логина.
+**Как сделано.** Модель статусов отделена от интерфейса, а переходы реализованы как конечный автомат, поэтому интерфейс предлагает только допустимые действия. Изоляция демо-данных делает публичный просмотр безопасным и повторяемым.
 
-**Архитектура.** Next.js-интерфейс держит доменную модель статусов отдельно от отображения; переходы реализованы как конечный автомат, поэтому UI предлагает только допустимые действия. Изоляция demo-data делает публичный просмотр безопасным и повторяемым.
-
-**Качество.** Основные риски — неверный статус, потеря контекста и смешение данных между посетителями. Поэтому в фокусе инварианты переходов, действия карточки и границы workspace.
-
+**Качество.** Главные риски — неверный статус, потеря контекста и смешение данных разных посетителей. Поэтому в центре внимания инварианты переходов, действия в карточке и границы пространства.
 
 ## English
 
-> **Main signal:** a small but complete workflow product with a useful scenario, safe demo and explicit state transitions.
+**What it is.** A small CRM for a lawyer: client table, case statuses, client card, kanban, search, counters and next steps. Every visitor gets an isolated demo workspace with no sign-in.
 
-Live legal CRM demo with client table, case statuses, cards, kanban, search, counters and next actions. Next.js keeps domain state separate from presentation; a finite-state model offers only valid transitions. Every visitor receives an isolated demo workspace, making public exploration safe and repeatable.
+**How it is built.** The status model is kept apart from the UI, and transitions are a finite-state machine, so the interface offers only valid actions. Isolated demo data makes public browsing safe and repeatable.
+
+**Quality.** The main risks are a wrong status, lost context and data leaking between visitors, so the focus is on transition invariants, card actions and workspace boundaries.
 
 ---
-[Назад к витрине](../README.ru.md) | [Main page](../README.md)
+
+[← Все проекты](../README.ru.md) · [← All projects](../README.md)

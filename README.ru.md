@@ -136,6 +136,20 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/darcha/"><img src="assets/covers/darcha.jpg?v=2" alt="Darcha" width="100%"></a>
+<small>Сайт кафе Darcha в пространстве ICHKARI, три языка<br><a href="https://samandarmansurkhodjaev2713.github.io/darcha/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/darcha">Код</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/"><img src="assets/covers/groundzero.jpg?v=2" alt="GroundZero" width="100%"></a>
+<small>Аренда офисов для команд с заявками в Telegram<br><a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/ground-zero-teams">Код</a></small>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/"><img src="assets/covers/byro.jpg?v=2" alt="BYRO" width="100%"></a>
+<small>Портфолио студии событий и сценографии<br><a href="https://samandarmansurkhodjaev2713.github.io/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/SamandarMansurkhodjaev2713.github.io">Код</a></small>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://samandarmansurkhodjaev2713.github.io/button-agency/"><img src="assets/covers/button-agency.jpg?v=2" alt="Button Agency" width="100%"></a>
 <small>Сайт маркетингового агентства<br><a href="https://samandarmansurkhodjaev2713.github.io/button-agency/">Сайт</a></small>
 </td>
@@ -217,4 +231,4 @@
 
 <small><b>Статусы.</b> <b>Live</b> — открыт публично. <b>В продакшене</b> — работает у заказчика. <b>Приватный</b> — реальная система, код закрыт. <b>Бета / превью / пилот</b> — работает на стенде или у ограниченного круга пользователей. <b>В разработке</b> — активная работа, релиза ещё нет.</small>
 
-<p align="center">Связаться: <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA-портфолио</a></p>
+<p align="center">Связаться: <a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/">Портфолио</a> · <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA-портфолио</a></p>

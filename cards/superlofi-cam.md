@@ -1,6 +1,9 @@
 # Super LoFi Cam
 
-<img src="../assets/covers/superlofi.jpg?v=2" alt="Super LoFi Cam" width="100%">
+<p>
+<img src="../assets/posters/ru/superlofi.jpg?v=1" alt="Super LoFi Cam" width="33%">
+<img src="../assets/covers/superlofi.jpg?v=2" alt="Super LoFi Cam" width="65%">
+</p>
 
 `Kotlin Multiplatform` `Jetpack Compose` `CameraX` `OpenGL ES` `SwiftUI` `AVFoundation` `Metal` · **Приватный · в разработке / Private · in development**
 

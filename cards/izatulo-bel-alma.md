@@ -1,6 +1,9 @@
 # Izzatullo Kamoli · BEL ALMA
 
-<img src="../assets/covers/izatullo.jpg?v=2" alt="Izzatullo Kamoli · BEL ALMA" width="100%">
+<p>
+<img src="../assets/posters/ru/izzatullo.jpg?v=1" alt="Izzatullo Kamoli" width="33%">
+<img src="../assets/covers/izatullo.jpg?v=2" alt="Izzatullo Kamoli · BEL ALMA" width="65%">
+</p>
 
 `HTML · CSS · JavaScript · Playwright` · **Live / Live**
 

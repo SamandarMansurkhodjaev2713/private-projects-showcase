@@ -1,6 +1,9 @@
 # Helion
 
-<img src="../assets/covers/helion.jpg?v=2" alt="Helion" width="100%">
+<p>
+<img src="../assets/posters/ru/helion.jpg?v=1" alt="Helion" width="33%">
+<img src="../assets/covers/helion.jpg?v=2" alt="Helion" width="65%">
+</p>
 
 `React 18` `TypeScript` `Vite` `Tailwind CSS` · **Публичное демо / Public demo**
 

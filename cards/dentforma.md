@@ -1,6 +1,9 @@
 # SmileMax · DentForma
 
-<img src="../assets/covers/smilemax.jpg?v=2" alt="SmileMax · DentForma" width="100%">
+<p>
+<img src="../assets/posters/ru/smilemax.jpg?v=1" alt="SmileMax" width="33%">
+<img src="../assets/covers/smilemax.jpg?v=2" alt="SmileMax · DentForma" width="65%">
+</p>
 
 `React · Three.js · NestJS · Fastify · PostgreSQL · Prisma · S3 · Playwright` · **Приватный · бета, готов к пилоту / Private · beta, ready for a pilot**
 

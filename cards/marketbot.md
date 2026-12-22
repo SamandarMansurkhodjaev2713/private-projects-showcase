@@ -19,7 +19,7 @@
 
 **Моя роль.** Архитектура бэкенда и автоматизации, интеграции и эксплуатационное QA.
 
-**Ссылки:** [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Ссылки:** [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ## English
 
@@ -31,7 +31,7 @@
 
 **My role.** Backend and automation architecture, integrations and operational QA.
 
-**Links:** [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Links:** [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ---
 

@@ -1,6 +1,9 @@
 # CarSuperApp
 
-<img src="../assets/covers/carsuperapp.jpg?v=2" alt="CarSuperApp" width="100%">
+<p>
+<img src="../assets/posters/ru/carsuperapp.jpg?v=1" alt="CarSuperApp" width="33%">
+<img src="../assets/covers/carsuperapp.jpg?v=2" alt="CarSuperApp" width="65%">
+</p>
 
 `Next.js · NestJS · PostgreSQL · Redis · BullMQ · PWA` · **Приватный · в разработке / Private · in development**
 

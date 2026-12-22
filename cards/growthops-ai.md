@@ -1,6 +1,9 @@
 # GrowthOps AI
 
-<img src="../assets/covers/growthops.jpg?v=2" alt="GrowthOps AI" width="100%">
+<p>
+<img src="../assets/posters/ru/growthops.jpg?v=1" alt="GrowthOps AI" width="33%">
+<img src="../assets/covers/growthops.jpg?v=2" alt="GrowthOps AI" width="65%">
+</p>
 
 `Python · TypeScript · PostgreSQL · LLM` · **Публичный каталог / Public catalogue**
 

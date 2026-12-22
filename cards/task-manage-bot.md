@@ -1,5 +1,7 @@
 # Task-manager / Task Manage Bot
 
+<img src="../assets/posters/ru/taskmgr.jpg?v=1" alt="Task-manager" width="40%">
+
 `Rust` `Teloxide` `SQLx` `Python` `aiogram` `PostgreSQL` `Docker` `GitHub Actions` · **Публичный код + приватная рабочая версия / Public code + private production version**
 
 ## Русский
@@ -12,7 +14,7 @@
 
 **Моя роль.** Всё в одиночку: архитектура, бот и бэкенд, развёртывание и QA.
 
-**Ссылки:** [Код](https://github.com/SamandarMansurkhodjaev2713/Task-manager) · [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Ссылки:** [Код](https://github.com/SamandarMansurkhodjaev2713/Task-manager) · [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ## English
 
@@ -24,7 +26,7 @@
 
 **My role.** Solo: architecture, bot and backend, deployment and QA.
 
-**Links:** [Code](https://github.com/SamandarMansurkhodjaev2713/Task-manager) · [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Links:** [Code](https://github.com/SamandarMansurkhodjaev2713/Task-manager) · [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ---
 

@@ -1,6 +1,9 @@
 # Stones
 
-<img src="../assets/covers/stones.jpg?v=2" alt="Stones" width="100%">
+<p>
+<img src="../assets/posters/ru/stones.jpg?v=1" alt="Stones" width="33%">
+<img src="../assets/covers/stones.jpg?v=2" alt="Stones" width="65%">
+</p>
 
 `TypeScript` `Vite` · **Публичный проект / Public project**
 

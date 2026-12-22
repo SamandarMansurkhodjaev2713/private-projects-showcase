@@ -1,6 +1,9 @@
 # Sentinel Edge / smart-system
 
-<img src="../assets/covers/sentinel.jpg?v=2" alt="Sentinel Edge / smart-system" width="100%">
+<p>
+<img src="../assets/posters/ru/sentinel.jpg?v=1" alt="Sentinel Edge" width="33%">
+<img src="../assets/covers/sentinel.jpg?v=2" alt="Sentinel Edge / smart-system" width="65%">
+</p>
 
 `C++` `Arduino` `Node.js` `WebSocket` `React` `Vite` · **Публичный проект · демо дашборда / Public project · dashboard demo**
 
@@ -20,7 +23,7 @@
 
 **Моя роль.** Архитектура системы, связка прошивки, моста и дашборда, планирование QA.
 
-**Ссылки:** [Демо](https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/) · [Код](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system) · [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Ссылки:** [Демо](https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/) · [Код](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system) · [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ## English
 
@@ -32,7 +35,7 @@
 
 **My role.** System architecture, firmware, bridge and dashboard integration, and QA planning.
 
-**Links:** [Demo](https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/) · [Code](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system) · [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Links:** [Demo](https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/) · [Code](https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system) · [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ---
 

@@ -12,7 +12,7 @@
 
 **Моя роль.** Архитектура продукта, реализация предметной логики, десктопный UX и валидация.
 
-**Ссылки:** [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Ссылки:** [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ## English
 
@@ -24,7 +24,7 @@
 
 **My role.** Product architecture, domain implementation, desktop UX and validation.
 
-**Links:** [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Links:** [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ---
 

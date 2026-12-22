@@ -1,6 +1,9 @@
 # TTYL Platform
 
-<img src="../assets/covers/ttyl.jpg?v=2" alt="TTYL Platform" width="100%">
+<p>
+<img src="../assets/posters/ru/ttyl.jpg?v=1" alt="TTYL Platform" width="33%">
+<img src="../assets/covers/ttyl.jpg?v=2" alt="TTYL Platform" width="65%">
+</p>
 
 `NestJS · Next.js · PostgreSQL · Redis · MinIO · WebSocket` · **Приватный · коммерческий / Private · commercial**
 

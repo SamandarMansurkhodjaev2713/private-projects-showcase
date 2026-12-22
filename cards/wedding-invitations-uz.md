@@ -1,6 +1,9 @@
 # Wedding Invitations
 
-<img src="../assets/covers/wedding.jpg?v=2" alt="Wedding Invitations" width="100%">
+<p>
+<img src="../assets/posters/ru/wedding.jpg?v=1" alt="Wedding Invitations" width="33%">
+<img src="../assets/covers/wedding.jpg?v=2" alt="Wedding Invitations" width="65%">
+</p>
 
 `TypeScript · React · PostgreSQL · OpenAPI · Playwright` · **Приватный · в разработке / Private · in development**
 

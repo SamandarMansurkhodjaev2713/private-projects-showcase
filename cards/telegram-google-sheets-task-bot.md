@@ -1,6 +1,9 @@
 # Task Bot × Google Sheets
 
-<img src="../assets/covers/sheets-bot.jpg?v=2" alt="Task Bot × Google Sheets" width="100%">
+<p>
+<img src="../assets/posters/ru/sheets-bot.jpg?v=1" alt="Task Bot × Sheets" width="33%">
+<img src="../assets/covers/sheets-bot.jpg?v=2" alt="Task Bot × Google Sheets" width="65%">
+</p>
 
 `TypeScript · Google Apps Script · Google Sheets · Telegram` · **Приватный / Private**
 

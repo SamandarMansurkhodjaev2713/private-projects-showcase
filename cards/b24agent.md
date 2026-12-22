@@ -1,5 +1,7 @@
 # B24 Agent
 
+<img src="../assets/posters/ru/b24.jpg?v=1" alt="B24 Agent" width="40%">
+
 `Python` `Docker` `Bitrix24` · **Приватный · интеграция / Private · integration**
 
 ## Русский

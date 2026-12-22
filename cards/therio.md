@@ -1,6 +1,9 @@
 # Therio
 
-<img src="../assets/covers/therio.jpg?v=2" alt="Therio" width="100%">
+<p>
+<img src="../assets/posters/ru/therio.jpg?v=1" alt="Therio" width="33%">
+<img src="../assets/covers/therio.jpg?v=2" alt="Therio" width="65%">
+</p>
 
 `Python` `PostgreSQL` `Playwright` `axe-core` `Docker` · **Приватный · закрытый пилот / Private · closed pilot**
 

@@ -1,6 +1,9 @@
 # Softly
 
-<img src="../assets/covers/softly.jpg?v=2" alt="Softly" width="100%">
+<p>
+<img src="../assets/posters/ru/softly.jpg?v=1" alt="Softly" width="33%">
+<img src="../assets/covers/softly.jpg?v=2" alt="Softly" width="65%">
+</p>
 
 `Next.js · React · Supabase · PostgreSQL · PWA` · **Live · softlylove.uz / Live · softlylove.uz**
 

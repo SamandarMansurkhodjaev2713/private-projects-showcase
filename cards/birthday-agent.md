@@ -1,5 +1,7 @@
 # Birthday Agent
 
+<img src="../assets/posters/ru/birthday.jpg?v=1" alt="Birthday Agent" width="40%">
+
 `Python` `PostgreSQL` `Docker` `Telegram` · **Приватный · в эксплуатации / Private · in operation**
 
 ## Русский

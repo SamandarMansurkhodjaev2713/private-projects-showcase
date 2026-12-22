@@ -1,6 +1,9 @@
 # MeetingFlow
 
-<img src="../assets/covers/meetingflow.jpg?v=2" alt="MeetingFlow" width="100%">
+<p>
+<img src="../assets/posters/ru/meetingflow.jpg?v=1" alt="MeetingFlow" width="33%">
+<img src="../assets/covers/meetingflow.jpg?v=2" alt="MeetingFlow" width="65%">
+</p>
 
 `Google Apps Script` `Cloudflare Workers` `Google Calendar, Meet, Drive` `tl;dv` `ElevenLabs` · **В продакшене / In production**
 

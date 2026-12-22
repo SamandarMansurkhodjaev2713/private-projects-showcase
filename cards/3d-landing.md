@@ -1,6 +1,9 @@
 # 3d-landing
 
-<img src="../assets/covers/3d-landing.jpg?v=2" alt="3d-landing" width="100%">
+<p>
+<img src="../assets/posters/ru/shackleton.jpg?v=1" alt="Shackleton" width="33%">
+<img src="../assets/covers/3d-landing.jpg?v=2" alt="3d-landing" width="65%">
+</p>
 
 `Three.js` `WebGL` `Vite` `GitHub Pages` · **Публичное демо / Public demo**
 
@@ -14,7 +17,7 @@
 
 **Моя роль.** Всё в одиночку: фронтенд, 3D-взаимодействие и визуальное направление.
 
-**Ссылки:** [Демо](https://samandarmansurkhodjaev2713.github.io/3d-landing/) · [Код](https://github.com/SamandarMansurkhodjaev2713/3d-landing) · [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Ссылки:** [Демо](https://samandarmansurkhodjaev2713.github.io/3d-landing/) · [Код](https://github.com/SamandarMansurkhodjaev2713/3d-landing) · [Матрица QA](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ## English
 
@@ -26,7 +29,7 @@
 
 **My role.** Solo: frontend, 3D interaction and visual direction.
 
-**Links:** [Demo](https://samandarmansurkhodjaev2713.github.io/3d-landing/) · [Code](https://github.com/SamandarMansurkhodjaev2713/3d-landing) · [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/main/docs/project-quality-matrix.md)
+**Links:** [Demo](https://samandarmansurkhodjaev2713.github.io/3d-landing/) · [Code](https://github.com/SamandarMansurkhodjaev2713/3d-landing) · [QA matrix](https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio/blob/master/docs/project-quality-matrix.md)
 
 ---
 

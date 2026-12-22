@@ -1,6 +1,9 @@
 # Echelon Desktop
 
-<img src="../assets/covers/echelon.jpg?v=2" alt="Echelon Desktop" width="100%">
+<p>
+<img src="../assets/posters/ru/echelon.jpg?v=1" alt="Echelon Desktop" width="33%">
+<img src="../assets/covers/echelon.jpg?v=2" alt="Echelon Desktop" width="65%">
+</p>
 
 `Astro` `Playwright` `axe-core` `GitHub Pages` · **Публичный сайт / Public site**
 

@@ -1,6 +1,9 @@
 # Gorilla Five Signals
 
-<img src="../assets/covers/gorilla.jpg?v=2" alt="Gorilla Five Signals" width="100%">
+<p>
+<img src="../assets/posters/ru/gorilla.jpg?v=1" alt="Gorilla Five Signals" width="33%">
+<img src="../assets/covers/gorilla.jpg?v=2" alt="Gorilla Five Signals" width="65%">
+</p>
 
 `Astro 7` `TypeScript` `GSAP` `Playwright` `Vitest` · **Публичный концепт · в развитии / Public concept · evolving**
 

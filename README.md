@@ -1,234 +1,411 @@
-<img src="assets/banner-showcase.jpg?v=3" alt="Selected Work — Samandar Mansurkhodjaev" width="100%">
+<img src="assets/ui/banner-showcase-en.jpg?v=1" alt="Projects — Samandar Mansurkhodjaev" width="100%">
 
-<p align="right"><small><a href="README.ru.md">Русский</a> · <b>English</b></small></p>
+<a name="top-of-page"></a>
 
-Products, platforms and websites I have conceived, designed and built. Click a cover to open the project. Private code stays closed; the interface, the architecture and my role are described in each case.
+<p align="right"><a href="README.ru.md">Русский</a> · <b>English</b></p>
 
-<p align="center"><a href="#featured">Featured</a> · <a href="#products--platforms">Products</a> · <a href="#ai--automation">AI & automation</a> · <a href="#websites--frontend">Websites</a> · <a href="#more-projects">More</a> · <a href="https://github.com/SamandarMansurkhodjaev2713">Profile</a></p>
+My products, bots, websites and apps in one place. **The poster colour tells you the type of project**, and the line at the top shows its stage. Click a tile to jump to a section, or a poster to open the project.
 
-## Featured
+<p align="center">
+<a href="#products"><img src="assets/ui/tile-product-en.jpg?v=1" alt="Products" width="19%"></a>
+<a href="#bots"><img src="assets/ui/tile-bot-en.jpg?v=1" alt="Bots" width="19%"></a>
+<a href="#ai"><img src="assets/ui/tile-ai-en.jpg?v=1" alt="AI" width="19%"></a>
+<a href="#websites"><img src="assets/ui/tile-site-en.jpg?v=1" alt="Websites" width="19%"></a>
+<a href="#apps"><img src="assets/ui/tile-app-en.jpg?v=1" alt="Apps" width="19%"></a>
+</p>
+
+<a name="top"></a>
+
+<p><img src="assets/ui/section-top-en.jpg?v=1" alt="The strongest" width="100%"></p>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="cards/dentforma.md"><img src="assets/covers/smilemax.jpg?v=2" alt="SmileMax · DentForma" width="100%"></a>
-<p>Browser-based 3D tooth-shape review: the lab, the doctor and the patient work on one model.</p>
-<small><b>Private · beta</b> · <a href="cards/dentforma.md">Case</a></small>
+<td width="42%" valign="top">
+<a href="cards/button-erp.md"><img src="assets/posters/en/button-erp.jpg?v=1" alt="Button ERP" width="100%"></a>
 </td>
-<td width="50%" valign="top">
-<a href="cards/button-erp.md"><img src="assets/covers/button-erp.jpg?v=2" alt="Button ERP" width="100%"></a>
-<p>Button agency’s internal system: tasks, content, CRM, projects, people and finance. 154 screens, light and dark.</p>
-<small><b>Private · in use</b> · <a href="cards/button-erp.md">Case</a></small>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://softlylove.uz"><img src="assets/covers/softly.jpg?v=2" alt="Softly" width="100%"></a>
-<p>An app for couples: shared rituals, conversations and a private space for two.</p>
-<small><b>Live</b> · <a href="https://softlylove.uz">Website</a> · <a href="cards/coupleos.md">Case</a></small>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/tayvero"><img src="assets/covers/tayvero.jpg?v=2" alt="Tayvero" width="100%"></a>
-<p>Open-source CRM and Business OS foundation: contacts, deals and accountable AI workflows.</p>
-<small><b>Open source</b> · <a href="https://github.com/SamandarMansurkhodjaev2713/tayvero">Code</a></small>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://baburism-art-space.majorquail512.chatgpt.site/ru"><img src="assets/covers/baburism.jpg?v=2" alt="Baburism" width="100%"></a>
-<p>Website and CMS for artist Babur Ismailov’s space: detail-level artwork viewer, catalogue, RU/UZ/EN.</p>
-<small><b>Live</b> · <a href="https://baburism-art-space.majorquail512.chatgpt.site/ru">Website</a> · <a href="cards/baburism.md">Case</a></small>
-</td>
-<td width="50%" valign="top">
-<a href="cards/superlofi-cam.md"><img src="assets/covers/superlofi.jpg?v=2" alt="Super LoFi Cam" width="100%"></a>
-<p>A native camera with character: 220 virtual cameras, Pro mode, scopes and an honest editor.</p>
-<small><b>In development</b> · <a href="cards/superlofi-cam.md">Case</a></small>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="cards/dentorvi.md"><img src="assets/covers/dentorvi.jpg?v=2" alt="DENTORVI Studio" width="100%"></a>
-<p>The next generation of SmileMax: review rounds, comments, tasks and patient presentations.</p>
-<small><b>Private · preview</b> · <a href="cards/dentorvi.md">Case</a></small>
-</td>
-<td width="50%" valign="top">
-<a href="cards/meetingflow.md"><img src="assets/covers/meetingflow.jpg?v=2" alt="MeetingFlow" width="100%"></a>
-<p>Meetings end to end: booking in Telegram, Google Meet, transcript, report in Drive and a summary back in chat.</p>
-<small><b>Production</b> · <a href="cards/meetingflow.md">Case</a></small>
+<td width="58%" valign="top">
+<h3>Button ERP</h3>
+<p>The internal system of a marketing agency. One place the team works in every day, instead of a dozen spreadsheets and chats.</p>
+<ul>
+<li><b>Work:</b> tasks, content production, calendar</li>
+<li><b>Clients:</b> a nine-stage pipeline, monthly goals, Meta ads</li>
+<li><b>People and money:</b> attendance, payroll, profit and cash flow</li>
+</ul>
+<p>154 screens, light and dark themes, role-based access.</p>
+<p><b>Stack:</b> Next.js · TypeScript · PostgreSQL · Drizzle</p>
+<p><a href="cards/button-erp.md">Details</a></p>
 </td>
 </tr>
 </table>
 
-## Products & platforms
-
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="cards/therio.md"><img src="assets/covers/therio.jpg?v=2" alt="Therio" width="100%"></a>
-<p>A self-discovery platform: journal, questionnaires and plans with history. Closed pilot.</p>
-<small><b>Private · pilot</b> · <a href="cards/therio.md">Case</a></small>
+<td width="42%" valign="top">
+<a href="cards/dentforma.md"><img src="assets/posters/en/smilemax.jpg?v=1" alt="SmileMax" width="100%"></a>
 </td>
-<td width="50%" valign="top">
-<a href="cards/wedding-invitations-uz.md"><img src="assets/covers/wedding.jpg?v=2" alt="Wedding Invitations" width="100%"></a>
-<p>Wedding invitation sites: 10 art directions, an editor, private links and RSVP in three languages.</p>
-<small><b>Private</b> · <a href="cards/wedding-invitations-uz.md">Case</a></small>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="cards/ttyl-platform.md"><img src="assets/covers/ttyl.jpg?v=2" alt="TTYL Platform" width="100%"></a>
-<p>An on-prem team platform: projects, chat, files, search, roles, audit and realtime.</p>
-<small><b>Private</b> · <a href="cards/ttyl-platform.md">Case</a></small>
-</td>
-<td width="50%" valign="top">
-<a href="cards/carsuperapp.md"><img src="assets/covers/carsuperapp.jpg?v=2" alt="CarSuperApp" width="100%"></a>
-<p>A PWA for Uzbek auto-service workshops: bookings, work orders and tenant isolation.</p>
-<small><b>Private</b> · <a href="cards/carsuperapp.md">Case</a></small>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="cards/klawis.md"><img src="assets/covers/klawis.jpg?v=2" alt="Klawis" width="100%"></a>
-<p>Legal AI: question routing, source retrieval and answers with citations.</p>
-<small><b>Private</b> · <a href="cards/klawis.md">Case</a></small>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo"><img src="assets/covers/dostupnoe-pravo.jpg?v=2" alt="Доступное Право" width="100%"></a>
-<p>A legal-practice CRM: clients, cases, statuses, RLS and 192 automated checks.</p>
-<small><b>Open source</b> · <a href="https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo">Code</a> · <a href="cards/dostupnoe-pravo.md">Case</a></small>
+<td width="58%" valign="top">
+<h3>SmileMax</h3>
+<p>The lab, the doctor and the patient agree on tooth shape using one 3D model in the browser, before the work starts.</p>
+<ul>
+<li><b>3D edits:</b> the doctor reshapes the model instead of describing it</li>
+<li><b>Versions:</b> every variant is saved and never overwritten</li>
+<li><b>Three roles:</b> technician, doctor and patient each have their own rights</li>
+</ul>
+<p>55 browser scenarios and 51 unit tests. Not CAD and not medical software.</p>
+<p><b>Stack:</b> React · Three.js · NestJS · PostgreSQL · S3</p>
+<p><a href="cards/dentforma.md">Details</a></p>
 </td>
 </tr>
 </table>
 
-## AI & automation
-
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="cards/button-hr.md"><img src="assets/covers/button-hr.jpg?v=2" alt="Button HR" width="100%"></a>
-<p>Hiring inside Telegram: a candidate bot, a staff bot and an adaptive interview.</p>
-<small><b>In development</b> · <a href="cards/button-hr.md">Case</a></small>
+<td width="42%" valign="top">
+<a href="cards/meetingflow.md"><img src="assets/posters/en/meetingflow.jpg?v=1" alt="MeetingFlow" width="100%"></a>
 </td>
-<td width="50%" valign="top">
-<a href="cards/telegram-google-sheets-task-bot.md"><img src="assets/covers/sheets-bot.jpg?v=2" alt="Task Bot × Sheets" width="100%"></a>
-<p>Telegram tasks on Google Sheets: atomic writes, AI confirmation, audit and 126 tests.</p>
-<small><b>Private</b> · <a href="cards/telegram-google-sheets-task-bot.md">Case</a></small>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai"><img src="assets/covers/growthops.jpg?v=2" alt="GrowthOps AI" width="100%"></a>
-<p>AI automation catalogue for SMB: money and irreversible actions follow strict rules.</p>
-<small><b>Open catalogue</b> · <a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai">Code</a> · <a href="cards/growthops-ai.md">Case</a></small>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/SamandarMansurkhodjaev2713/ChAT-app"><img src="assets/covers/chat-app.jpg?v=2" alt="ChAT" width="100%"></a>
-<p>An offline-first messenger: durable outbox, realtime, OTP sign-in and tested security rules.</p>
-<small><b>Open source</b> · <a href="https://github.com/SamandarMansurkhodjaev2713/ChAT-app">Code</a> · <a href="cards/chat-app.md">Case</a></small>
+<td width="58%" valign="top">
+<h3>MeetingFlow</h3>
+<p>A meeting is booked in Telegram and the rest happens by itself: link, recording, transcript and a report in the team chat.</p>
+<ul>
+<li><b>Before:</b> a calendar event and a Google Meet link</li>
+<li><b>After:</b> a Russian or Uzbek transcript, saved to Google Drive</li>
+<li><b>Reliability:</b> no recording is processed or paid for twice</li>
+</ul>
+<p>Running for a client, with a daily self-check.</p>
+<p><b>Stack:</b> Google Apps Script · Cloudflare Workers · ElevenLabs</p>
+<p><a href="cards/meetingflow.md">Details</a></p>
 </td>
 </tr>
 </table>
 
-## Websites & frontend
-
-Every site below is live in the browser.
-
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/darcha/"><img src="assets/covers/darcha.jpg?v=2" alt="Darcha" width="100%"></a>
-<small>Cafe website in the ICHKARI space, three languages<br><a href="https://samandarmansurkhodjaev2713.github.io/darcha/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/darcha">Code</a></small>
+<td width="42%" valign="top">
+<a href="https://softlylove.uz"><img src="assets/posters/en/softly.jpg?v=1" alt="Softly" width="100%"></a>
 </td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/"><img src="assets/covers/groundzero.jpg?v=2" alt="GroundZero" width="100%"></a>
-<small>Team office rental with Telegram leads<br><a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/ground-zero-teams">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/"><img src="assets/covers/byro.jpg?v=2" alt="BYRO" width="100%"></a>
-<small>Events and scenography studio portfolio<br><a href="https://samandarmansurkhodjaev2713.github.io/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/SamandarMansurkhodjaev2713.github.io">Code</a></small>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/button-agency/"><img src="assets/covers/button-agency.jpg?v=2" alt="Button Agency" width="100%"></a>
-<small>Marketing agency website<br><a href="https://samandarmansurkhodjaev2713.github.io/button-agency/">Website</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/"><img src="assets/covers/tayyor-obed.jpg?v=2" alt="Tayyor Obed" width="100%"></a>
-<small>Corporate lunch landing with Telegram leads<br><a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/tayyor-obed">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://izzatullo.uz/"><img src="assets/covers/izatullo.jpg?v=2" alt="Izzatullo Kamoli" width="100%"></a>
-<small>B2B supplier website, RU/UZ/EN<br><a href="https://izzatullo.uz/">Website</a> · <a href="cards/izatulo-bel-alma.md">Case</a></small>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/helion/"><img src="assets/covers/helion.jpg?v=2" alt="Helion" width="100%"></a>
-<small>Cinematic space-tourism site<br><a href="https://samandarmansurkhodjaev2713.github.io/helion/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/helion">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/stones/"><img src="assets/covers/stones.jpg?v=2" alt="Stones" width="100%"></a>
-<small>A journey into geological time<br><a href="https://samandarmansurkhodjaev2713.github.io/stones/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/stones">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/"><img src="assets/covers/3d-landing.jpg?v=2" alt="3D Landing" width="100%"></a>
-<small>Three.js landing with scroll motion<br><a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/3d-landing">Code</a></small>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/"><img src="assets/covers/gorilla.jpg?v=2" alt="Gorilla Five Signals" width="100%"></a>
-<small>Independent brand concept<br><a href="https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/"><img src="assets/covers/echelon.jpg?v=2" alt="Echelon Desktop" width="100%"></a>
-<small>Product presentation, RU/UZ/EN<br><a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/echelon-site-main">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/"><img src="assets/covers/vamos.jpg?v=2" alt="¡Vamos! Spanish" width="100%"></a>
-<small>Spanish for Russian speakers<br><a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/vamos-spanish">Code</a></small>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/academic-english/"><img src="assets/covers/academic-english.jpg?v=2" alt="Academic English" width="100%"></a>
-<small>30-day English course<br><a href="https://samandarmansurkhodjaev2713.github.io/academic-english/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/academic-english">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/"><img src="assets/covers/itpu-quiz.jpg?v=2" alt="ITPU AI Quiz" width="100%"></a>
-<small>Interactive AI quiz<br><a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/itpu-ai-quiz">Code</a></small>
-</td>
-<td width="33%" valign="top">
-<a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/"><img src="assets/covers/sentinel.jpg?v=2" alt="Sentinel Edge" width="100%"></a>
-<small>Monitoring: Arduino → Node.js → React<br><a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system">Code</a></small>
+<td width="58%" valign="top">
+<h3>Softly</h3>
+<p>My own product for couples: daily questions, small rituals, memories and a space no third person can see.</p>
+<ul>
+<li><b>Every day:</b> a question and a ritual for two</li>
+<li><b>Memories:</b> shared moments in one place</li>
+<li><b>Privacy:</b> one couple’s data is closed to every other</li>
+</ul>
+<p>Live at softlylove.uz, installs on a phone like an app.</p>
+<p><b>Stack:</b> Next.js · Supabase · PostgreSQL · PWA</p>
+<p><a href="https://softlylove.uz">Website</a> · <a href="cards/coupleos.md">Details</a></p>
 </td>
 </tr>
 </table>
 
-## More projects
+<table>
+<tr>
+<td width="42%" valign="top">
+<a href="cards/superlofi-cam.md"><img src="assets/posters/en/superlofi.jpg?v=1" alt="Super LoFi Cam" width="100%"></a>
+</td>
+<td width="58%" valign="top">
+<h3>Super LoFi Cam</h3>
+<p>A camera with character for iOS and Android. Each shot is developed with the chosen camera’s recipe while the original stays untouched.</p>
+<ul>
+<li><b>220 cameras:</b> film, early digital, instant, black and white</li>
+<li><b>Manual mode:</b> ISO, shutter, focus, RAW, histogram</li>
+<li><b>Privacy:</b> no account, no analytics, no network</li>
+</ul>
+<p>Two fully native apps on a shared core.</p>
+<p><b>Stack:</b> Kotlin Multiplatform · SwiftUI · Metal · OpenGL ES</p>
+<p><a href="cards/superlofi-cam.md">Details</a></p>
+</td>
+</tr>
+</table>
 
-| Project | What it is |
+<table>
+<tr>
+<td width="42%" valign="top">
+<a href="https://baburism-art-space.majorquail512.chatgpt.site/ru"><img src="assets/posters/en/baburism.jpg?v=1" alt="Baburism" width="100%"></a>
+</td>
+<td width="58%" valign="top">
+<h3>Baburism</h3>
+<p>The website of artist Babur Ismailov. Zoom in to a single brushstroke and read notes on the details.</p>
+<ul>
+<li><b>Viewing:</b> up to 300% zoom with stories about fragments</li>
+<li><b>Catalogue:</b> search, filters and favourites without sign-up</li>
+<li><b>Editing:</b> works, articles and translations live in a custom CMS</li>
+</ul>
+<p>Russian, Uzbek and English.</p>
+<p><b>Stack:</b> React · Cloudflare Workers · D1 · R2</p>
+<p><a href="https://baburism-art-space.majorquail512.chatgpt.site/ru">Website</a> · <a href="cards/baburism.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/baburism-site">Code</a></p>
+</td>
+</tr>
+</table>
+
+<a name="products"></a>
+
+<p><img src="assets/ui/section-product-en.jpg?v=1" alt="Products" width="100%"></p>
+
+Also in this section, covered above: <a href="cards/button-erp.md">Button ERP</a>, <a href="cards/dentforma.md">SmileMax</a>, <a href="https://softlylove.uz">Softly</a>.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/SamandarMansurkhodjaev2713/tayvero"><img src="assets/posters/en/tayvero.jpg?v=1" alt="Tayvero" width="100%"></a>
+<p><b>Tayvero</b><br>An open-source CRM: contacts, deals, tasks and AI workflows with approvals and an audit log.</p>
+<p><a href="https://github.com/SamandarMansurkhodjaev2713/tayvero">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/therio.md"><img src="assets/posters/en/therio.jpg?v=1" alt="Therio" width="100%"></a>
+<p><b>Therio</b><br>A self-discovery platform: a private journal, questionnaires and plans with history. Invite-only pilot.</p>
+<p><a href="cards/therio.md">Details</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/wedding-invitations-uz.md"><img src="assets/posters/en/wedding.jpg?v=1" alt="Wedding Invitations" width="100%"></a>
+<p><b>Wedding Invitations</b><br>A wedding website builder: ten styles, a shared editor for the couple, a private link and guest replies.</p>
+<p><a href="cards/wedding-invitations-uz.md">Details</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="cards/ttyl-platform.md"><img src="assets/posters/en/ttyl.jpg?v=1" alt="TTYL Platform" width="100%"></a>
+<p><b>TTYL Platform</b><br>Projects, chats, files and search on the company’s own servers. Roles, audit log and real-time updates.</p>
+<p><a href="cards/ttyl-platform.md">Details</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/carsuperapp.md"><img src="assets/posters/en/carsuperapp.jpg?v=1" alt="CarSuperApp" width="100%"></a>
+<p><b>CarSuperApp</b><br>An app for car services: clients, work orders, schedule, payments and branches. Each business’s data is isolated.</p>
+<p><a href="cards/carsuperapp.md">Details</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/dostupnoe-pravo.md"><img src="assets/posters/en/pravo.jpg?v=1" alt="Dostupnoe Pravo" width="100%"></a>
+<p><b>Dostupnoe Pravo</b><br>A CRM for lawyers: clients, case progress and the next step on one screen. 192 automated checks.</p>
+<p><a href="cards/dostupnoe-pravo.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/dostupnoe-pravo">Code</a></p>
+</td>
+</tr>
+</table>
+
+| More | What it is |
 | --- | --- |
-| [Birthday Agent](cards/birthday-agent.md) | Corporate birthday workflow: Excel import, PostgreSQL, audit log and 761 tests |
-| [Vacation Agent](cards/vacation-agent.md) | Vacations in Telegram: roles, Excel diff, documents and audit |
-| [B24 Agent](cards/b24agent.md) | Traceable, scheduled Bitrix24 sales analytics |
-| [AI Support · Booking · LeadHunter](cards/p03-support.md) | Three focused AI products with strict guardrails |
-| [Platform Core](cards/platform-core.md) | Shared foundation for AI products: contracts, workflows, quality gates |
-| [Task-manager](https://github.com/SamandarMansurkhodjaev2713/Task-manager) | Rust Telegram task bot: clean architecture, reminders, Docker |
-| [Marketbot](cards/marketbot.md) | Commerce platform: subscriptions, RabbitMQ events, admin web |
-| [AI Classroom](cards/ai-classroom.md) | Classroom analytics with private AI workers and human review |
-| [Forge Learning OS](cards/forge-learning-os.md) | Project-first learning with skill evidence and portfolio cases |
-| [med-exe](cards/med-exe.md) | Offline Windows app: risk calculation in Rust and Tauri |
-| [BioFlux Observer](cards/bioflux-observer.md) | Biogas plant telemetry: alarms and data quality |
-| [CardioGuard](cards/cardioguard.md) | Cardiovascular risk assessment: [demo](https://samandarmansurkhodjaev2713.github.io/cardioguard/) and a PDF report |
-| [ITPU VR](https://github.com/SamandarMansurkhodjaev2713/ITPU_3D_Meta_VR_Game) | Meta Quest 3 VR experience for a university showcase |
-| [Дело](cards/delo.md) | A small CRM: isolated workspaces and kanban |
-| [LaplaceFX](cards/laplacefx.md) | Trading strategy research: backtests and risk management |
-| [Lazy Coding](cards/lazy-coding.md) | Hand-gesture computer control with OpenCV and MediaPipe |
+| [DENTORVI Studio](cards/dentorvi.md) | The next generation of SmileMax: review rounds, comments and patient presentations |
+| [Forge Learning OS](cards/forge-learning-os.md) | Learning through projects: progress is measured by what you build, not what you watch |
+| [Delo](cards/delo.md) | A small CRM for a lawyer with a table and a kanban board |
+| [med-exe](cards/med-exe.md) | An offline desktop app for medical calculations, built with Rust and Tauri |
+
+<p align="right"><a href="#top-of-page">Back to top ↑</a></p>
+
+<a name="bots"></a>
+
+<p><img src="assets/ui/section-bot-en.jpg?v=1" alt="Bots" width="100%"></p>
+
+Also in this section, covered above: <a href="cards/meetingflow.md">MeetingFlow</a>.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="cards/button-hr.md"><img src="assets/posters/en/button-hr.jpg?v=1" alt="Button HR" width="100%"></a>
+<p><b>Button HR</b><br>Two hiring bots: candidates are interviewed in Telegram, and the team runs vacancies and profiles there too.</p>
+<p><a href="cards/button-hr.md">Details</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/telegram-google-sheets-task-bot.md"><img src="assets/posters/en/sheets-bot.jpg?v=1" alt="Task Bot × Sheets" width="100%"></a>
+<p><b>Task Bot × Sheets</b><br>Create tasks by voice or text and keep them in an ordinary Google Sheet. Reminders and weekly reports. 126 tests.</p>
+<p><a href="cards/telegram-google-sheets-task-bot.md">Details</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/birthday-agent.md"><img src="assets/posters/en/birthday.jpg?v=1" alt="Birthday Agent" width="100%"></a>
+<p><b>Birthday Agent</b><br>Keeps the staff list and posts birthday greetings by itself. Excel import, no duplicates, 761 tests.</p>
+<p><a href="cards/birthday-agent.md">Details</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="cards/vacation-agent.md"><img src="assets/posters/en/vacation.jpg?v=1" alt="Vacation Agent" width="100%"></a>
+<p><b>Vacation Agent</b><br>Leave planning in Telegram: roles, Excel reconciliation, order drafts and reminders.</p>
+<p><a href="cards/vacation-agent.md">Details</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/task-manage-bot.md"><img src="assets/posters/en/taskmgr.jpg?v=1" alt="Task-manager" width="100%"></a>
+<p><b>Task-manager</b><br>A Rust bot that turns messages and voice notes into tasks with deadlines, owners and statuses.</p>
+<p><a href="cards/task-manage-bot.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/Task-manager">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/b24agent.md"><img src="assets/posters/en/b24.jpg?v=1" alt="B24 Agent" width="100%"></a>
+<p><b>B24 Agent</b><br>Weekly and monthly sales reports from Bitrix24. Every figure shows where it came from.</p>
+<p><a href="cards/b24agent.md">Details</a></p>
+</td>
+</tr>
+</table>
+
+| More | What it is |
+| --- | --- |
+| [Marketbot](cards/marketbot.md) | Collects shop offers and delivers them to subscribers in Telegram |
+| [LaplaceFX](cards/laplacefx.md) | Research into trading strategies on a demo account |
+
+<p align="right"><a href="#top-of-page">Back to top ↑</a></p>
+
+<a name="ai"></a>
+
+<p><img src="assets/ui/section-ai-en.jpg?v=1" alt="AI" width="100%"></p>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="cards/klawis.md"><img src="assets/posters/en/klawis.jpg?v=1" alt="Klawis" width="100%"></a>
+<p><b>Klawis</b><br>An assistant for Uzbek law: finds the relevant provisions and answers with links to the sources.</p>
+<p><a href="cards/klawis.md">Details</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/growthops-ai.md"><img src="assets/posters/en/growthops.jpg?v=1" alt="GrowthOps AI" width="100%"></a>
+<p><b>GrowthOps AI</b><br>A catalogue of automations for small business: support, booking, lead search, reports. 31 of 50 are ready.</p>
+<p><a href="cards/growthops-ai.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/growthops-ai">Catalogue</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/smartwash.md"><img src="assets/posters/en/smartwash.jpg?v=1" alt="SmartWash" width="100%"></a>
+<p><b>SmartWash</b><br>Video analytics for a car wash: turns camera observations into visits and shows bay load. Test bench.</p>
+<p><a href="cards/smartwash.md">Details</a></p>
+</td>
+</tr>
+</table>
+
+| More | What it is |
+| --- | --- |
+| [AI Support](cards/p03-support.md) | Support that answers from a knowledge base and calls a human when unsure |
+| [AI Booking](cards/p04-booking.md) | Client booking with no invented slots or double bookings |
+| [LeadHunter](cards/p06-leadhunter.md) | Finds suitable leads in chosen sources |
+| [Platform Core](cards/platform-core.md) | A shared core for AI products: model gateway, channels and quality checks |
+| [AI Classroom](cards/ai-classroom.md) | Classroom analytics where every conclusion can be checked |
+
+<p align="right"><a href="#top-of-page">Back to top ↑</a></p>
+
+<a name="websites"></a>
+
+<p><img src="assets/ui/section-site-en.jpg?v=1" alt="Websites" width="100%"></p>
+
+Also in this section, covered above: <a href="https://baburism-art-space.majorquail512.chatgpt.site/ru">Baburism</a>.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/darcha/"><img src="assets/posters/en/darcha.jpg?v=1" alt="Darcha" width="100%"></a>
+<p><b>Darcha</b><br>Website of a cafe in the ICHKARI courtyard. Three languages, 51 pages.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/darcha/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/darcha">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/"><img src="assets/posters/en/byro.jpg?v=1" alt="BYRO" width="100%"></a>
+<p><b>BYRO</b><br>Portfolio of an events and scenography studio with cases and video.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/SamandarMansurkhodjaev2713.github.io">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/"><img src="assets/posters/en/groundzero.jpg?v=1" alt="GroundZero" width="100%"></a>
+<p><b>GroundZero</b><br>Offices and desks for teams. Russian and Uzbek.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/ground-zero-teams/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/ground-zero-teams">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/button-agency/"><img src="assets/posters/en/button-agency.jpg?v=1" alt="Button Agency" width="100%"></a>
+<p><b>Button Agency</b><br>Website of a marketing agency in Tashkent.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/button-agency/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/button-agency">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/"><img src="assets/posters/en/tayyor.jpg?v=1" alt="Tayyor Obed" width="100%"></a>
+<p><b>Tayyor Obed</b><br>Corporate lunches. Requests from the site arrive in Telegram.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/tayyor-obed">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="cards/izatulo-bel-alma.md"><img src="assets/posters/en/izzatullo.jpg?v=1" alt="Izzatullo Kamoli" width="100%"></a>
+<p><b>Izzatullo Kamoli</b><br>A B2B website of a coal supplier in three languages.</p>
+<p><a href="cards/izatulo-bel-alma.md">Details</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/helion/"><img src="assets/posters/en/helion.jpg?v=1" alt="Helion" width="100%"></a>
+<p><b>Helion</b><br>A cinematic concept about space tourism.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/helion/">Website</a> · <a href="cards/helion.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/helion">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/stones/"><img src="assets/posters/en/stones.jpg?v=1" alt="Stones" width="100%"></a>
+<p><b>Stones</b><br>A journey down through geological time.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/stones/">Website</a> · <a href="cards/stones.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/stones">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/"><img src="assets/posters/en/shackleton.jpg?v=1" alt="Shackleton" width="100%"></a>
+<p><b>Shackleton</b><br>A Three.js 3D landing page: the scene moves as you scroll.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/3d-landing/">Website</a> · <a href="cards/3d-landing.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/3d-landing">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/"><img src="assets/posters/en/gorilla.jpg?v=1" alt="Gorilla Five Signals" width="100%"></a>
+<p><b>Gorilla Five Signals</b><br>An independent energy drink concept, not commissioned by the brand.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/gorilla-five-signals-concept/">Website</a> · <a href="cards/gorilla-five-signals.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/gorilla-five-signals-concept">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/"><img src="assets/posters/en/echelon.jpg?v=1" alt="Echelon Desktop" width="100%"></a>
+<p><b>Echelon Desktop</b><br>A presentation of business software in three languages.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/echelon-site-main/">Website</a> · <a href="cards/echelon-desktop.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/echelon-site-main">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/"><img src="assets/posters/en/vamos.jpg?v=1" alt="¡Vamos! Spanish" width="100%"></a>
+<p><b>¡Vamos! Spanish</b><br>Spanish for beginners: dialogues, audio and practice.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/vamos-spanish/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/vamos-spanish">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/academic-english/"><img src="assets/posters/en/english.jpg?v=1" alt="Academic English" width="100%"></a>
+<p><b>Academic English</b><br>A 30-day English course that works offline.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/academic-english/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/academic-english">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/"><img src="assets/posters/en/quiz.jpg?v=1" alt="ITPU AI Quiz" width="100%"></a>
+<p><b>ITPU AI Quiz</b><br>An interactive AI knowledge quiz for ITPU university.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/itpu-ai-quiz/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/itpu-ai-quiz">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/"><img src="assets/posters/en/portfolio.jpg?v=1" alt="Samandar Portfolio" width="100%"></a>
+<p><b>Samandar Portfolio</b><br>My personal site in three languages.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/samandar-portfolio">Code</a></p>
+</td>
+</tr>
+</table>
+
+<p align="right"><a href="#top-of-page">Back to top ↑</a></p>
+
+<a name="apps"></a>
+
+<p><img src="assets/ui/section-app-en.jpg?v=1" alt="Apps" width="100%"></p>
+
+Also in this section, covered above: <a href="cards/superlofi-cam.md">Super LoFi Cam</a>.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="cards/chat-app.md"><img src="assets/posters/en/chat.jpg?v=1" alt="ChAT" width="100%"></a>
+<p><b>ChAT</b><br>A React Native messenger. Messages are never lost offline: they queue up and send later.</p>
+<p><a href="cards/chat-app.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/ChAT-app">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SamandarMansurkhodjaev2713/ITPU_3D_Meta_VR_Game"><img src="assets/posters/en/vr.jpg?v=1" alt="ITPU VR" width="100%"></a>
+<p><b>ITPU VR</b><br>A Meta Quest 3 experience: in 8–10 minutes the visitor fixes an interface and sees the world respond.</p>
+<p><a href="https://github.com/SamandarMansurkhodjaev2713/ITPU_3D_Meta_VR_Game">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/"><img src="assets/posters/en/sentinel.jpg?v=1" alt="Sentinel Edge" width="100%"></a>
+<p><b>Sentinel Edge</b><br>Environment monitoring: Arduino sensors, a Node.js bridge and a live React panel.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/sentinel-edge-smart-system/">Website</a> · <a href="cards/sentinel-edge.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/sentinel-edge-smart-system">Code</a></p>
+</td>
+</tr>
+</table>
+
+| More | What it is |
+| --- | --- |
+| [CardioGuard](cards/cardioguard.md) | A study prototype for tracking cardiovascular risk |
+| [BioFlux Observer](cards/bioflux-observer.md) | A monitoring panel for a biogas plant |
+| [Lazy Coding](cards/lazy-coding.md) | A mouse controlled by hand gestures on camera |
+
+<p align="right"><a href="#top-of-page">Back to top ↑</a></p>
 
 ---
 
-<small><b>Status labels.</b> <b>Live</b> — publicly available. <b>Production</b> — running for a client. <b>Private</b> — a real system with closed code. <b>Beta / preview / pilot</b> — running on staging or for a limited group. <b>In development</b> — active work, not released yet.</small>
+**What the stages mean.** “Live” is open to everyone. “In production” and “in daily use” mean a client or a team relies on it. “Beta”, “pilot” and “test bench” are being tried by a limited group. “Private” means the code is closed, but the project is described in its card.
 
-<p align="center">Get in touch: <a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/">Portfolio</a> · <a href="https://t.me/KillAllOfThem13">Telegram</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA portfolio</a></p>
+<p align="center"><a href="https://t.me/KillAllOfThem13"><b>Message me on Telegram</b></a> · <a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/">Portfolio</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA portfolio</a> · <a href="https://github.com/SamandarMansurkhodjaev2713">Profile</a></p>

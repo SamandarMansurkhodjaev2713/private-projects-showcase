@@ -1,6 +1,9 @@
 # Доступное Право
 
-<img src="../assets/covers/dostupnoe-pravo.jpg?v=2" alt="Доступное Право" width="100%">
+<p>
+<img src="../assets/posters/ru/pravo.jpg?v=1" alt="Доступное Право" width="33%">
+<img src="../assets/covers/dostupnoe-pravo.jpg?v=2" alt="Доступное Право" width="65%">
+</p>
 
 `Next.js 16 · React 19 · TypeScript · Supabase · PostgreSQL` · **Open source / Open source**
 

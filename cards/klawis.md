@@ -1,6 +1,9 @@
 # Klawis
 
-<img src="../assets/covers/klawis.jpg?v=2" alt="Klawis" width="100%">
+<p>
+<img src="../assets/posters/ru/klawis.jpg?v=1" alt="Klawis" width="33%">
+<img src="../assets/covers/klawis.jpg?v=2" alt="Klawis" width="65%">
+</p>
 
 `FastAPI · Next.js · Supabase · PostgreSQL · pgvector · RAG` · **Приватный / Private**
 

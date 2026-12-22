@@ -1,6 +1,9 @@
 # ChAT
 
-<img src="../assets/covers/chat-app.jpg?v=2" alt="ChAT" width="100%">
+<p>
+<img src="../assets/posters/ru/chat.jpg?v=1" alt="ChAT" width="33%">
+<img src="../assets/covers/chat-app.jpg?v=2" alt="ChAT" width="65%">
+</p>
 
 `React Native · Expo · Firebase · SQLite · Zod` · **Open source · учебный проект / Open source · study project**
 

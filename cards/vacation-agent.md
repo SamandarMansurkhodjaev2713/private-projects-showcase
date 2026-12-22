@@ -1,5 +1,7 @@
 # Vacation Agent
 
+<img src="../assets/posters/ru/vacation.jpg?v=1" alt="Vacation Agent" width="40%">
+
 `Python` `PostgreSQL` `Docker` `Telegram` · **Приватный · в эксплуатации / Private · in operation**
 
 ## Русский

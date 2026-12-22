@@ -1,6 +1,9 @@
 # Baburism
 
-<img src="../assets/covers/baburism.jpg?v=2" alt="Baburism" width="100%">
+<p>
+<img src="../assets/posters/ru/baburism.jpg?v=1" alt="Baburism" width="33%">
+<img src="../assets/covers/baburism.jpg?v=2" alt="Baburism" width="65%">
+</p>
 
 `React` `TypeScript` `Cloudflare Workers` `D1` `R2` · RU / UZ / EN · **Live**
 

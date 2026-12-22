@@ -15,7 +15,7 @@
 
 **Качество.** Playwright проверяет языки, форму, мобильное меню, изображения и отсутствие горизонтальной прокрутки на телефоне.
 
-[Открыть сайт](https://izzatullo.uz/) · [Код](https://github.com/SamandarMansurkhodjaev2713/izatullo-komir-)
+[Открыть сайт](https://izzatullo.uz/)
 
 ## English
 
@@ -25,7 +25,7 @@
 
 **Quality.** Playwright checks languages, the form, the mobile menu, images and that there is no horizontal scroll on mobile.
 
-[Open the site](https://izzatullo.uz/) · [Code](https://github.com/SamandarMansurkhodjaev2713/izatullo-komir-)
+[Open the site](https://izzatullo.uz/)
 
 ---
 

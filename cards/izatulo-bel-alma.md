@@ -1,11 +1,11 @@
 # Izzatullo Kamoli · BEL ALMA
 
 <p>
-<img src="../assets/posters/ru/izzatullo.jpg?v=1" alt="Izzatullo Kamoli" width="33%">
+<img src="../assets/posters/ru/izzatullo.jpg?v=2" alt="Izzatullo Kamoli" width="33%">
 <img src="../assets/covers/izatullo.jpg?v=2" alt="Izzatullo Kamoli · BEL ALMA" width="65%">
 </p>
 
-`HTML · CSS · JavaScript · Playwright` · **Live / Live**
+`HTML · CSS · JavaScript · Playwright` · **Работает / Live**
 
 ## Русский
 
@@ -15,7 +15,7 @@
 
 **Качество.** Playwright проверяет языки, форму, мобильное меню, изображения и отсутствие горизонтальной прокрутки на телефоне.
 
-[Открыть сайт](https://izzatullo.uz/)
+[Открыть сайт](https://samandarmansurkhodjaev2713.github.io/izzatullo/)
 
 ## English
 
@@ -25,7 +25,7 @@
 
 **Quality.** Playwright checks languages, the form, the mobile menu, images and that there is no horizontal scroll on mobile.
 
-[Open the site](https://izzatullo.uz/)
+[Open the site](https://samandarmansurkhodjaev2713.github.io/izzatullo/)
 
 ---
 

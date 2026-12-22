@@ -310,9 +310,9 @@
 <p><a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/">Сайт</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/tayyor-obed">Код</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="cards/izatulo-bel-alma.md"><img src="assets/posters/ru/izzatullo.jpg?v=1" alt="Izzatullo Kamoli" width="100%"></a>
+<a href="https://samandarmansurkhodjaev2713.github.io/izzatullo/"><img src="assets/posters/ru/izzatullo.jpg?v=2" alt="Izzatullo Kamoli" width="100%"></a>
 <p><b>Izzatullo Kamoli</b><br>B2B-сайт поставщика угля на трёх языках.</p>
-<p><a href="cards/izatulo-bel-alma.md">Подробнее</a></p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/izzatullo/">Сайт</a> · <a href="cards/izatulo-bel-alma.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/izzatullo">Код</a></p>
 </td>
 </tr>
 <tr>

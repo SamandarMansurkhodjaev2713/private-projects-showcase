@@ -310,9 +310,9 @@ Also in this section, covered above: <a href="https://baburism-art-space.majorqu
 <p><a href="https://samandarmansurkhodjaev2713.github.io/tayyor-obed/">Website</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/tayyor-obed">Code</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="cards/izatulo-bel-alma.md"><img src="assets/posters/en/izzatullo.jpg?v=1" alt="Izzatullo Kamoli" width="100%"></a>
+<a href="https://samandarmansurkhodjaev2713.github.io/izzatullo/"><img src="assets/posters/en/izzatullo.jpg?v=2" alt="Izzatullo Kamoli" width="100%"></a>
 <p><b>Izzatullo Kamoli</b><br>A B2B website of a coal supplier in three languages.</p>
-<p><a href="cards/izatulo-bel-alma.md">Details</a></p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/izzatullo/">Website</a> · <a href="cards/izatulo-bel-alma.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/izzatullo">Code</a></p>
 </td>
 </tr>
 <tr>

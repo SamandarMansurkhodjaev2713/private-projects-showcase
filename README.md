@@ -10,7 +10,7 @@ My products, bots, websites and apps in one place. **The poster colour tells you
 <a href="#products"><img src="assets/ui/tile-product-en.jpg?v=1" alt="Products" width="19%"></a>
 <a href="#bots"><img src="assets/ui/tile-bot-en.jpg?v=1" alt="Bots" width="19%"></a>
 <a href="#ai"><img src="assets/ui/tile-ai-en.jpg?v=1" alt="AI" width="19%"></a>
-<a href="#websites"><img src="assets/ui/tile-site-en.jpg?v=1" alt="Websites" width="19%"></a>
+<a href="#websites"><img src="assets/ui/tile-site-en.jpg?v=2" alt="Websites" width="19%"></a>
 <a href="#apps"><img src="assets/ui/tile-app-en.jpg?v=1" alt="Apps" width="19%"></a>
 </p>
 
@@ -280,6 +280,68 @@ Also in this section, covered above: <a href="cards/meetingflow.md">MeetingFlow<
 
 Also in this section, covered above: <a href="https://baburism-art-space.majorquail512.chatgpt.site/ru">Baburism</a>.
 
+<a name="concepts"></a>
+
+### New: nine sites you can play with
+
+Light, cloth, paper and sound are computed right in the browser, in English and Russian. The companies, prices and dates are invented: these are my own concepts, not client work.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/slide-night/"><img src="assets/posters/en/slide-night.jpg?v=1" alt="Slide Night" width="100%"></a>
+<p><b>Slide Night</b><br>An evening by an old projector: slides click over, each picture lights the room, and you can put in a photo of your own.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/slide-night/">Website</a> · <a href="cards/slide-night.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/slide-night">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/post-no-bills/"><img src="assets/posters/en/post-no-bills.jpg?v=1" alt="Post No Bills" width="100%"></a>
+<p><b>Post No Bills</b><br>A wall of festival posters. Pull a corner and the paper tears after your hand, with earlier years underneath.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/post-no-bills/">Website</a> · <a href="cards/post-no-bills.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/post-no-bills">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/couchette/"><img src="assets/posters/en/couchette.jpg?v=1" alt="Couchette" width="100%"></a>
+<p><b>Couchette</b><br>A night on a train from Zürich to Trieste. Wipe the steamed window and switch on the reading lamp.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/couchette/">Website</a> · <a href="cards/couchette.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/couchette">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/detune/"><img src="assets/posters/en/detune.jpg?v=1" alt="DETUNE" width="100%"></a>
+<p><b>DETUNE</b><br>A synthesizer you can play right on the page: every knob turns and every key presses.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/detune/">Website</a> · <a href="cards/detune.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/detune">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/dormant/"><img src="assets/posters/en/dormant.jpg?v=1" alt="Dormant" width="100%"></a>
+<p><b>Dormant</b><br>A seed bank. Warm a seed with your hand and it grows on a herbarium sheet. Twelve plants.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/dormant/">Website</a> · <a href="cards/dormant.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/dormant">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/cone-10/"><img src="assets/posters/en/cone-10.jpg?v=1" alt="Cone 10" width="100%"></a>
+<p><b>Cone 10</b><br>A pottery workshop: pull a pot on the wheel, send it to the kiln and see what the fire does.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/cone-10/">Website</a> · <a href="cards/cone-10.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/cone-10">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/64k/"><img src="assets/posters/en/64k.jpg?v=1" alt="64K" width="100%"></a>
+<p><b>64K</b><br>A single page of at most 64 KB builds a city from its own bytes. Your name becomes a house in it.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/64k/">Website</a> · <a href="cards/64k.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/64k">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/reticle/"><img src="assets/posters/en/reticle.jpg?v=1" alt="Reticle" width="100%"></a>
+<p><b>Reticle</b><br>One continuous zoom: a silicon wafer, a chip, a waveguide and the lattice of atoms.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/reticle/">Website</a> · <a href="cards/reticle.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/reticle">Code</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/slow-fade/"><img src="assets/posters/en/slow-fade.jpg?v=1" alt="Slow Fade" width="100%"></a>
+<p><b>Slow Fade</b><br>A denim shop: rub the cloth and the dye comes off, and the mark is still there on your next visit.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/slow-fade/">Website</a> · <a href="cards/slow-fade.md">Details</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/slow-fade">Code</a></p>
+</td>
+</tr>
+</table>
+
+### Business, learning and portfolio sites
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -406,6 +468,6 @@ Also in this section, covered above: <a href="cards/superlofi-cam.md">Super LoFi
 
 ---
 
-**What the stages mean.** “Live” is open to everyone. “In production” and “in daily use” mean a client or a team relies on it. “Beta”, “pilot” and “test bench” are being tried by a limited group. “Private” means the code is closed, but the project is described in its card.
+**What the stages mean.** “Live” is open to everyone. “In production” and “in daily use” mean a client or a team relies on it. “Beta”, “pilot” and “test bench” are being tried by a limited group. “Concept” is my own idea with no client. “Private” means the code is closed, but the project is described in its card.
 
 <p align="center"><a href="https://t.me/KillAllOfThem13"><b>Message me on Telegram</b></a> · <a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/">Portfolio</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA portfolio</a> · <a href="https://github.com/SamandarMansurkhodjaev2713">Profile</a></p>

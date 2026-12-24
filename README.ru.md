@@ -10,7 +10,7 @@
 <a href="#products"><img src="assets/ui/tile-product-ru.jpg?v=1" alt="Продукты" width="19%"></a>
 <a href="#bots"><img src="assets/ui/tile-bot-ru.jpg?v=1" alt="Боты" width="19%"></a>
 <a href="#ai"><img src="assets/ui/tile-ai-ru.jpg?v=1" alt="AI" width="19%"></a>
-<a href="#websites"><img src="assets/ui/tile-site-ru.jpg?v=1" alt="Сайты" width="19%"></a>
+<a href="#websites"><img src="assets/ui/tile-site-ru.jpg?v=2" alt="Сайты" width="19%"></a>
 <a href="#apps"><img src="assets/ui/tile-app-ru.jpg?v=1" alt="Приложения" width="19%"></a>
 </p>
 
@@ -280,6 +280,68 @@
 
 Ещё в этом разделе, с подробностями выше: <a href="https://baburism-art-space.majorquail512.chatgpt.site/ru">Baburism</a>.
 
+<a name="concepts"></a>
+
+### Новое: девять сайтов, с которыми можно играть
+
+Свет, ткань, бумага и звук считаются прямо в браузере, на русском и английском. Компании, цены и даты придуманы: это мои концепты, а не заказы.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/slide-night/"><img src="assets/posters/ru/slide-night.jpg?v=1" alt="Slide Night" width="100%"></a>
+<p><b>Slide Night</b><br>Вечер у старого проектора: слайды щёлкают, свет от снимка заливает комнату, а в кадр можно поставить своё фото.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/slide-night/">Сайт</a> · <a href="cards/slide-night.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/slide-night">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/post-no-bills/"><img src="assets/posters/ru/post-no-bills.jpg?v=1" alt="Post No Bills" width="100%"></a>
+<p><b>Post No Bills</b><br>Стена с афишами фестиваля. Потяните за край, и бумага рвётся за рукой, а под ней прошлые годы.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/post-no-bills/">Сайт</a> · <a href="cards/post-no-bills.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/post-no-bills">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/couchette/"><img src="assets/posters/ru/couchette.jpg?v=1" alt="Couchette" width="100%"></a>
+<p><b>Couchette</b><br>Ночь в поезде из Цюриха в Триест. Запотевшее стекло можно протереть, а лампу включить.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/couchette/">Сайт</a> · <a href="cards/couchette.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/couchette">Код</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/detune/"><img src="assets/posters/ru/detune.jpg?v=1" alt="DETUNE" width="100%"></a>
+<p><b>DETUNE</b><br>Синтезатор, на котором можно играть прямо на странице: крутятся ручки, нажимаются клавиши.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/detune/">Сайт</a> · <a href="cards/detune.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/detune">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/dormant/"><img src="assets/posters/ru/dormant.jpg?v=1" alt="Dormant" width="100%"></a>
+<p><b>Dormant</b><br>Банк семян. Согрейте семя рукой, и оно прорастёт на гербарном листе. Двенадцать растений.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/dormant/">Сайт</a> · <a href="cards/dormant.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/dormant">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/cone-10/"><img src="assets/posters/ru/cone-10.jpg?v=1" alt="Cone 10" width="100%"></a>
+<p><b>Cone 10</b><br>Гончарная мастерская: вытяните горшок на круге, отправьте в печь и посмотрите, что сделает огонь.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/cone-10/">Сайт</a> · <a href="cards/cone-10.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/cone-10">Код</a></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/64k/"><img src="assets/posters/ru/64k.jpg?v=1" alt="64K" width="100%"></a>
+<p><b>64K</b><br>Одна страница весом до 64 КБ строит город из собственных байтов. Ваше имя станет в нём домом.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/64k/">Сайт</a> · <a href="cards/64k.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/64k">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/reticle/"><img src="assets/posters/ru/reticle.jpg?v=1" alt="Reticle" width="100%"></a>
+<p><b>Reticle</b><br>Одно непрерывное приближение: кремниевая пластина, чип, световод и решётка атомов.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/reticle/">Сайт</a> · <a href="cards/reticle.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/reticle">Код</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://samandarmansurkhodjaev2713.github.io/slow-fade/"><img src="assets/posters/ru/slow-fade.jpg?v=1" alt="Slow Fade" width="100%"></a>
+<p><b>Slow Fade</b><br>Магазин джинсов: потрите ткань, и краска сойдёт, а след останется до следующего визита.</p>
+<p><a href="https://samandarmansurkhodjaev2713.github.io/slow-fade/">Сайт</a> · <a href="cards/slow-fade.md">Подробнее</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/slow-fade">Код</a></p>
+</td>
+</tr>
+</table>
+
+### Сайты для бизнеса, обучения и портфолио
+
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -406,6 +468,6 @@
 
 ---
 
-**Что значат стадии.** «Работает» — открыт для всех. «В продакшене» и «в работе» — им пользуются заказчик или команда. «Бета», «пилот» и «стенд» — проверяется на ограниченном круге. «Приватный» — код закрыт, но проект описан в карточке.
+**Что значат стадии.** «Работает» — открыт для всех. «В продакшене» и «в работе» — им пользуются заказчик или команда. «Бета», «пилот» и «стенд» — проверяется на ограниченном круге. «Концепт» — моя идея без заказчика. «Приватный» — код закрыт, но проект описан в карточке.
 
 <p align="center"><a href="https://t.me/KillAllOfThem13"><b>Написать в Telegram</b></a> · <a href="https://samandarmansurkhodjaev2713.github.io/samandar-portfolio/">Портфолио</a> · <a href="https://github.com/SamandarMansurkhodjaev2713/qa-engineering-portfolio">QA-портфолио</a> · <a href="https://github.com/SamandarMansurkhodjaev2713">Профиль</a></p>
